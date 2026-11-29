@@ -52,6 +52,18 @@ export const IMMERSIVE = [
       { at: 49, sfx: ['shamisen:10'] },
     ],
   },
+  // Capítulos de las experiencias de Madrid que también se ofrecen sueltos en los recorridos y fichas
+  { id: 'im_dm_sol', placeId: 'md_sol', title: 'El Dos de Mayo: la carga de los mamelucos', subtitle: 'Madrid, 2 de mayo de 1808', chapterOf: 'md_dm_sol', experience: 'madrid-dosdemayo' },
+  { id: 'im_dm_monteleon', placeId: 'md_dosmayo', title: 'El Dos de Mayo: Daoíz, Velarde y Manuela Malasaña', subtitle: 'Madrid, 2 de mayo de 1808', chapterOf: 'md_dm_monteleon', experience: 'madrid-dosdemayo' },
+  { id: 'im_dm_florida', placeId: 'md_florida', title: 'El Dos de Mayo: los fusilamientos del 3 de mayo', subtitle: 'Madrid, mayo de 1808', chapterOf: 'md_dm_florida', experience: 'madrid-dosdemayo' },
+  { id: 'im_al_fuego', placeId: 'md_palacio', title: 'El incendio del Alcázar: Nochebuena de 1734', subtitle: 'Madrid, 1734', chapterOf: 'md_al_fuego', experience: 'madrid-alcazar' },
+  { id: 'im_al_muralla', placeId: 'md_muralla', title: 'El incendio del Alcázar: la fortaleza de Mayrit', subtitle: 'Madrid, siglos IX al XVII', chapterOf: 'md_al_muralla', experience: 'madrid-alcazar' },
+  { id: 'im_cv_corral', placeId: 'md_santaana', title: 'El Madrid de Cervantes: el corral de comedias', subtitle: 'Madrid, 1605', chapterOf: 'md_cv_corral', experience: 'madrid-cervantes' },
+  { id: 'im_cv_lope', placeId: 'md_lope', title: 'El Madrid de Cervantes: la casa del rival', subtitle: 'Madrid, 1614', chapterOf: 'md_cv_lope', experience: 'madrid-cervantes' },
+  { id: 'im_cv_trinitarias', placeId: 'md_trinitarias', title: 'El Madrid de Cervantes: el pie en el estribo', subtitle: 'Madrid, abril de 1616', chapterOf: 'md_cv_trinitarias', experience: 'madrid-cervantes' },
+  { id: 'im_cv_imprenta', placeId: 'md_imprenta', title: 'El Madrid de Cervantes: un libro llamado Quijote', subtitle: 'Madrid, 1604', chapterOf: 'md_cv_imprenta', experience: 'madrid-cervantes' },
+  { id: 'im_gc_telefonica', placeId: 'md_telefonica', title: 'La defensa de Madrid: la avenida de los obuses', subtitle: 'Madrid, 1937', chapterOf: 'md_gc_telefonica', experience: 'madrid-1936' },
+  { id: 'im_gc_montana', placeId: 'md_debod', title: 'La defensa de Madrid: el Cuartel de la Montaña', subtitle: 'Madrid, julio de 1936', chapterOf: 'md_gc_montana', experience: 'madrid-1936' },
   // Capítulos de las experiencias de Roma que también se ofrecen sueltos en los recorridos y fichas
   { id: 'im_pan_tarde', placeId: 'ro_colosseo', title: 'Pan y circo: Vero y Prisco', subtitle: 'El Coliseo, año 80', chapterOf: 'ro_pan_tarde', experience: 'roma-circo' },
   { id: 'im_inc_circo', placeId: 'ro_circo', title: 'El gran incendio: la chispa', subtitle: 'Roma, julio del año 64', chapterOf: 'ro_inc_circo', experience: 'roma-incendio' },

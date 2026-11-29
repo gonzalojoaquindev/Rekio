@@ -372,6 +372,33 @@ export const GLOSSARY = [
     short: 'Partido político chileno nacido en la década de 1860 de las ideas liberales de 1859; entre sus fundadores estuvieron Pedro León Gallo y los hermanos Matta.',
     related: ['revolucion-constituyente'],
   },
+  // ── España ──
+  {
+    id: 'austrias', term: 'Casa de Austria', jp: 'Los Austrias', aliases: ['Austrias', 'casa de Austria'],
+    short: 'La dinastía de los Habsburgo, que reinó en España de 1516 a 1700, de Carlos Quinto a Carlos Segundo.',
+    long: 'Con ellos, España tuvo un imperio en Europa y América, y Madrid se convirtió en capital en 1561. El Madrid de los Austrias es el barrio más antiguo, alrededor de la Plaza Mayor.',
+  },
+  {
+    id: 'siglo-de-oro', term: 'Siglo de Oro', jp: 'Siglo de Oro', aliases: ['Siglo de Oro'],
+    short: 'La gran época de la literatura y el arte españoles, aproximadamente entre 1500 y 1680.',
+    long: 'Es el tiempo de Cervantes, Lope de Vega, Quevedo, Góngora y Calderón en las letras, y de Velázquez, El Greco y Murillo en la pintura.',
+  },
+  {
+    id: 'corral', term: 'Corral de comedias', jp: 'Corral de comedias', aliases: ['corral de comedias', 'corrales de comedias'],
+    short: 'Los teatros del Siglo de Oro: patios a cielo abierto entre casas, con el escenario al fondo.',
+    long: 'El público popular veía las obras de pie en el patio; las mujeres, en una galería aparte llamada cazuela; y los ricos, desde los balcones de las casas.',
+    related: ['siglo-de-oro'],
+  },
+  {
+    id: 'mamelucos', term: 'Mamelucos', jp: 'Mamelucos', aliases: ['mamelucos', 'mameluco'],
+    short: 'Jinetes de la guardia de Napoleón reclutados en Egipto, con turbantes y sables curvos.',
+    long: 'Cargaron contra los madrileños en la Puerta del Sol el 2 de mayo de 1808, una escena que pintó Goya.',
+  },
+  {
+    id: 'brigadas', term: 'Brigadas Internacionales', jp: 'Brigadas Internacionales', aliases: ['Brigadas Internacionales'],
+    short: 'Voluntarios de unos cincuenta países que lucharon por la República durante la Guerra Civil española.',
+    long: 'Fueron unos treinta y cinco mil a lo largo de la guerra. Los primeros llegaron a Madrid en noviembre de 1936. Muchos murieron en España.',
+  },
   // ── Roma antigua ──
   {
     id: 'gladiador', term: 'Gladiador', jp: 'Gladiator', aliases: ['gladiador', 'gladiadores'],
@@ -429,5 +456,6 @@ export const termById = (id) => GLOSSARY.find((g) => g.id === id);
 
 // País de cada término: así «emperador» de Japón no aparece en una historia de Roma
 const CL = ['pirata', 'corsario', 'bucanero', 'filibustero', 'cabildo', 'corregidor', 'acequia', 'diaguitas', 'changos', 'calendario', 'charqui', 'ordenes', 'revolucion-constituyente', 'constitucion-1833', 'centralismo', 'intendente', 'chanarcillo', 'peso-constituyente', 'maestranza', 'partido-radical'];
+const ES = ['austrias', 'siglo-de-oro', 'corral', 'mamelucos', 'brigadas'];
 const IT = ['gladiador', 'lansquenete', 'emperador-romano', 'idus', 'curia', 'dictador', 'triunfo', 'vestales', 'toga'];
-GLOSSARY.forEach((g) => (g.region = CL.includes(g.id) ? 'CL' : IT.includes(g.id) ? 'IT' : 'JP'));
+GLOSSARY.forEach((g) => (g.region = CL.includes(g.id) ? 'CL' : IT.includes(g.id) ? 'IT' : ES.includes(g.id) ? 'ES' : 'JP'));

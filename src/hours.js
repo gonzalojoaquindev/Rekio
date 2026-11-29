@@ -1,7 +1,7 @@
 // Horarios: ¿está abierto hoy?, ¿cierra pronto?, ¿llegas a tiempo?
 // Todo se calcula en la hora local de la ciudad del lugar (Japón UTC+9; Italia UTC+1/+2 con horario
 // de verano europeo; Chile UTC-4/-3), aunque el teléfono esté en otra zona.
-import { HOURS, JP_HOLIDAYS, IT_HOLIDAYS } from './data/hours';
+import { HOURS, JP_HOLIDAYS, IT_HOLIDAYS, ES_HOLIDAYS } from './data/hours';
 import { placeById, distanceM } from './geo';
 import { CITIES } from './data/tours';
 
@@ -51,7 +51,8 @@ export function cityDate(key, hhmm, city = 'kyoto') {
 }
 const shiftDays = (jt, n) => cityTime(new Date(jt.ms + n * 86400000), jt.city);
 const inRange = (md, from, to) => (from <= to ? md >= from && md <= to : md >= from || md <= to);
-const isHoliday = (jt) => (countryOf(jt.city) === 'IT' || countryOf(jt.city) === 'VA' ? IT_HOLIDAYS : JP_HOLIDAYS).has(jt.key);
+const HOLIDAYS = { IT: IT_HOLIDAYS, VA: IT_HOLIDAYS, ES: ES_HOLIDAYS, JP: JP_HOLIDAYS };
+const isHoliday = (jt) => (HOLIDAYS[countryOf(jt.city)] || new Set()).has(jt.key);
 // Último domingo del mes (para los Museos Vaticanos, que abren gratis ese día)
 const isLastSunday = (jt) => jt.wd === 0 && jt.d + 7 > new Date(Date.UTC(jt.y, jt.m, 0)).getUTCDate();
 
@@ -82,6 +83,9 @@ export function seasonFor(spec, jt) {
     const l = spec.lastSunday;
     return { open: toMin(l.open), close: toMin(l.close), last: toMin(l.last || l.close) };
   }
+  // Horarios distintos los domingos y festivos, o los lunes (por ejemplo, museos de Madrid)
+  const day = (spec.sundayHours && (jt.wd === 0 || isHoliday(jt)) && spec.sundayHours) || (spec.mondayHours && jt.wd === 1 && spec.mondayHours);
+  if (day) return { open: toMin(day.open), close: toMin(day.close), last: toMin(day.last || day.close) };
   const s = spec.seasons.find((x) => inRange(jt.md, x.from, x.to));
   if (!s) return null;
   const open = toMin(s.open), close = toMin(s.close);

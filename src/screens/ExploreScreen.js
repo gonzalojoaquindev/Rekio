@@ -43,7 +43,7 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
   // Sin búsqueda: los lugares de los recorridos (los del catálogo completo están en «Todo <ciudad>»)
   const stopIds = useMemo(() => new Set(TOURS.flatMap((t) => t.stops.map((s) => s.id))), []);
   const places = PLACES.filter((p) =>
-    q ? norm(`${p.name} ${p.jp} ${p.story}`).includes(norm(q)) : !p.id.startsWith('tt_') && (p.city !== 'roma' || stopIds.has(p.id))
+    q ? norm(`${p.name} ${p.jp} ${p.story}`).includes(norm(q)) : !p.id.startsWith('tt_') && (!['roma', 'madrid'].includes(p.city) || stopIds.has(p.id))
   );
 
   const nearby = here
@@ -148,7 +148,7 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
       <View style={st.soon}>
         <Text style={st.soonTitle}>Pronto, más ciudades</Text>
         <Text style={st.soonText}>
-          Rekio ya recorre Roma, Kioto, Tokio, Nara, La Serena y Copiapó. Cada nueva ciudad suma recorridos, lugares y estampillas.
+          Rekio ya recorre Roma, Madrid, Kioto, Tokio, Nara, La Serena y Copiapó. Cada nueva ciudad suma recorridos, lugares y estampillas.
         </Text>
       </View>
     </ScrollView>

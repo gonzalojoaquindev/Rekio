@@ -6,6 +6,7 @@ import { SCORES } from './scores';
 
 import { TOURS_TOKYO_NARA } from './tours_tokyo_nara';
 import { TOURS_ROMA } from './tours_roma';
+import { TOURS_MADRID } from './tours_madrid';
 
 export const CITIES = [
   { id: 'kyoto', name: 'Kioto', country: 'Japón', cc: 'JP', lat: 35.0116, lng: 135.7681 },
@@ -14,6 +15,7 @@ export const CITIES = [
   { id: 'laserena', name: 'La Serena', country: 'Chile', cc: 'CL', lat: -29.9027, lng: -71.252 },
   { id: 'copiapo', name: 'Copiapó', country: 'Chile', cc: 'CL', lat: -27.3665, lng: -70.332 },
   { id: 'roma', name: 'Roma', country: 'Italia', cc: 'IT', lat: 41.8986, lng: 12.4769 },
+  { id: 'madrid', name: 'Madrid', country: 'España', cc: 'ES', lat: 40.4168, lng: -3.7038 },
 ];
 
 export const TOURS = [
@@ -283,7 +285,7 @@ export const TOURS = [
   }
 ];
 
-TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA);
+TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID);
 
 // Partituras de intro y cierre de las historias inmersivas
 for (const t of TOURS) {
@@ -310,6 +312,14 @@ export const BEST_TIME = {
   'roma-antigua': { slots: ['temprano', 'tarde'], note: 'Temprano evitas el calor y las multitudes del Coliseo; al atardecer, la terraza sobre el Foro es espectacular. Son unos 2 km, todo por fuera y sin entradas.' },
   'roma-centro': { slots: ['temprano', 'noche'], note: 'Antes de las 9:00 la Fontana di Trevi está casi vacía y no se paga para bajar al borde. De noche las plazas se iluminan y se llenan de vida.' },
   'roma-vaticano': { slots: ['manana'], note: 'Empieza temprano: la basílica abre a las 7:00 y la fila crece rápido. Así llegas al Trastévere a la hora de almorzar. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },
+  'madrid-austrias': { slots: ['manana'], note: 'Por la mañana, para entrar al Palacio Real temprano. Son unos 2 km.' },
+  'madrid-arte': { slots: ['manana', 'tarde'], note: 'Elige un museo para entrar; los tres juntos no caben en un día. El Prado es gratis las dos últimas horas, y el Reina Sofía desde las 19:00 (cierra los martes).' },
+  'madrid-letras': { slots: ['tarde'], note: 'A media tarde, para terminar con una caña en la Plaza de Santa Ana. La Casa de Lope de Vega cierra los lunes y se visita con reserva.' },
+  'madrid-noche': { slots: ['noche'], note: 'Empieza después de las 21:00, cuando se encienden los letreros; los madrileños cenan tarde, hacia las 22:00.' },
+  'madrid-dosdemayo': { slots: ['manana', 'tarde'], note: 'Son unos 4 km; el último tramo conviene hacerlo en metro. La ermita de Goya cierra los lunes.' },
+  'madrid-cervantes': { slots: ['tarde'], note: 'Un paseo corto, de 1 km, por el Barrio de las Letras.' },
+  'madrid-alcazar': { slots: ['tarde'], note: 'Al atardecer, con la luz sobre el palacio. Es un circuito corto, de 1 km.' },
+  'madrid-1936': { slots: ['tarde'], note: 'Son unos 3 km, del Templo de Debod a la Puerta del Sol.' },
   'roma-incendio': { slots: ['tarde', 'noche'], note: 'Al atardecer, con el Coliseo iluminado al final, la historia gana fuerza. Son unos 1,5 km, todo por fuera y sin entradas.' },
   'roma-saqueo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se llene la Plaza de San Pedro, o al atardecer. Son unos 1,3 km, todo por fuera. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },
   'roma-circo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se formen las filas, o al atardecer. Es un circuito corto, de unos 800 m, alrededor del Coliseo.' },

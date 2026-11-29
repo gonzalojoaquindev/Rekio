@@ -94,6 +94,41 @@ const FORO = {
   area: 'el Foro Romano y el Palatino', plural: false,
   seasons: COLOSSEO_SEASONS('09:00'), closedDates: ['12-25', '01-01'], closedDatesReason: 'feriado',
 };
+const MADRID_HOURS = {
+  md_prado: {
+    area: 'el Museo del Prado',
+    seasons: ALL_YEAR('10:00', '20:00', '19:30'),
+    sundayHours: { open: '10:00', close: '19:00', last: '18:30' },
+    closedDates: ['01-01', '05-01', '12-25'], closedDatesReason: 'feriado',
+  },
+  md_palacio: {
+    area: 'el Palacio Real', soft: true, softClosed: ' · la fachada y la explanada se ven desde fuera', softChip: 'Interior cerrado · exterior abierto',
+    seasons: [
+      { from: '04-01', to: '09-30', open: '10:00', close: '19:00', last: '18:00' },
+      { from: '10-01', to: '03-31', open: '10:00', close: '18:00', last: '17:00' },
+    ],
+    sundayHours: { open: '10:00', close: '16:00', last: '15:00' },
+    closedDates: ['01-01', '01-06', '05-01', '10-12', '12-24', '12-25'], closedDatesReason: 'feriado o acto oficial',
+  },
+  md_reinasofia: {
+    area: 'el Museo Reina Sofía',
+    seasons: ALL_YEAR('10:00', '21:00', '20:30'),
+    sundayHours: { open: '10:00', close: '14:30', last: '14:00' },
+    closedWeekdays: [2],
+    closedDates: ['01-01', '01-06', '05-01', '05-15', '11-09', '12-24', '12-25', '12-31'], closedDatesReason: 'feriado',
+  },
+  md_thyssen: {
+    area: 'el Museo Thyssen',
+    seasons: ALL_YEAR('10:00', '19:00', '18:00'),
+    mondayHours: { open: '12:00', close: '16:00', last: '15:30' },
+    closedDates: ['01-01', '05-01', '12-25'], closedDatesReason: 'feriado',
+  },
+  md_florida: {
+    area: 'la ermita',
+    seasons: ALL_YEAR('09:30', '20:00', '19:30'),
+    closedWeekdays: [1],
+  },
+};
 const ROMA_HOURS = {
   ro_colosseo: COLOSSEO,
   ro_foro: FORO,
@@ -145,6 +180,7 @@ const ROMA_HOURS = {
 
 export const HOURS = {
   ...ROMA_HOURS,
+  ...MADRID_HOURS,
   // Kioto
   seishomon: KYOTO_GOSHO,
   shishinden: KYOTO_GOSHO,
@@ -340,6 +376,11 @@ export const HOURS = {
     ],
   },
 };
+
+// Feriados de España y de Madrid (Comunidad: 2 de mayo; ciudad: San Isidro y la Almudena)
+const ES_FIXED = ['01-01', '01-06', '05-01', '05-02', '05-15', '08-15', '10-12', '11-01', '11-09', '12-06', '12-08', '12-25'];
+const SEMANA_SANTA = ['2026-04-02', '2026-04-03', '2027-03-25', '2027-03-26', '2028-04-13', '2028-04-14'];
+export const ES_HOLIDAYS = new Set([...[2026, 2027, 2028].flatMap((y) => ES_FIXED.map((d) => `${y}-${d}`)), ...SEMANA_SANTA]);
 
 // Feriados de Italia (con el 29 de junio, San Pedro y San Pablo, patrón de Roma)
 const IT_FIXED = ['01-01', '01-06', '04-25', '05-01', '06-02', '06-29', '08-15', '11-01', '12-08', '12-25', '12-26'];
