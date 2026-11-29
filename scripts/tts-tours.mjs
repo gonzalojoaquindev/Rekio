@@ -149,8 +149,8 @@ for (const id of TOURS) {
       const name = `${voice}-${k}.mp3`;
       let buf;
       // Mismo texto y misma voz ya grabados (la clave depende del texto): se reutiliza sin volver a grabar
-      if (!(epic && scores.has(t)) && manifest.voices[voice][k] === name && process.env.REUSE !== '0') {
-        files.push(name);
+      if (!(epic && scores.has(t)) && (manifest.voices[voice][k] || '').split('/').pop() === name && process.env.REUSE !== '0') {
+        files.push(manifest.voices[voice][k]);
         bytes += t.length * (voice === EPIC.voice ? 330 : 150);
         continue;
       }
@@ -230,6 +230,15 @@ for (const voice of process.env.PREVIEWS ? process.env.PREVIEWS.split(',') : [])
     manifest.voices[voice][k] = name;
     chars += t.length;
   }
+}
+// Release donde quedan los audios nuevos (GitHub limita a 1000 archivos por release): los de una release
+// distinta de audio-v1 se anotan como «release/archivo»
+const REL = process.env.AUDIO_RELEASE || 'audio-v1';
+if (REL !== 'audio-v1') {
+  const fresh = new Set(readdirSync(OUT).filter((f) => f.endsWith('.mp3')));
+  const fix = (n) => (typeof n === 'string' && fresh.has(n) ? `${REL}/${n}` : n);
+  for (const v of Object.values(manifest.voices)) for (const k of Object.keys(v)) v[k] = fix(v[k]);
+  for (const t of Object.values(manifest.tours)) for (const x of Object.values(t)) if (x && x.files) x.files = x.files.map(fix);
 }
 writeFileSync(join(OUT, 'audio-manifest.json'), JSON.stringify(manifest, null, 1));
 console.log(`Listo: ${made} audios, ${chars} caracteres`);

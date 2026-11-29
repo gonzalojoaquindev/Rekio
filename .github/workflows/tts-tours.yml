@@ -15,20 +15,23 @@ jobs:
       - run: pip install --quiet numpy scipy
       - run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
       - run: test -f scripts/audio-tours.txt && echo "TOURS_FILE=$(cat scripts/audio-tours.txt)" >> $GITHUB_ENV || true
-      - run: TOURS="${TOURS_FILE:-$TOURS}" node scripts/tts-tours.mjs
+      - run: test -f scripts/audio-voices.txt && echo "VOICES_FILE=$(cat scripts/audio-voices.txt)" >> $GITHUB_ENV || true
+      - run: TOURS="${TOURS_FILE:-$TOURS}" VOICES="${VOICES_FILE:-$VOICES}" node scripts/tts-tours.mjs
         env:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           TOURS: ${{ hashFiles('scripts/audio-tours.txt') != '' && '' || 'copiapo-1859,laserena-1680' }}
-          VOICES: Algenib,Fenrir,Iapetus,Leda,Kore
+          VOICES: ${{ hashFiles('scripts/audio-voices.txt') != '' && '' || 'Algenib,Fenrir,Iapetus,Leda,Kore' }}
+          AUDIO_RELEASE: audio-v2
           PREVIEWS: Algenib
           NAV: '1'
       - run: python3 tools/bank.py /tmp/audio
-      - name: Subir audios a la release audio-v1
+      - name: Subir audios (banco de sonidos a audio-v1; narraciones nuevas a audio-v2)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view audio-v1 >/dev/null 2>&1 || gh release create audio-v1 --prerelease --title "Narraciones (audio)" --notes "Audios de las narraciones. No es un APK."
-          ls /tmp/audio/*.mp3 | xargs -n 40 gh release upload audio-v1 --clobber
+          gh release view audio-v2 >/dev/null 2>&1 || gh release create audio-v2 --prerelease --title "Narraciones (audio) 2" --notes "Audios de las narraciones. No es un APK."
+          ls /tmp/audio/banco-*.mp3 | xargs -n 40 gh release upload audio-v1 --clobber
+          ls /tmp/audio/*.mp3 | grep -v '/banco-' | xargs -r -n 40 gh release upload audio-v2 --clobber
       - run: |
           git config user.name rekio-bot; git config user.email actions@users.noreply.github.com
           cp /tmp/audio/audio-manifest.json /tmp/m.json

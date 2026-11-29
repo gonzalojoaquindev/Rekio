@@ -39,9 +39,13 @@ const audioDir = () => {
   return dir;
 };
 
+// Los audios están en releases de GitHub: «archivo» en la principal, o «release/archivo» en otra
+const ROOT = MANIFEST.base.replace(/\/[^/]+$/, '');
+export const urlOf = (name) => (name.includes('/') ? `${ROOT}/${name}` : `${MANIFEST.base}/${name}`);
+const baseName = (name) => name.split('/').pop();
 const fileFor = (name) => {
   const d = audioDir();
-  return d ? new File(d, name) : null;
+  return d ? new File(d, baseName(name)) : null;
 };
 
 // Voces en orden de preferencia: la elegida y luego las demás grabadas (las historias inmersivas solo tienen la épica)
@@ -68,7 +72,7 @@ export function audioFor(text, voice = narrator) {
     const f = fileFor(name);
     if (f && f.exists) return { uri: f.uri, local: true };
   } catch (e) {}
-  return { uri: `${MANIFEST.base}/${name}`, local: false };
+  return { uri: urlOf(name), local: false };
 }
 
 // ¿Este recorrido tiene voz natural? ¿Está descargado?
@@ -105,11 +109,11 @@ export async function downloadTour(tourId, voice = narrator, onProgress) {
   if (!tmp.exists) tmp.create({ intermediates: true });
   let done = t.have;
   for (const name of t.files) {
-    const f = new File(d, name);
+    const f = new File(d, baseName(name));
     if (f.exists) continue;
-    const part = new File(tmp, name);
+    const part = new File(tmp, baseName(name));
     if (part.exists) part.delete();
-    await File.downloadFileAsync(`${MANIFEST.base}/${name}`, part);
+    await File.downloadFileAsync(urlOf(name), part);
     part.move(d);
     done++;
     if (onProgress) onProgress(done, t.files.length);
