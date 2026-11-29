@@ -94,6 +94,17 @@ const FORO = {
   area: 'el Foro Romano y el Palatino', plural: false,
   seasons: COLOSSEO_SEASONS('09:00'), closedDates: ['12-25', '01-01'], closedDatesReason: 'feriado',
 };
+const CUSCO_HOURS = {
+  cu_catedral: { area: 'la Catedral', seasons: ALL_YEAR('10:00', '18:00', '17:30') },
+  cu_qorikancha: { area: 'el Qorikancha', seasons: ALL_YEAR('08:30', '17:30', '17:00'), sundayHours: { open: '14:00', close: '17:00', last: '16:30' } },
+  cu_sacsayhuaman: { area: 'Sacsayhuamán', seasons: ALL_YEAR('07:00', '17:30', '17:00') },
+  cu_qenqo: { area: 'Qenqo', seasons: ALL_YEAR('07:00', '17:30', '17:00') },
+  cu_pisac: { area: 'el parque arqueológico de Pisac', seasons: ALL_YEAR('07:00', '17:30', '17:00') },
+  cu_ollantaytambo: { area: 'el sitio arqueológico de Ollantaytambo', seasons: ALL_YEAR('07:00', '17:30', '17:00') },
+  cu_moray: { area: 'Moray', seasons: ALL_YEAR('07:00', '17:30', '17:00') },
+  mp_guardian: { area: 'la ciudadela de Machu Picchu', seasons: ALL_YEAR('06:00', '17:30', '15:00') },
+};
+
 const RIO_HOURS = {
   rj_paodeacucar: { area: 'el teleférico del Pan de Azúcar', seasons: ALL_YEAR('08:00', '22:00', '20:30') },
   rj_cristo: { area: 'el Cristo Redentor', seasons: ALL_YEAR('08:00', '19:00', '18:00') },
@@ -192,6 +203,7 @@ export const HOURS = {
   ...ROMA_HOURS,
   ...MADRID_HOURS,
   ...RIO_HOURS,
+  ...CUSCO_HOURS,
   // Kioto
   seishomon: KYOTO_GOSHO,
   shishinden: KYOTO_GOSHO,
@@ -397,6 +409,11 @@ export const ES_HOLIDAYS = new Set([...[2026, 2027, 2028].flatMap((y) => ES_FIXE
 const BR_FIXED = ['01-01', '01-20', '04-21', '04-23', '05-01', '09-07', '10-12', '11-02', '11-15', '11-20', '12-25'];
 const BR_MOVIL = ['2026-02-16', '2026-02-17', '2026-04-03', '2027-02-08', '2027-02-09', '2027-03-26', '2028-02-28', '2028-02-29', '2028-04-14'];
 export const BR_HOLIDAYS = new Set([...[2026, 2027, 2028].flatMap((y) => BR_FIXED.map((d) => `${y}-${d}`)), ...BR_MOVIL]);
+
+// Feriados de Perú (con el Inti Raymi, feriado regional del Cusco)
+const PE_FIXED = ['01-01', '05-01', '06-07', '06-24', '06-29', '07-23', '07-28', '07-29', '08-06', '08-30', '10-08', '11-01', '12-08', '12-09', '12-25'];
+const PE_MOVIL = ['2026-04-02', '2026-04-03', '2027-03-25', '2027-03-26', '2028-04-13', '2028-04-14'];
+export const PE_HOLIDAYS = new Set([...[2026, 2027, 2028].flatMap((y) => PE_FIXED.map((d) => `${y}-${d}`)), ...PE_MOVIL]);
 
 // Feriados de Italia (con el 29 de junio, San Pedro y San Pablo, patrón de Roma)
 const IT_FIXED = ['01-01', '01-06', '04-25', '05-01', '06-02', '06-29', '08-15', '11-01', '12-08', '12-25', '12-26'];

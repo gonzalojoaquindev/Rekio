@@ -64,6 +64,17 @@ export const IMMERSIVE = [
   { id: 'im_cv_imprenta', placeId: 'md_imprenta', title: 'El Madrid de Cervantes: un libro llamado Quijote', subtitle: 'Madrid, 1604', chapterOf: 'md_cv_imprenta', experience: 'madrid-cervantes' },
   { id: 'im_gc_telefonica', placeId: 'md_telefonica', title: 'La defensa de Madrid: la avenida de los obuses', subtitle: 'Madrid, 1937', chapterOf: 'md_gc_telefonica', experience: 'madrid-1936' },
   { id: 'im_gc_montana', placeId: 'md_debod', title: 'La defensa de Madrid: el Cuartel de la Montaña', subtitle: 'Madrid, julio de 1936', chapterOf: 'md_gc_montana', experience: 'madrid-1936' },
+  // Capítulos de las experiencias de Cusco y Machu Picchu que también se ofrecen sueltos en los recorridos y fichas
+  { id: 'im_pa_piedras', placeId: 'cu_12angulos', title: 'Pachacútec: los pururaucas', subtitle: 'Cusco, hacia 1438', chapterOf: 'cu_pa_piedras', experience: 'cusco-pachacutec' },
+  { id: 'im_es_qorikancha', placeId: 'cu_qorikancha', title: 'Llegan los españoles: el oro del Sol', subtitle: 'Cusco, 1533', chapterOf: 'cu_es_qorikancha', experience: 'cusco-1533' },
+  { id: 'im_es_catedral', placeId: 'cu_catedral', title: 'Llegan los españoles: dos ciudades', subtitle: 'Cusco, desde 1534', chapterOf: 'cu_es_catedral', experience: 'cusco-1533' },
+  { id: 'im_es_loreto', placeId: 'cu_loreto', title: 'Llegan los españoles: el reparto', subtitle: 'Cusco, 1533', chapterOf: 'cu_es_loreto', experience: 'cusco-1533' },
+  { id: 'im_ta_plaza', placeId: 'cu_plaza', title: 'Túpac Amaru II: el 18 de mayo', subtitle: 'Cusco, 1781', chapterOf: 'cu_ta_plaza', experience: 'cusco-1781' },
+  { id: 'im_ce_sacsay', placeId: 'cu_sacsayhuaman', title: 'El cerco del Cusco: el asalto', subtitle: 'Cusco, mayo de 1536', chapterOf: 'cu_ce_sacsay', experience: 'cusco-1536' },
+  { id: 'im_bi_ventanas', placeId: 'mp_tresventanas', title: 'Bingham, 1911: Lizárraga, 1902', subtitle: 'Machu Picchu, julio de 1911', chapterOf: 'mp_bi_ventanas', experience: 'machupicchu-bingham' },
+  { id: 'im_di_sol', placeId: 'mp_templosol', title: 'Un día en 1450: el sol del solsticio', subtitle: 'Machu Picchu, hacia 1450', chapterOf: 'mp_di_sol', experience: 'machupicchu-1450' },
+  { id: 'im_di_fin', placeId: 'mp_intihuatana', title: 'Un día en 1450: el silencio', subtitle: 'Machu Picchu, siglo XVI', chapterOf: 'mp_di_fin', experience: 'machupicchu-1450' },
+  { id: 'im_bi_terrazas', placeId: 'mp_terrazas', title: 'Bingham, 1911: los que ya estaban', subtitle: 'Machu Picchu, julio de 1911', chapterOf: 'mp_bi_terrazas', experience: 'machupicchu-bingham' },
   // Capítulos de las experiencias de Florianópolis que también se ofrecen sueltos en los recorridos y fichas
   { id: 'im_es_canasvieiras', placeId: 'fl_canasvieiras', title: 'La invasión española: ciento diecisiete velas', subtitle: 'Isla de Santa Catarina, febrero de 1777', chapterOf: 'fl_es_canasvieiras', experience: 'floripa-1777' },
   { id: 'im_es_fortaleza', placeId: 'fl_pontagrossa', title: 'La invasión española: las fortalezas vacías', subtitle: 'Isla de Santa Catarina, 1777', chapterOf: 'fl_es_fortaleza', experience: 'floripa-1777' },

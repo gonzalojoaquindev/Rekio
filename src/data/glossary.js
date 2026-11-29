@@ -451,6 +451,36 @@ export const GLOSSARY = [
     long: 'Los senadores la llevaban con una franja púrpura. Era pesada e incómoda, y se usaba sobre todo en actos públicos, como las sesiones del Senado.',
   },
   {
+    id: 'tawantinsuyu', term: 'Tawantinsuyu', jp: 'Tawantinsuyu', aliases: ['tawantinsuyu'],
+    short: 'El nombre del imperio inca: las cuatro regiones unidas, con el Cusco en el centro.',
+    long: 'Sus cuatro suyos eran el Chinchaysuyu, al norte; el Collasuyu, al sur; el Antisuyu, hacia la selva; y el Contisuyu, hacia la costa. En su apogeo iba del sur de Colombia al centro de Chile.',
+    related: ['qhapaq-nan'],
+  },
+  {
+    id: 'qhapaq-nan', term: 'Qhapaq Ñan', jp: 'Qhapaq Ñan', aliases: ['qhapaq ñan'],
+    short: 'La red de caminos incas, de unos treinta mil kilómetros, que unía todo el imperio.',
+    long: 'Tenía puentes colgantes, escaleras y tambos, posadas con depósitos. Los chasquis, mensajeros, corrían por postas llevando noticias. Es Patrimonio de la Humanidad desde 2014.',
+    related: ['tawantinsuyu'],
+  },
+  {
+    id: 'curaca', term: 'Curaca', jp: 'Kuraka', aliases: ['curaca', 'curacas'],
+    short: 'Un jefe indígena local, que gobernaba un ayllu o un pueblo.',
+    long: 'En tiempos incas, los curacas eran el lazo entre el Inca y las comunidades. Los españoles los mantuvieron como intermediarios para cobrar tributos y organizar la mita.',
+    related: ['mita'],
+  },
+  {
+    id: 'mita', term: 'Mita', jp: 'Mit\'a', aliases: ['mita'],
+    short: 'Un trabajo por turnos. Los españoles la usaron para obligar a los indígenas a trabajar en las minas.',
+    long: 'Para los incas era un servicio rotativo para el Estado. En la colonia, la mita de Potosí obligaba a miles de hombres a trabajar en las minas de plata, en condiciones durísimas.',
+    related: ['curaca'],
+  },
+  {
+    id: 'apu', term: 'Apu', jp: 'Apu', aliases: ['apu', 'apus'],
+    short: 'Una montaña sagrada, considerada un ser vivo y protector en el mundo andino.',
+    long: 'Cada pueblo tiene sus apus, a los que se hacen ofrendas. Alrededor de Machu Picchu, el Salkantay, el Huayna Picchu y el Putucusi son apus.',
+    related: [],
+  },
+  {
     id: 'renda-de-bilro', term: 'Renda de bilro', jp: 'Renda de bilro', aliases: ['renda de bilro', 'encaje de bolillos'],
     short: 'Un encaje tejido a mano con decenas de palillos de madera, los bilros, sobre una almohada.',
     long: 'Lo trajeron a Santa Catarina las mujeres de las islas Azores en el siglo XVIII. A las tejedoras se las llama rendeiras, y la tradición sigue viva en la Lagoa da Conceição.',
@@ -517,6 +547,7 @@ export const termById = (id) => GLOSSARY.find((g) => g.id === id);
 // País de cada término: así «emperador» de Japón no aparece en una historia de Roma
 const CL = ['pirata', 'corsario', 'bucanero', 'filibustero', 'cabildo', 'corregidor', 'acequia', 'diaguitas', 'changos', 'calendario', 'charqui', 'ordenes', 'revolucion-constituyente', 'constitucion-1833', 'centralismo', 'intendente', 'chanarcillo', 'peso-constituyente', 'maestranza', 'partido-radical'];
 const ES = ['austrias', 'siglo-de-oro', 'corral', 'mamelucos', 'brigadas'];
+const PE = ['tawantinsuyu', 'qhapaq-nan', 'curaca', 'mita', 'apu'];
 const BR = ['renda-de-bilro', 'revolucion-federalista', 'tamoios', 'palo-brasil', 'quilombo', 'ley-aurea', 'candomble', 'samba', 'bossa-nova', 'carioca'];
 const IT = ['gladiador', 'lansquenete', 'emperador-romano', 'idus', 'curia', 'dictador', 'triunfo', 'vestales', 'toga'];
-GLOSSARY.forEach((g) => (g.region = CL.includes(g.id) ? 'CL' : IT.includes(g.id) ? 'IT' : ES.includes(g.id) ? 'ES' : BR.includes(g.id) ? 'BR' : 'JP'));
+GLOSSARY.forEach((g) => (g.region = CL.includes(g.id) ? 'CL' : IT.includes(g.id) ? 'IT' : ES.includes(g.id) ? 'ES' : BR.includes(g.id) ? 'BR' : PE.includes(g.id) ? 'PE' : 'JP'));

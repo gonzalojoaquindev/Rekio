@@ -10,6 +10,7 @@ import { TOURS_MADRID } from './tours_madrid';
 import { TOURS_RIO } from './tours_rio';
 import { TOURS_BUZIOS } from './tours_buzios';
 import { TOURS_FLORIPA } from './tours_floripa';
+import { TOURS_CUSCO } from './tours_cusco';
 
 export const CITIES = [
   { id: 'kyoto', name: 'Kioto', country: 'Japón', cc: 'JP', lat: 35.0116, lng: 135.7681 },
@@ -22,6 +23,8 @@ export const CITIES = [
   { id: 'rio', name: 'Río de Janeiro', country: 'Brasil', cc: 'BR', lat: -22.9068, lng: -43.1729 },
   { id: 'buzios', name: 'Búzios', country: 'Brasil', cc: 'BR', lat: -22.7560, lng: -41.8870 },
   { id: 'floripa', name: 'Florianópolis', country: 'Brasil', cc: 'BR', lat: -27.5954, lng: -48.5480 },
+  { id: 'cusco', name: 'Cusco', country: 'Perú', cc: 'PE', lat: -13.5167, lng: -71.9787 },
+  { id: 'machupicchu', name: 'Machu Picchu', country: 'Perú', cc: 'PE', lat: -13.1590, lng: -72.5350 },
 ];
 
 export const TOURS = [
@@ -291,7 +294,7 @@ export const TOURS = [
   }
 ];
 
-TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO, ...TOURS_BUZIOS, ...TOURS_FLORIPA);
+TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO, ...TOURS_BUZIOS, ...TOURS_FLORIPA, ...TOURS_CUSCO);
 
 // Partituras de intro y cierre de las historias inmersivas
 for (const t of TOURS) {
@@ -348,6 +351,18 @@ export const BEST_TIME = {
   'floripa-1777': { slots: ['manana', 'tarde'], note: 'Se hace en auto: son unos 30 km entre Canasvieiras y el centro.' },
   'floripa-1894': { slots: ['manana', 'tarde'], note: 'Un paseo corto por el centro, de 1,5 km. El Museo Histórico del Palacio Cruz e Sousa cierra los lunes.' },
   'floripa-bruxas': { slots: ['tarde'], note: 'Se hace en auto. Termina en Itaguaçu al atardecer, la hora de las brujas.' },
+  'cusco-centro': { slots: ['manana'], note: 'Por la mañana: el Qorikancha abre los domingos solo por la tarde. Camina despacio por la altura. Son unos 2 km.' },
+  'cusco-sanblas': { slots: ['tarde'], note: 'Por la tarde, para terminar en el mirador de San Cristóbal al atardecer. Hay cuestas empinadas.' },
+  'cusco-sacsayhuaman': { slots: ['manana'], note: 'Por la mañana, con menos gente; cierra a las 17:30. Necesitas el Boleto Turístico.' },
+  'cusco-valle': { slots: ['manana'], note: 'Un día completo, en auto o tour. Pisac tiene mercado todos los días, más grande los domingos.' },
+  'cusco-pachacutec': { slots: ['manana', 'tarde'], note: 'Un paseo de 1,5 km por el centro.' },
+  'cusco-1533': { slots: ['manana', 'tarde'], note: 'Un paseo de 1,5 km por el centro.' },
+  'cusco-1536': { slots: ['manana'], note: 'Unos 2 km, con la subida a Sacsayhuamán; necesitas el Boleto Turístico para los capítulos 3 y 4.' },
+  'cusco-1781': { slots: ['tarde'], note: 'Un paseo de 1,5 km por el centro, con una subida al mirador de Santa Ana.' },
+  'machupicchu-ciudadela': { slots: ['manana'], note: 'Entra temprano. El orden de las paradas depende del circuito y la ruta de tu boleto.' },
+  'machupicchu-pueblo': { slots: ['tarde'], note: 'La tarde de llegada, o al volver de la ciudadela, para terminar en los baños termales.' },
+  'machupicchu-bingham': { slots: ['manana'], note: 'El capítulo uno se escucha en el pueblo; los demás, dentro de la ciudadela.' },
+  'machupicchu-1450': { slots: ['manana'], note: 'Dentro de la ciudadela; el orden puede variar según tu circuito.' },
   'madrid-1936': { slots: ['tarde'], note: 'Son unos 3 km, del Templo de Debod a la Puerta del Sol.' },
   'roma-incendio': { slots: ['tarde', 'noche'], note: 'Al atardecer, con el Coliseo iluminado al final, la historia gana fuerza. Son unos 1,5 km, todo por fuera y sin entradas.' },
   'roma-saqueo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se llene la Plaza de San Pedro, o al atardecer. Son unos 1,3 km, todo por fuera. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },

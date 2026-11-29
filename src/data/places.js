@@ -14,6 +14,7 @@ import { MADRID } from './places_madrid';
 import { RIO } from './places_rio';
 import { BUZIOS } from './places_buzios';
 import { FLORIPA } from './places_floripa';
+import { CUSCO, MACHUPICCHU } from './places_cusco';
 import { CLASSIFY, PARTS } from './categories';
 import { SCORES } from './scores';
 
@@ -565,7 +566,7 @@ export const PLACES = [
 // Precio adulto en yenes, verificado en noviembre de 2026. cash: llevar efectivo.
 // Los precios cambian: se muestran como referencia.
 // Lugares de otras ciudades (cada ciudad en su propio archivo)
-PLACES.push(...TOKYO, ...TOKYO2, ...NARA, ...LASERENA, ...TOKYO3, ...COPIAPO, ...ROMA, ...MADRID, ...RIO, ...BUZIOS, ...FLORIPA);
+PLACES.push(...TOKYO, ...TOKYO2, ...NARA, ...LASERENA, ...TOKYO3, ...COPIAPO, ...ROMA, ...MADRID, ...RIO, ...BUZIOS, ...FLORIPA, ...CUSCO, ...MACHUPICCHU);
 
 // Categoría y etiquetas de los lugares de los recorridos (los nuevos ya las traen)
 for (const p of PLACES) {

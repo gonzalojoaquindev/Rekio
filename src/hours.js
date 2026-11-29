@@ -1,7 +1,7 @@
 // Horarios: ¿está abierto hoy?, ¿cierra pronto?, ¿llegas a tiempo?
 // Todo se calcula en la hora local de la ciudad del lugar (Japón UTC+9; Italia UTC+1/+2 con horario
 // de verano europeo; Chile UTC-4/-3), aunque el teléfono esté en otra zona.
-import { HOURS, JP_HOLIDAYS, IT_HOLIDAYS, ES_HOLIDAYS, BR_HOLIDAYS } from './data/hours';
+import { HOURS, JP_HOLIDAYS, IT_HOLIDAYS, ES_HOLIDAYS, BR_HOLIDAYS, PE_HOLIDAYS } from './data/hours';
 import { placeById, distanceM } from './geo';
 import { CITIES } from './data/tours';
 
@@ -35,6 +35,7 @@ export function utcOffset(city, date = new Date()) {
     // Chile continental: verano (UTC-3) del primer domingo de septiembre al primer domingo de abril
     return ms >= nthSunday(y, 4, 1, 3) && ms < nthSunday(y, 9, 1, 4) ? -4 : -3;
   }
+  if (cc === 'PE') return -5; // Perú no usa horario de verano
   if (cc === 'BR') return -3; // Brasil no usa horario de verano desde 2019
   return 9;
 }
@@ -52,7 +53,7 @@ export function cityDate(key, hhmm, city = 'kyoto') {
 }
 const shiftDays = (jt, n) => cityTime(new Date(jt.ms + n * 86400000), jt.city);
 const inRange = (md, from, to) => (from <= to ? md >= from && md <= to : md >= from || md <= to);
-const HOLIDAYS = { IT: IT_HOLIDAYS, VA: IT_HOLIDAYS, ES: ES_HOLIDAYS, BR: BR_HOLIDAYS, JP: JP_HOLIDAYS };
+const HOLIDAYS = { IT: IT_HOLIDAYS, VA: IT_HOLIDAYS, ES: ES_HOLIDAYS, BR: BR_HOLIDAYS, PE: PE_HOLIDAYS, JP: JP_HOLIDAYS };
 const isHoliday = (jt) => (HOLIDAYS[countryOf(jt.city)] || new Set()).has(jt.key);
 // Último domingo del mes (para los Museos Vaticanos, que abren gratis ese día)
 const isLastSunday = (jt) => jt.wd === 0 && jt.d + 7 > new Date(Date.UTC(jt.y, jt.m, 0)).getUTCDate();
