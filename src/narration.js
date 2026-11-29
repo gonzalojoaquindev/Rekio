@@ -55,7 +55,7 @@ const voiceOrder = (voice) => {
 
 // ¿Este recorrido suena con su banda sonora mezclada? (entonces no hace falta la música de fondo)
 export const hasScoredAudio = (tourId) =>
-  effects && narrator !== 'device' && !!(MANIFEST.tours && MANIFEST.tours[tourId] && Object.keys(MANIFEST.tours[tourId]).some((v) => v.endsWith('-voz')));
+  effects && narrator !== 'device' && !!(MANIFEST.tours && MANIFEST.tours[tourId] && Object.keys(MANIFEST.tours[tourId]).some((v) => v.endsWith('-voz') && v !== 'extra-voz'));
 
 // Audio para un texto: el archivo descargado si existe, si no la dirección en internet; null si no hay grabación
 export function audioFor(text, voice = narrator) {
@@ -79,7 +79,9 @@ export function tourAudio(tourId, voice = narrator) {
   if (!t0) return null;
   // También las indicaciones de navegación en la voz elegida, para que funcionen sin internet
   const nav = MANIFEST.voices[voice] ? navPhrases().map((p) => MANIFEST.voices[voice][textKey(p)]).filter(Boolean) : [];
-  const t = { files: [...new Set([...t0.files, ...nav])], bytes: t0.bytes + nav.length * 15000 };
+  // Y las historias inmersivas que se ofrecen en sus paradas (con música, o solo voz si se desactivaron los efectos)
+  const ex = (effects ? all.extra : all['extra-voz'] || all.extra) || { files: [], bytes: 0 };
+  const t = { files: [...new Set([...t0.files, ...nav, ...ex.files])], bytes: t0.bytes + nav.length * 15000 + ex.bytes };
   let have = 0;
   for (const name of t.files) {
     try {

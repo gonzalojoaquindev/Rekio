@@ -6,6 +6,7 @@ import { TOURS } from './data/tours';
 import { distanceM, distToPolylineM, fmtDist, placeById, tourStats, bearingDeg, dirName } from './geo';
 import { STAMP_LINE, navDistance, NAV_RECALC } from './narrationTexts';
 import { audioFor, hasScoredAudio, prefetchTour } from './narration';
+import { immersiveById } from './immersive';
 import { say, stopSpeaking, onSpeakingChange, speakingKey, isSpeaking, placeNarration, loadVoices } from './speech';
 import { fetchWalkingRoute } from './nav';
 import { useStore } from './store';
@@ -88,8 +89,24 @@ export function TourProvider({ children }) {
     if (musicOn) playMusic(tour.id, isSpeaking());
     else stopMusic();
   }, [musicOn, tour && tour.id, store.settings.effects, store.settings.narrator]);
+  // Durante una historia inmersiva la música de fondo se detiene (la historia trae su propia banda sonora)
+  const musicRef = useRef({ on: false, tour: null, immersive: false });
+  musicRef.current.on = musicOn;
+  musicRef.current.tour = tour && tour.id;
   useEffect(() => {
-    const off = onSpeakingChange((k) => duckMusic(!!k));
+    const off = onSpeakingChange((k) => {
+      const m = musicRef.current;
+      if (k && k.startsWith('immersive:')) {
+        m.immersive = true;
+        stopMusic();
+        return;
+      }
+      if (m.immersive) {
+        m.immersive = false;
+        if (m.on && m.tour) playMusic(m.tour, !!k);
+      }
+      duckMusic(!!k);
+    });
     return () => {
       off();
       stopMusic();
@@ -144,6 +161,11 @@ export function TourProvider({ children }) {
   const stopPlace = (t, idx) => placeById(stopAt(t, idx).id);
 
   // ── Narrar un lugar cualquiera (desde una ficha o el mapa) ──
+  const playImmersive = useCallback((id) => {
+    const im = immersiveById(id);
+    if (im) say(im.story, { key: `immersive:${id}` });
+  }, []);
+
   const playPlace = useCallback((id) => {
     const p = placeById(id);
     if (!p) return;
@@ -410,6 +432,7 @@ export function TourProvider({ children }) {
       skipStep,
       repeatStep,
       playPlace,
+      playImmersive,
       stop: stopSpeaking,
     }),
     // eslint-disable-next-line react-hooks/exhaustive-deps

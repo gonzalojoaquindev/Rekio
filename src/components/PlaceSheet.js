@@ -1,4 +1,5 @@
 // Ficha de un lugar: foto, historia, escuchar, cómo llegar, foto propia.
+import ImmersiveOffer from './ImmersiveOffer';
 import { feeText } from '../money';
 import React from 'react';
 import { Modal, View, Text, ScrollView, TouchableOpacity, StyleSheet, Linking, Pressable, Image } from 'react-native';
@@ -15,7 +16,7 @@ import { LinkedText } from './Glossary';
 import { categoryById, tagById } from '../data/categories';
 import CalibBox from './CalibBox';
 
-export default function PlaceSheet({ placeId, onClose }) {
+export default function PlaceSheet({ placeId, onClose, openTour }) {
   const insets = useSafeAreaInsets();
   const t = useTour();
   const store = useStore();
@@ -122,6 +123,7 @@ export default function PlaceSheet({ placeId, onClose }) {
 
           <Text style={st.storyTitle}>La historia</Text>
           <LinkedText style={st.story} city={p.city}>{p.story}</LinkedText>
+          <ImmersiveOffer placeId={p.id} onOpenExperience={openTour ? (id) => (onClose(), openTour(id)) : null} />
           {!!p.sources && (
             <Text style={[st.feeNote, { marginTop: 12 }]}>
               📚 Fuentes: {p.sources} Las escenas y sonidos que se piden imaginar son recreaciones.

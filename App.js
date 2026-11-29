@@ -95,7 +95,7 @@ function Main() {
           }}
         />
       )}
-      {placeId && <PlaceSheet placeId={placeId} onClose={() => setPlaceId(null)} />}
+      {placeId && <PlaceSheet placeId={placeId} onClose={() => setPlaceId(null)} openTour={(id) => setDetailId(id)} />}
     </View>
   );
 }

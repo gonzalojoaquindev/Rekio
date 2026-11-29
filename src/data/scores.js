@@ -21,7 +21,6 @@ export const SCORES = {
     { at: 14, mood: 'tension' },
     { at: 17, sfx: ['gritos:6'] },
     { at: 21, mood: 'misterio', sfx: ['piano'] },
-    { at: 23, mood: 'calma' },
   ],
   ro_idus_curia: [
     { at: 0, mood: 'misterio', amb: 'ninguno' },
@@ -35,8 +34,7 @@ export const SCORES = {
     { at: 19, sfx: ['golpe'] },
     { at: 22, mood: 'tension', sfx: ['pasos:4'] },
     { at: 23, mood: 'silencio' },
-    { at: 25, mood: 'misterio' },
-    { at: 27, mood: 'calma' },
+    { at: 25, mood: 'calma' },
   ],
   ro_idus_capitolio: [
     { at: 0, mood: 'calma', amb: 'viento' },
@@ -46,7 +44,6 @@ export const SCORES = {
     { at: 11, mood: 'melancolia' },
     { at: 13, mood: 'misterio' },
     { at: 15, sfx: ['golpe'] },
-    { at: 16, mood: 'calma' },
   ],
   ro_idus_foro: [
     { at: 0, mood: 'calma', amb: 'viento' },

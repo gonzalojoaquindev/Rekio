@@ -86,9 +86,9 @@ export const TOURS_ROMA = [
       'Así terminan Los idus de marzo. Caminaste del teatro donde esperaban los conspiradores al lugar donde Roma quemó a César, y viste cómo un asesinato para salvar la República terminó por darle a Roma su primer emperador. Cada lugar tiene una historia. El pasado te habla. Gracias por caminar conmigo.',
     stops: [
       { id: 'ro_idus_pompeyo', optional: false, guide: 'Capítulo uno: la calle curva de Via di Grotta Pinta, a un paso de Campo de Fiori. Si no estás ahí, toca Cómo llegar.' },
-      { id: 'ro_idus_curia', optional: false, guide: 'Capítulo dos: camina hacia el este, unos trescientos metros, hasta las ruinas hundidas de Largo di Torre Argentina.' },
-      { id: 'ro_idus_capitolio', optional: false, guide: 'Capítulo tres: sigue hacia el este por la Vía delle Botteghe Oscure hasta la Plaza Venecia, y sube la escalinata suave de la Cordonata hasta la plaza del Capitolio.' },
-      { id: 'ro_idus_foro', optional: false, guide: 'Capítulo cuatro: rodea el palacio del fondo por la derecha. A pocos pasos hay una terraza sobre el Foro Romano.' },
+      { id: 'ro_idus_curia', optional: false, guide: 'Capítulo dos. Los conspiradores esperan a César en la sala del Senado. Vamos allá: camina hacia el este, unos trescientos metros, hasta las ruinas hundidas de Largo di Torre Argentina.' },
+      { id: 'ro_idus_capitolio', optional: false, guide: 'Capítulo tres. Los asesinos huyen hacia la colina del Capitolio. Síguelos: camina hacia el este por la Vía delle Botteghe Oscure hasta la Plaza Venecia, y sube la escalinata suave de la Cordonata hasta la plaza del Capitolio.' },
+      { id: 'ro_idus_foro', optional: false, guide: 'Capítulo cuatro. Pocos días después, Roma despide a César en el Foro. Rodea el palacio del fondo por la derecha: a pocos pasos hay una terraza sobre el Foro Romano.' },
     ],
   },
 ];

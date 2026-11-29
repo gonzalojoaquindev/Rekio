@@ -716,8 +716,7 @@ export const ROMA = [
       'Pero las horas pasan y César no llega. Esa noche, su esposa Calpurnia soñó que lo tenía muerto en sus brazos, y le rogó que no saliera. Además, un adivino llamado Espurina le había advertido que se cuidara de un peligro que no pasaría de los idus de marzo. ' +
       'En el pórtico, los conspiradores esperan. Si alguien los delató, están perdidos. Uno de ellos, Décimo Bruto, en quien César confía, sale hacia su casa para convencerlo de venir. ' +
       'Por fin se oye el murmullo de una multitud. César viene en una litera. Por el camino, un hombre llamado Artemidoro le pone en la mano un papel que revela el complot. César lo guarda sin leerlo. ' +
-      'Y al pasar junto al adivino, se burla: los idus de marzo ya llegaron. Sí, responde Espurina, han llegado, pero no han pasado. ' +
-      'Camina hacia el este, unos trescientos metros. Vamos a donde estaba esa sala.',
+      'Y al pasar junto al adivino, se burla: los idus de marzo ya llegaron. Sí, responde Espurina, han llegado, pero no han pasado.',
   }),
   R({
     id: 'ro_idus_curia',
@@ -727,15 +726,14 @@ export const ROMA = [
     jp: 'Area Sacra di Largo Argentina',
     lat: 41.89567, lng: 12.4769, radius: 50,
     story:
-      'Asómate a la baranda. Bajo la calle están los templos que rodeaban el pórtico de Pompeyo, y en un extremo de las ruinas estaba la Curia, la sala donde el Senado se reunía ese día. ' +
+      'Asómate a la baranda. Bajo la calle están los templos que rodeaban el pórtico de Pompeyo, y en un extremo de las ruinas estaba la Curia, la sala donde el Senado se reunió el 15 de marzo del año 44 antes de Cristo. ' +
       'Antes de entrar, un conspirador, Trebonio, se lleva aparte a Marco Antonio, el leal amigo de César, y lo entretiene conversando afuera. César entra solo. Los senadores se ponen de pie. Se sienta en su silla dorada, bajo una gran estatua de Pompeyo, su antiguo rival, muerto cuatro años antes. ' +
       'Un senador, Tilio Cimbro, se acerca a pedirle el perdón de su hermano desterrado. Los demás lo rodean como si apoyaran el pedido. César se niega. Entonces Cimbro le agarra la toga y se la baja de los hombros. Es la señal. ' +
       'Casca ataca primero, por la espalda, y lo hiere cerca del cuello. César le agarra el brazo. Pero llegan los demás, por todos lados. Cuando ve a Bruto entre ellos, deja de defenderse y se cubre la cabeza con la toga. ' +
       'El historiador Suetonio cuenta que solo dejó escapar un gemido. Otros dicen que le habló a Bruto en griego: kai su, teknon. ¿Tú también, hijo? La frase en latín que todos conocen la inventaron siglos después. ' +
       'Recibe veintitrés puñaladas. Su médico dirá que solo una fue mortal. Cae a los pies de la estatua de Pompeyo, que queda manchada de sangre. ' +
       'Los senadores que no estaban en el complot huyen. La sala queda vacía. Y el hombre más poderoso del mundo queda tendido en el suelo, solo. ' +
-      'Siglos después, el emperador Augusto, hijo adoptivo de César, mandó cerrar esta sala para siempre. En 2012, unos arqueólogos españoles hallaron aquí una estructura de hormigón que podría marcar el lugar exacto donde cayó. ' +
-      'Ahora camina hacia el este y sube a la colina del Capitolio. Es lo que hicieron los asesinos.',
+      'Siglos después, el emperador Augusto, hijo adoptivo de César, mandó cerrar esta sala para siempre. En 2012, unos arqueólogos españoles hallaron aquí una estructura de hormigón que podría marcar el lugar exacto donde cayó.',
   }),
   R({
     id: 'ro_idus_capitolio',
@@ -746,13 +744,12 @@ export const ROMA = [
     lat: 41.89335, lng: 12.48268, radius: 50,
     story:
       'Estás en la cima del Capitolio. Aquí arriba, en el año 44 antes de Cristo, se alzaba el templo de Júpiter, el más sagrado de Roma. ' +
-      'Esa tarde, los conspiradores salen de la sala y cruzan la ciudad con los puñales todavía en la mano. Gritan libertad. Esperan que el pueblo los aclame como a los salvadores de la República. ' +
+      'La tarde del 15 de marzo, con Julio César recién asesinado en el Senado, los conspiradores salen de la sala y cruzan la ciudad con los puñales todavía en la mano. Gritan libertad. Esperan que el pueblo los aclame como a los salvadores de la República. ' +
       'Pero las calles se vacían. Los comerciantes cierran sus tiendas. Nadie sale a celebrar. ' +
       'Asustados, los asesinos suben a esta colina y se atrincheran en el templo, protegidos por gladiadores contratados. Desde aquí se ve el Foro. Bruto baja a hablarle a la gente y lo escuchan en silencio, sin aplaudir. ' +
       'Mientras tanto, abajo, el cuerpo de César sigue tirado en la sala vacía. Más tarde, tres esclavos lo levantan y lo llevan a su casa en una litera, con un brazo colgando hacia afuera. ' +
       'Marco Antonio, que había escapado disfrazado, se reúne con los conspiradores y se llega a un acuerdo: habrá perdón para los asesinos, pero las leyes de César seguirán vigentes, y tendrá un funeral público. ' +
-      'Los conspiradores creen que ganaron. No saben que ese funeral será su perdición. ' +
-      'Rodea el palacio del centro por la derecha, por la calle que baja junto a él. A pocos pasos hay una terraza sobre el Foro.',
+      'Los conspiradores creen que ganaron. No saben que ese funeral será su perdición.',
   }),
   R({
     id: 'ro_idus_foro',
@@ -763,7 +760,7 @@ export const ROMA = [
     lat: 41.89288, lng: 12.48389, radius: 35,
     story:
       'Desde esta terraza ves el Foro Romano. Busca al fondo de la plaza, un poco a la izquierda, una construcción baja con un techo moderno: ese es el templo de Julio César. ' +
-      'Unos días después del asesinato, el cuerpo de César es llevado al Foro para su funeral. Una multitud llena la plaza. Marco Antonio sube a la tribuna de los oradores. ' +
+      'Unos días después del asesinato de Julio César, su cuerpo es llevado al Foro para su funeral. Una multitud llena la plaza. Marco Antonio sube a la tribuna de los oradores. ' +
       'No necesita atacar a nadie. Primero lee el testamento de César: deja sus jardines al otro lado del Tíber al pueblo de Roma, y una suma de dinero a cada ciudadano. La gente empieza a murmurar. Entre los herederos aparece Décimo Bruto, uno de sus asesinos. ' +
       'Entonces Antonio levanta la toga de César, desgarrada por las puñaladas y manchada de sangre, y la muestra a la multitud. ' +
       'Estalla la furia. La gente arranca bancos, mesas y tablas de las tiendas, los amontona ahí abajo, en el Foro, y prende fuego al cuerpo de César. Actores y músicos arrojan sus ropas a las llamas. Veteranos de sus legiones lanzan sus armas. Con antorchas en la mano, la multitud corre a quemar las casas de los asesinos. ' +

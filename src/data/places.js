@@ -101,12 +101,10 @@ export const PLACES = [
     lat: 35.00367,
     lng: 135.77505,
     radius: 35,
-    type: 'recreacion',
     story:
-      'Estás en la entrada de Hanamikoji, y esa casa de muros rojo oscuro en la esquina es la Ichiriki, la casa de té más famosa de Gion. Lo que sigue es una recreación, basada en las costumbres y leyendas del lugar. ' +
-      'Kioto, primavera de 1865. Faltan tres años para que caiga el shogunato. Un samurái de un dominio del sur camina por esta calle sin linterna, con el sombrero bajo. La ciudad está llena de espías y de patrullas. Se detiene frente a esta puerta. ' +
-      'Adentro nadie pregunta nombres: aquí solo entra quien viene presentado por un cliente conocido. Esa regla, ichigen-san okotowari, no se atiende a desconocidos, sigue vigente hoy. Le sirven sake, una geiko toca el shamisen y, entre canciones, los hombres hablan en voz baja de alianzas que cambiarán Japón. La tradición dice que figuras como Saigō Takamori y Ōkubo Toshimichi se reunieron en esta casa. ' +
-      'Y hay una leyenda más antigua: aquí, a comienzos del siglo dieciocho, Ōishi Kuranosuke, líder de los famosos 47 rōnin, habría fingido una vida de borracheras para engañar a los espías de su enemigo, mientras planeaba vengar a su señor. ' +
+      'Estás en la entrada de Hanamikoji, la calle más elegante de Gion, y esa casa de muros rojo oscuro en la esquina es la Ichiriki, la casa de té más famosa de Kioto. Lleva más de trescientos años recibiendo a sus clientes con geiko y maiko. ' +
+      'El rojo de sus muros es bengara, un pigmento de óxido de hierro típico de las casas antiguas de Kioto. Y adentro rige una regla que sigue vigente hoy: ichigen-san okotowari, no se atiende a desconocidos. Solo entra quien viene presentado por un cliente de confianza, y la cuenta se paga después, a veces meses más tarde. ' +
+      'Por aquí pasó la historia de Japón. La tradición dice que en el siglo diecinueve se reunieron en esta casa samuráis como Saigō Takamori y Ōkubo Toshimichi, que planeaban la caída del shogunato. Y es famosa por una leyenda aún más antigua, la de los 47 rōnin. ' +
       'Un último secreto. Se cuenta que la casa se llamaba antes Man-ya, escrita con el carácter del número diez mil. Si partes ese carácter en dos, obtienes los de uno y fuerza: ichi y riki. Ichiriki.',
   },
   {

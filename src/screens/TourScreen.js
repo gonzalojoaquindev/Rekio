@@ -1,3 +1,4 @@
+import ImmersiveOffer from '../components/ImmersiveOffer';
 import { feeText } from '../money';
 import React, { useEffect, useMemo, useState } from 'react';
 import { View, Text, ScrollView, TouchableOpacity, StyleSheet, Linking, Dimensions } from 'react-native';
@@ -241,6 +242,7 @@ export default function TourScreen({ openPlace, openTour, goPassport }) {
             </TouchableOpacity>
 
             <TermChips text={p.story} city={p.city} label={`En ${def.unit === 'capitulo' ? 'este capítulo' : 'esta parada'}`} />
+            {def.unit !== 'capitulo' && tour.phase !== 'going' && <ImmersiveOffer placeId={p.id} onOpenExperience={openTour} />}
 
             {!!serverUrlFor(store.settings) && (
               <TouchableOpacity style={st.askBtn} onPress={() => setAsking(true)} accessibilityLabel="Hacer una pregunta">

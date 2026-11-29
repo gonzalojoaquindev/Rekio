@@ -1,0 +1,80 @@
+// Historias inmersivas: piezas propias, ligadas a un lugar. Un recorrido turístico las ofrece como
+// complemento al llegar a ese lugar, y una experiencia histórica las encadena como capítulos.
+// Cada historia se entiende sola: el hilo entre capítulos va en las indicaciones de la experiencia.
+// - placeId: el lugar donde se ofrece
+// - story: el texto; o chapterOf: el capítulo de una experiencia cuyo texto (y partitura e ilustración) reutiliza
+// - experience: la experiencia a la que pertenece (para ofrecer «escuchar la historia completa»)
+// - palette: la paleta musical (tools/moods/<paleta>) para grabarla
+// - score: momentos sonoros por frase (ver data/scores.js)
+export const IMMERSIVE = [
+  {
+    id: 'im_ichiriki_ronin',
+    placeId: 'ichiriki',
+    title: 'Los 47 rōnin',
+    subtitle: 'Kioto y Edo, 1701–1703',
+    palette: 'japon',
+    sources: 'Muro Kyūsō, «Akō gijinroku» (1703); Kanadehon Chūshingura (1748); Henry D. Smith II, «The Trouble with Terasaka» (2004)',
+    story:
+      'Esta es la historia de venganza más famosa de Japón. Ocurrió de verdad, aunque con los siglos se llenó de leyendas, y te diré cuáles son cuáles. ' +
+      'Castillo de Edo, la actual Tokio, primavera de 1701. En un pasillo del palacio del shōgun, un joven señor feudal, Asano Naganori, señor de Akō, desenvaina su espada y hiere a un alto funcionario, Kira Yoshinaka. Nadie sabe con certeza por qué. Se dice que Kira lo había humillado una y otra vez. ' +
+      'Desenvainar un arma dentro del castillo está prohibido. Ese mismo día, a Asano se le ordena hacerse el seppuku, el suicidio ritual. Su feudo es confiscado. Kira, en cambio, no recibe castigo. ' +
+      'De un día para otro, unos trescientos samuráis de Asano se quedan sin señor. Se convierten en rōnin, samuráis errantes, sin amo y sin honor. ' +
+      'Su líder es el consejero principal de Akō, Ōishi Kuranosuke. Ōishi se instala en Yamashina, a las afueras de Kioto, y empieza a frecuentar las casas de té de Gion. ' +
+      'Ahora imagina esta calle una noche de invierno. Desde la casa de té llegan risas y el sonido del shamisen. Adentro, un hombre de cuarenta y tantos años pide más sake, canta, juega con las geiko y pierde el conocimiento de tanto beber. Es Ōishi Kuranosuke. ' +
+      'Afuera, en la oscuridad, lo vigilan espías. Kira teme una venganza, y sus hombres siguen a Ōishi a todas partes. Lo que ven los tranquiliza: el gran samurái de Akō se ha convertido en un borracho. ' +
+      'La leyenda cuenta que un día un samurái de Satsuma lo encontró tirado en la calle, ebrio, y lo escupió en la cara por traicionar la memoria de su señor. Ōishi no respondió. ' +
+      'Lo que nadie sabe es que todo es una actuación. Mientras finge, Ōishi reúne en secreto a los hombres que siguen fieles. Algunos abandonan. Al final quedan cuarenta y siete. ' +
+      'Edo, una madrugada de enero de 1703, el día catorce del último mes del año según el calendario japonés. Es casi el amanecer y la nieve cubre la ciudad. Los cuarenta y siete rōnin, vestidos como bomberos, rodean la mansión de Kira. Al toque de un tambor, atacan por dos puertas a la vez. ' +
+      'Después de horas de combate, encuentran a Kira escondido en un cobertizo para el carbón. Ōishi lo reconoce por una cicatriz: la herida que le hizo su señor en el castillo. Le ofrece morir con honor, haciéndose el seppuku. Kira no responde. Ōishi le corta la cabeza. ' +
+      'Al amanecer, los rōnin cruzan Edo en silencio, con la cabeza de Kira, hasta el templo Sengaku-ji, donde está enterrado su señor. La lavan en un pozo y la depositan ante su tumba. Su venganza está cumplida. Luego se entregan a las autoridades. ' +
+      'Japón entero se divide. Para muchos son héroes, el ejemplo perfecto de lealtad. Pero han desafiado la ley del shōgun. ' +
+      'Después de semanas de debate, el gobierno decide: se les concede morir como samuráis. El 20 de marzo de 1703, cuarenta y seis de ellos se hacen el seppuku. El que falta, Terasaka Kichiemon, el de menor rango, se había separado del grupo después del ataque, y vivió hasta los ochenta y tantos años. Nadie sabe bien por qué. ' +
+      'Los rōnin fueron enterrados junto a su señor en Sengaku-ji, en Tokio. Todavía hoy, cada día, la gente les lleva incienso. ' +
+      'Su historia se convirtió en la obra de teatro más famosa de Japón, el Chūshingura. Uno de sus actos ocurre aquí, en la Ichiriki, donde Ōishi finge su vida de borracheras. Y cada 20 de marzo, el aniversario de su muerte, la casa de té todavía recuerda a su cliente más famoso.',
+    score: [
+      { at: 0, mood: 'calma', amb: 'viento', sfx: ['templo'] },
+      { at: 2, mood: 'tension', sfx: ['subida:2'] },
+      { at: 3, sfx: ['golpe'] },
+      { at: 7, mood: 'melancolia' },
+      { at: 12, mood: 'misterio' },
+      { at: 14, mood: 'calma', amb: 'grillos', sfx: ['shamisen:14'] },
+      { at: 18, mood: 'misterio' },
+      { at: 21, mood: 'melancolia' },
+      { at: 23, mood: 'tension' },
+      { at: 27, mood: 'epico', amb: 'viento', sfx: ['redoble:3'] },
+      { at: 30, sfx: ['batalla:8'] },
+      { at: 31, mood: 'tension' },
+      { at: 35, sfx: ['golpe'] },
+      { at: 36, mood: 'melancolia', sfx: ['templo'] },
+      { at: 40, mood: 'misterio' },
+      { at: 43, mood: 'melancolia' },
+      { at: 47, mood: 'calma' },
+      { at: 49, sfx: ['shamisen:10'] },
+    ],
+  },
+  // Capítulos de «Los idus de marzo» que también se ofrecen sueltos en los recorridos de Roma
+  {
+    id: 'im_idus_curia',
+    placeId: 'ro_argentina',
+    title: 'Los idus de marzo: el asesinato de César',
+    subtitle: 'Roma, 15 de marzo del 44 a. C.',
+    chapterOf: 'ro_idus_curia',
+    experience: 'roma-idus',
+  },
+  {
+    id: 'im_idus_capitolio',
+    placeId: 'ro_campidoglio',
+    title: 'Los idus de marzo: la huida al Capitolio',
+    subtitle: 'Roma, 15 de marzo del 44 a. C.',
+    chapterOf: 'ro_idus_capitolio',
+    experience: 'roma-idus',
+  },
+  {
+    id: 'im_idus_foro',
+    placeId: 'ro_belvedere_foro',
+    title: 'Los idus de marzo: el funeral de César',
+    subtitle: 'Roma, marzo del 44 a. C.',
+    chapterOf: 'ro_idus_foro',
+    experience: 'roma-idus',
+  },
+];

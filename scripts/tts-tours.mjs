@@ -24,6 +24,11 @@ const { PLACES } = await import(join(TMP, 'places.mjs'));
 const { textKey } = await import(join(TMP, 'textkey.mjs'));
 const { tourTexts, previewText, navPhrases } = await import(join(TMP, 'narrationTexts.mjs'));
 const placeById = (id) => PLACES.find((p) => p.id === id);
+const { IMMERSIVE } = await import(join(TMP, 'immersive.mjs'));
+const { SCORES } = await import(join(TMP, 'scores.mjs'));
+const { CITIES } = await import(join(TMP, 'tours.mjs'));
+// Paleta musical por país (tools/moods/<paleta>); sin paleta se usa la general
+const paletteFor = (place) => ({ JP: 'japon' })[(CITIES.find((c) => c.id === (place && place.city)) || {}).cc];
 
 // Manifiesto anterior: se conserva lo ya grabado
 const prevPath = 'src/data/audio-manifest.json';
@@ -76,7 +81,7 @@ async function synthWav(text, voice, rate, path) {
 // Historia inmersiva: graba frase por frase, une con pausas y mezcla la banda sonora de su partitura.
 // Devuelve { mixed, voiceOnly } (MP3)
 const splitS = (t) => (t.match(/[^.!?…]+[.!?…]+[»"”)]*\s*|[^.!?…]+$/g) || [t]).map((x) => x.trim()).filter(Boolean);
-async function scored(text, score) {
+async function scored(text, score, palette) {
   const texts = splitS(text);
   const dir = `/tmp/frases-${textKey(text)}`;
   mkdirSync(dir, { recursive: true });
@@ -86,7 +91,7 @@ async function scored(text, score) {
     await synthWav(texts[i], EPIC.voice, EPIC.rate, f);
     files.push(f);
   }
-  const job = { sentences: files, texts, voice: `${dir}/voz.wav`, out: `${dir}/mezcla.wav`, cues: score || [] };
+  const job = { sentences: files, texts, voice: `${dir}/voz.wav`, out: `${dir}/mezcla.wav`, cues: score || [], palette };
   writeFileSync(`${dir}/job.json`, JSON.stringify(job));
   execFileSync('python3', ['tools/score.py', `${dir}/job.json`], { stdio: 'inherit' });
   execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-i', `${dir}/mezcla.wav`, '-af', 'loudnorm=I=-16:TP=-1.5', '-c:a', 'libmp3lame', '-b:a', '96k', `${dir}/mezcla.mp3`]);
@@ -145,7 +150,7 @@ for (const id of TOURS) {
       let buf;
       if (epic && scores.has(t)) {
         // con banda sonora (voz «Algenib») y solo voz («Algenib-voz», para quien desactive los efectos)
-        const r = await scored(t, scores.get(t));
+        const r = await scored(t, scores.get(t), paletteFor(placeById(tour.stops[0].id)));
         buf = r.mixed;
         // tiempos de cada frase (para el editor de sonido de la app)
         manifest.timings = manifest.timings || {};
@@ -166,6 +171,46 @@ for (const id of TOURS) {
     }
     manifest.tours[id][voice] = { files, bytes };
     console.log(`${id} · ${voice}: ${files.length} audios, ${(bytes / 1e6).toFixed(1)} MB`);
+  }
+  // Historias inmersivas que el recorrido ofrece en sus paradas: se graban una vez (voz épica con banda
+  // sonora). Si reutilizan un capítulo ya grabado por su experiencia, se usa ese mismo audio.
+  const ims = epic ? [] : tour.stops.flatMap((s) => IMMERSIVE.filter((im) => im.placeId === s.id));
+  delete manifest.tours[id].extra;
+  delete manifest.tours[id]['extra-voz'];
+  if (ims.length) {
+    const ex = { files: [], bytes: 0 };
+    const exv = { files: [], bytes: 0 };
+    const V = EPIC.voice;
+    const VV = `${V}-voz`;
+    for (const im of ims) {
+      const ch = im.chapterOf ? placeById(im.chapterOf) : null;
+      const text = (im.story || (ch && ch.story) || '').trim();
+      const k = textKey(text);
+      manifest.voices[V] = manifest.voices[V] || {};
+      manifest.voices[VV] = manifest.voices[VV] || {};
+      let mixedBytes = text.length * 1000;
+      let voiceBytes = text.length * 600;
+      if (!(im.chapterOf && manifest.voices[V][k] && manifest.voices[VV][k])) {
+        const r = await scored(text, im.score || SCORES[im.chapterOf || im.id] || [], im.palette || paletteFor(placeById(im.placeId)));
+        writeFileSync(join(OUT, `${V}-${k}.mp3`), r.mixed);
+        writeFileSync(join(OUT, `${VV}-${k}.mp3`), r.voiceOnly);
+        manifest.voices[V][k] = `${V}-${k}.mp3`;
+        manifest.voices[VV][k] = `${VV}-${k}.mp3`;
+        manifest.timings = manifest.timings || {};
+        manifest.timings[k] = r.timing;
+        mixedBytes = r.mixed.length;
+        voiceBytes = r.voiceOnly.length;
+        chars += text.length;
+        made++;
+        console.log(`${id} · historia inmersiva grabada: ${im.title}`);
+      } else console.log(`${id} · historia inmersiva reutilizada: ${im.title}`);
+      ex.files.push(manifest.voices[V][k]);
+      ex.bytes += mixedBytes;
+      exv.files.push(manifest.voices[VV][k]);
+      exv.bytes += voiceBytes;
+    }
+    manifest.tours[id].extra = ex;
+    manifest.tours[id]['extra-voz'] = exv;
   }
 }
 // Frase de muestra de cada voz (para elegirla en Perfil)
