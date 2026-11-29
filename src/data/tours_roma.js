@@ -91,4 +91,131 @@ export const TOURS_ROMA = [
       { id: 'ro_idus_foro', optional: false, guide: 'Capítulo cuatro. Pocos días después, Roma despide a César en el Foro. Rodea el palacio del fondo por la derecha: a pocos pasos hay una terraza sobre el Foro Romano.' },
     ],
   },
+  {
+    id: 'roma-incendio',
+    city: 'roma',
+    category: 'Historias inmersivas',
+    badge: 'Historia',
+    unit: 'capitulo',
+    description: 'Julio del año 64: Roma arde seis días. Nerón, su Casa Dorada y los culpables que eligió, en cuatro capítulos del Circo Máximo al Coliseo.',
+    cover: 'ro_inc_domus',
+    stamp: { shape: 'circle', color: '#B4441B', icon: 'flame' },
+    name: 'Roma: el gran incendio',
+    intro:
+      'Bienvenido a Roma. Esta es una historia real en cuatro capítulos, y cada uno empieza al llegar a su lugar. Los hechos vienen de los historiadores Tácito, Suetonio y Dión Casio; donde no coinciden, te lo diré. Las escenas y los sonidos son recreaciones. Ponte los audífonos y viajemos al verano del año 64.',
+    outro:
+      'Así termina El gran incendio. Caminaste del lugar donde empezó el fuego al anfiteatro que nació de sus cenizas, y viste cómo un emperador perdió a su pueblo. Cada lugar tiene una historia. El pasado te habla. Gracias por caminar conmigo.',
+    stops: [
+      { id: 'ro_inc_circo', optional: false, guide: 'Capítulo uno: el extremo del Circo Máximo más cercano al Coliseo, junto a la torre medieval. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'ro_inc_valle', optional: false, guide: 'Capítulo dos. El fuego sube por el valle hacia los palacios. Síguelo: camina por la Vía de San Gregorio, la avenida arbolada entre las dos colinas, hacia el Coliseo.' },
+      { id: 'ro_inc_domus', optional: false, guide: 'Capítulo tres. Sobre las cenizas, Nerón construye su palacio. Pasa junto al Coliseo y sube al parque del Colle Oppio, la colina con jardines frente a él.' },
+      { id: 'ro_inc_coliseo', optional: false, guide: 'Capítulo cuatro. Lo que vino después de Nerón. Baja del parque hacia el Coliseo y detente frente a él, del lado de la colina.' },
+    ],
+  },
+  {
+    id: 'roma-saqueo',
+    city: 'roma',
+    category: 'Historias inmersivas',
+    badge: 'Historia',
+    unit: 'capitulo',
+    description: '6 de mayo de 1527: las tropas del emperador asaltan el Vaticano. La Guardia Suiza, la huida del papa por el pasadizo y el castillo sitiado.',
+    cover: 'ro_saq_passetto',
+    stamp: { shape: 'circle', color: '#5B4A2E', icon: 'helmet' },
+    name: 'Roma: el saqueo de 1527',
+    intro:
+      'Bienvenido al Vaticano. Esta es una historia real en cuatro capítulos, y cada uno empieza al llegar a su lugar. Los hechos vienen de testigos de la época, como el orfebre Benvenuto Cellini y el obispo Paolo Giovio; donde no coinciden, te lo diré. Las escenas y los sonidos son recreaciones. Ponte los audífonos y viajemos a la primavera de 1527.',
+    outro:
+      'Así termina El saqueo de Roma. Caminaste de la muralla asaltada al castillo donde el papa vio arder su ciudad. Y cada 6 de mayo, la Guardia Suiza todavía lo recuerda. Cada lugar tiene una historia. El pasado te habla. Gracias por caminar conmigo.',
+    stops: [
+      { id: 'ro_saq_muralla', optional: false, guide: 'Capítulo uno: la Puerta del Santo Espíritu, en la muralla del Borgo, al sur de la Plaza de San Pedro. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'ro_saq_sanpedro', optional: false, guide: 'Capítulo dos. Los invasores corren hacia la basílica. Ve tras ellos: camina hacia el norte hasta la Plaza de San Pedro y entra por el lado izquierdo de la columnata.' },
+      { id: 'ro_saq_passetto', optional: false, guide: 'Capítulo tres. El papa tiene que huir. Sal de la plaza hacia el castillo por la Vía dei Corridori, junto a la muralla.' },
+      { id: 'ro_saq_castillo', optional: false, guide: 'Capítulo cuatro. El refugio del papa. Sigue la muralla hasta el final, hasta el gran castillo redondo.' },
+    ],
+  },
+  {
+    id: 'roma-circo',
+    city: 'roma',
+    category: 'Historias inmersivas',
+    badge: 'Historia',
+    unit: 'capitulo',
+    description: 'Un día de juegos en el Coliseo, del amanecer en la escuela de gladiadores al combate de Vero y Prisco ante el emperador Tito.',
+    cover: 'ro_pan_ludus',
+    stamp: { shape: 'circle', color: '#8A2B2B', icon: 'helmet' },
+    name: 'Pan y circo: un día en el Coliseo',
+    intro:
+      'Bienvenido al Coliseo. Vamos a vivir un día de juegos, del amanecer a la tarde, en cuatro capítulos alrededor del anfiteatro. Los hechos vienen de los escritores romanos, como el poeta Marcial, y de la arqueología. Las escenas y los sonidos son recreaciones. Ponte los audífonos y viajemos al año 80.',
+    outro:
+      'Así termina Pan y circo. Viviste un día entero de juegos, de la escuela de gladiadores al combate que terminó sin perdedor. Cada lugar tiene una historia. El pasado te habla. Gracias por caminar conmigo.',
+    stops: [
+      { id: 'ro_pan_ludus', optional: false, guide: 'Capítulo uno: las ruinas hundidas del Ludus Magnus, en la Vía Labicana, a un costado del Coliseo. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'ro_pan_entrada', optional: false, guide: 'Capítulo dos. Amanece y la multitud llega al anfiteatro. Camina hasta el lado norte del Coliseo, el que da a la Vía de los Foros Imperiales, y mira los números sobre los arcos.' },
+      { id: 'ro_pan_meta', optional: false, guide: 'Capítulo tres. Mediodía. Rodea el Coliseo hacia el Arco de Constantino y busca en el suelo el círculo de la antigua fuente.' },
+      { id: 'ro_pan_tarde', optional: false, guide: 'Capítulo cuatro. La tarde de los gladiadores. Sigue rodeando el Coliseo por el lado sur, el que da a la colina del Celio.' },
+    ],
+  },
+  {
+    id: 'roma-noche',
+    city: 'roma',
+    category: 'De noche',
+    badge: 'Nuevo',
+    description: 'Roma iluminada: la terraza sobre el Foro, la Fontana di Trevi casi vacía, el Panteón, la Plaza Navona y el puente de los ángeles.',
+    cover: 'ro_ponte_angelo',
+    stamp: { shape: 'pill', color: '#23305E', icon: 'moon' },
+    name: 'Roma de noche',
+    intro:
+      'Buenas noches, Roma. De noche la ciudad cambia: las ruinas se iluminan, las plazas se llenan de música y la Fontana di Trevi, después de las diez, es casi tuya. Vamos del Capitolio al puente de Sant’Angelo, unos tres kilómetros a pie. Te voy guiando.',
+    outro:
+      'Aquí termina Roma de noche. Del Foro iluminado al castillo del ángel, viste la ciudad como la ven los romanos cuando se van los turistas. Gracias por caminar conmigo, y buenas noches.',
+    stops: [
+      { id: 'ro_campidoglio', optional: false, guide: 'Primera parada: la plaza del Capitolio. Sube la escalinata suave de la Cordonata, junto al gran monumento blanco de la Plaza Venecia. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'ro_belvedere_foro', optional: false, guide: 'Rodea el palacio del fondo por la derecha. A pocos pasos está la terraza sobre el Foro iluminado.' },
+      { id: 'ro_trevi', optional: false, guide: 'Baja a la Plaza Venecia y toma la Vía del Corso hacia el norte. A unos seiscientos metros, dobla a la derecha y sigue el sonido del agua hasta la Fontana di Trevi.' },
+      { id: 'ro_pantheon', optional: false, guide: 'Cruza de vuelta la Vía del Corso hacia el oeste y sigue los letreros al Pantheon, unos quinientos metros.' },
+      { id: 'ro_navona', optional: false, guide: 'Sal por detrás del Panteón hacia el oeste. En unos cinco minutos llegas a la Plaza Navona.' },
+      { id: 'ro_ponte_angelo', optional: false, guide: 'Para terminar, sal de la plaza por el norte y camina hacia el río, unos seiscientos metros, hasta el puente de los ángeles, frente al castillo iluminado.' },
+    ],
+  },
+  {
+    id: 'roma-aventino',
+    city: 'roma',
+    category: 'Barrios',
+    badge: 'Nuevo',
+    description: 'La Roma tranquila: la Boca de la Verdad, el Circo Máximo, el jardín de los naranjos, la cerradura más famosa y el mercado de Testaccio.',
+    cover: 'ro_aranci',
+    stamp: { shape: 'hex', color: '#C76B1E', icon: 'keyhole' },
+    name: 'Aventino y Testaccio',
+    intro:
+      'Bienvenido a la Roma que muchos turistas no ven. Vamos de la Boca de la Verdad a la colina del Aventino, el barrio más tranquilo de la ciudad, y terminamos comiendo en Testaccio, el barrio de la cocina romana. Son unos dos kilómetros y medio. Te voy guiando.',
+    outro:
+      'Aquí termina el recorrido por el Aventino y Testaccio. Viste Roma por una cerradura y terminaste donde comen los romanos. Buen provecho, y gracias por caminar conmigo.',
+    stops: [
+      { id: 'ro_bocca', optional: false, guide: 'Primera parada: la Boca de la Verdad, en el pórtico de la iglesia de Santa María in Cosmedin, junto al río. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'ro_circo', optional: false, guide: 'Cruza la avenida hacia el este. El gran prado alargado es el Circo Máximo.' },
+      { id: 'ro_aranci', optional: false, guide: 'Sube a la colina del Aventino por la calle empinada del Clivo dei Publicii, a la derecha del circo. Arriba, sigue los letreros al Giardino degli Aranci.' },
+      { id: 'ro_aventino', optional: false, guide: 'Sal del jardín y sigue la calle de Santa Sabina hacia el sur, unos trescientos metros, hasta una plaza con un portón verde.' },
+      { id: 'ro_testaccio', optional: false, guide: 'Para terminar, baja de la colina hacia el sur, hacia el barrio de Testaccio. El mercado está a unos quince minutos a pie.' },
+    ],
+  },
+  {
+    id: 'roma-monti',
+    city: 'roma',
+    category: 'Basílicas',
+    badge: 'Nuevo',
+    description: 'De Santa María la Mayor a San Juan de Letrán: el barrio más antiguo de Roma, el Moisés de Miguel Ángel y una iglesia con tres pisos de historia.',
+    cover: 'ro_laterano',
+    stamp: { shape: 'square', color: '#5E3A8E', icon: 'dome' },
+    name: 'Monti y las grandes basílicas',
+    intro:
+      'Bienvenido. Vamos a recorrer la Roma de las grandes basílicas, a pocas cuadras de la estación Termini. Pasaremos por el barrio de Monti, el Moisés de Miguel Ángel y bajaremos dos mil años bajo tierra, para terminar en la catedral de Roma. Son unos tres kilómetros. Te voy guiando.',
+    outro:
+      'Aquí termina el recorrido. Pasaste por cuatro basílicas, un barrio de dos mil años y un templo secreto bajo tierra. Gracias por caminar conmigo.',
+    stops: [
+      { id: 'ro_maggiore', optional: false, guide: 'Primera parada: la basílica de Santa María la Mayor, a cinco minutos de la estación Termini. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'ro_monti', optional: false, guide: 'Baja hacia el suroeste por la Vía Urbana, una calle tranquila de tiendas pequeñas, hasta la plaza con fuente de la Virgen de los Montes.' },
+      { id: 'ro_vincoli', optional: false, guide: 'Sube por la Vía del Boschetto y las escaleras de la Vía di San Francesco di Paola, bajo un arco. Arriba está la plaza de San Pedro Encadenado.' },
+      { id: 'ro_clemente', optional: false, guide: 'Baja hacia el Coliseo y toma la Vía Labicana hacia el este, unos quinientos metros. La basílica de San Clemente está a la izquierda.' },
+      { id: 'ro_laterano', optional: false, guide: 'Para terminar, sigue la Vía di San Giovanni in Laterano hacia el este, unos setecientos metros, hasta la gran fachada blanca de la catedral de Roma.' },
+    ],
+  },
 ];

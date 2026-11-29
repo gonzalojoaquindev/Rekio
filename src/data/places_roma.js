@@ -700,6 +700,210 @@ export const ROMA = [
       'Prueba un supplì: una croqueta de arroz con salsa de tomate y mozzarella en el centro, que al partirla se estira como un cable de teléfono.',
   }),
 
+  R({
+    id: 'ro_vincoli',
+    photo: ['it:San Pietro in Vincoli', 'en:San Pietro in Vincoli'],
+    name: 'San Pedro Encadenado y el Moisés',
+    jp: 'San Pietro in Vincoli',
+    lat: 41.89385, lng: 12.49295, radius: 35,
+    cat: 'templos', tags: ['gratis', 'lluvia', 'corto'],
+    mins: 20,
+    best: 'Por la mañana; cierra al mediodía',
+    short: 'Una iglesia escondida con el Moisés de Miguel Ángel y las cadenas que, según la tradición, ataron a San Pedro.',
+    story:
+      'Esta iglesia sencilla, escondida en lo alto de una escalinata, guarda dos tesoros. El primero está bajo el altar: unas cadenas que, según la tradición, ataron a San Pedro. La leyenda cuenta que se juntaron las de su prisión en Jerusalén con las de su prisión en Roma, y se fundieron solas en una sola cadena. La emperatriz Eudoxia levantó esta basílica en el siglo quinto para guardarlas. ' +
+      'El segundo tesoro es el Moisés de Miguel Ángel, tallado hacia 1515 para la tumba del papa Julio Segundo. La tumba iba a tener más de cuarenta estatuas; al final quedó este monumento reducido, y el papa ni siquiera está enterrado aquí, sino en San Pedro. ' +
+      'Fíjate en los cuernos de Moisés. Vienen de una traducción de la Biblia al latín, que convirtió los rayos de luz de su rostro en cuernos. Y la leyenda dice que, al terminarlo, Miguel Ángel le golpeó la rodilla y le gritó: ¿por qué no hablas?',
+  }),
+
+  // ── Experiencia: El gran incendio, año 64 ──
+  R({
+    id: 'ro_inc_circo',
+    photo: ['it:Circo Massimo'],
+    name: 'Capítulo 1: La chispa',
+    jp: 'Circo Massimo',
+    lat: 41.8838, lng: 12.4886, radius: 60,
+    story:
+      'Estás en el extremo del Circo Máximo, junto a la colina del Palatino. Roma, noche del 18 al 19 de julio del año 64. Hace calor, y sopla el viento. ' +
+      'Alrededor del circo hay cientos de tiendas pegadas unas a otras, con techos de madera, llenas de aceite, telas y mercancías que arden con facilidad. En una de ellas, por aquí, empieza un fuego. Nadie sabe cómo. ' +
+      'El viento lo empuja a lo largo del circo, de tienda en tienda, más rápido de lo que nadie puede correr. No hay muros de piedra que lo frenen. ' +
+      'Roma es una ciudad de casi un millón de habitantes, con calles estrechas y torcidas, y edificios de departamentos de varios pisos, hechos en parte de madera. Las llamas saltan de un techo a otro. ' +
+      'El historiador Tácito describe los gritos de las mujeres aterradas, los ancianos y los niños, los que intentan salvar a otros y los que solo piensan en sí mismos. Muchos huyen hacia un barrio y descubren que el fuego ya llegó ahí. Otros, que lo perdieron todo, se dejan morir. ' +
+      'Y cuenta algo más inquietante: había hombres que impedían apagar el fuego, y otros que lanzaban antorchas a la vista de todos, gritando que tenían órdenes. ¿Órdenes de quién? Tácito no lo sabe. Quizás eran saqueadores. Quizás no. ' +
+      'Mientras tanto, el emperador Nerón no está en Roma. Está en su villa junto al mar, en Antium, a sesenta kilómetros de aquí.',
+  }),
+  R({
+    id: 'ro_inc_valle',
+    photo: ['it:Palatino'],
+    name: 'Capítulo 2: Seis días de fuego',
+    jp: 'Via di San Gregorio',
+    lat: 41.8873, lng: 12.4893, radius: 50,
+    story:
+      'Estás en el valle entre dos colinas: a tu izquierda el Palatino, la colina de los palacios, y a tu derecha el Celio. Por este valle, en julio del año 64, subió el gran incendio de Roma, que había empezado en las tiendas del Circo Máximo. ' +
+      'El fuego trepa por las laderas y alcanza el palacio de Nerón, una gran residencia que unía el Palatino con otra colina, el Esquilino. Arde. ' +
+      'Solo entonces Nerón vuelve de Antium. Y hay que reconocerlo: actúa rápido. Abre al pueblo el Campo de Marte, los edificios públicos y sus propios jardines. Manda levantar refugios para los que lo perdieron todo, trae comida de las ciudades vecinas y baja el precio del trigo. ' +
+      'Pero corre un rumor. Se dice que, mientras Roma ardía, Nerón subió a un escenario de su palacio y cantó la destrucción de Troya, comparando las ruinas de su ciudad con las de la ciudad antigua. ' +
+      'Tácito lo cuenta como un rumor, sin confirmarlo. Y la famosa imagen de Nerón tocando el violín es imposible: el violín se inventó mil quinientos años después. ' +
+      'El incendio dura seis días. Lo detienen al pie del Esquilino, derribando edificios para dejarle un vacío sin nada que quemar. Y entonces vuelve a encenderse, en una propiedad de Tigelino, el jefe de la guardia de Nerón, y arde varios días más. ' +
+      'Cuando termina, de los catorce barrios de Roma, tres han desaparecido por completo, y siete son solo muros quemados. ' +
+      'Entre las cenizas, la gente empieza a preguntarse quién se beneficia de todo esto.',
+  }),
+  R({
+    id: 'ro_inc_domus',
+    photo: ['it:Domus Aurea', 'en:Domus Aurea'],
+    name: 'Capítulo 3: La Casa Dorada',
+    jp: 'Domus Aurea',
+    lat: 41.8915, lng: 12.495, radius: 60,
+    story:
+      'Bajo esta colina con jardines, el Colle Oppio, está enterrada la Domus Aurea, la Casa Dorada de Nerón. La construyó después del gran incendio del año 64, sobre los terrenos que el fuego había dejado vacíos en el centro de Roma. ' +
+      'No era un palacio: era un paisaje entero dentro de la ciudad. Viñedos, bosques, campos con animales, y en el valle de abajo, un gran lago artificial rodeado de edificios. Las paredes estaban cubiertas de oro y piedras preciosas. Según Suetonio, había un comedor con un techo que giraba día y noche como el cielo, y techos de marfil que se abrían para dejar caer flores y perfumes sobre los invitados. ' +
+      'Cuando la terminó, Nerón dijo: por fin puedo empezar a vivir como un ser humano. ' +
+      'Los romanos que habían perdido sus casas miraban el palacio crecer sobre sus antiguos barrios. Y el rumor se hizo más fuerte: ¿y si Nerón quemó Roma para construir esto? ' +
+      'Para acallarlo, Nerón buscó culpables. Tácito escribe que eligió a un grupo odiado por el pueblo, los cristianos. Los arrestaron por cientos. A algunos los cubrieron con pieles de animales para que los despedazaran los perros. A otros los crucificaron. Y a otros los quemaron vivos de noche, como antorchas, en los jardines de Nerón, al otro lado del río, donde hoy está el Vaticano. ' +
+      'La crueldad fue tal, dice Tácito, que la gente empezó a sentir compasión por ellos. ' +
+      'Un dato curioso: cuando la Casa Dorada se redescubrió bajo tierra, hacia 1480, artistas como Rafael bajaban con cuerdas para copiar sus pinturas. Como parecían cuevas, las llamaron grutescos. De ahí viene la palabra grotesco.',
+  }),
+  R({
+    id: 'ro_inc_coliseo',
+    photo: ['it:Colosseo'],
+    name: 'Capítulo 4: Del lago al Coliseo',
+    jp: 'Colosseo',
+    lat: 41.89095, lng: 12.4917, radius: 60,
+    story:
+      'Mira el Coliseo. Donde ahora está, después del gran incendio del año 64, Nerón tenía el lago de su Casa Dorada. Y aquí cerca, en la entrada de su palacio, se levantaba una estatua de bronce de él mismo, de más de treinta metros: el Coloso de Nerón. ' +
+      'Pero el pueblo no olvida. Cuatro años después del incendio, en el año 68, las legiones se rebelan y el Senado declara a Nerón enemigo público. Abandonado por todos, huye de Roma y se quita la vida en una villa de las afueras. Suetonio dice que sus últimas palabras fueron: qué artista muere conmigo. ' +
+      'Después de un año de guerra civil, llega al poder Vespasiano, un general de origen modesto. Y hace algo muy calculado: devuelve al pueblo lo que Nerón le había quitado. Seca el lago privado del tirano, y en su lugar construye un anfiteatro para todos los romanos. El Coliseo. ' +
+      'La estatua de Nerón no se destruyó. Le cambiaron la cabeza y la convirtieron en el dios Sol. Y es posible que el nombre del Coliseo venga de ese coloso que estaba a su lado. Su base estuvo ahí hasta 1933. ' +
+      'Roma también aprendió algo del fuego. Nerón dictó nuevas reglas: calles más anchas, edificios de menos altura, pórticos para proteger las fachadas, piedra que no arde y agua al alcance de todos. ' +
+      '¿Quemó Nerón Roma? La mayoría de los historiadores de hoy cree que no: el incendio empezó lejos de donde él construiría su palacio, y una noche de luna llena, poco propicia para un incendio secreto. Pero los antiguos lo creyeron culpable, y así lo recordó la historia.',
+  }),
+
+  // ── Experiencia: El saqueo de Roma, 1527 ──
+  R({
+    id: 'ro_saq_muralla',
+    photo: ['it:Porta Santo Spirito'],
+    name: 'Capítulo 1: El asalto a la muralla',
+    jp: 'Porta Santo Spirito',
+    lat: 41.89934, lng: 12.4618, radius: 45,
+    story:
+      'Estás junto a la Puerta del Santo Espíritu, en la muralla que protegía el Borgo, el barrio del Vaticano. Roma, 6 de mayo de 1527. Falta poco para el amanecer y hay una niebla espesa. ' +
+      'Del otro lado de esta muralla espera un ejército de más de veinte mil hombres: lansquenetes alemanes, soldados españoles e italianos. Son las tropas del emperador Carlos Quinto, rey de España, en guerra con el papa Clemente Séptimo. ' +
+      'Pero ya nadie los controla. Llevan meses sin recibir paga. Tienen hambre, están cubiertos de barro, y muchos de los alemanes son luteranos que odian al papa. Les han prometido que en Roma encontrarán su botín. ' +
+      'Los manda Carlos de Borbón, un noble francés que se pasó al bando del emperador. Sabe que, si no toma Roma hoy, su ejército se disolverá o se volverá contra él. ' +
+      'Suena la señal. Los soldados apoyan escaleras contra la muralla. Desde arriba, los defensores disparan con arcabuces. La niebla impide ver a quién se apunta. ' +
+      'Borbón, vestido con una capa blanca, sube él mismo por una escalera para dar el ejemplo. Un disparo lo alcanza. Cae, herido de muerte. ' +
+      'El orfebre Benvenuto Cellini, que defendía la muralla, escribió después en sus memorias que el disparo había sido suyo. Nadie sabe si es cierto. ' +
+      'La muerte del general no detiene a sus hombres. Al contrario: ahora ya no hay nadie que pueda contenerlos. Encuentran un punto débil, una casa pegada a la muralla, y entran. ' +
+      'Roma, que no sufría un saqueo así desde hacía más de cuatro siglos, está abierta.',
+  }),
+  R({
+    id: 'ro_saq_sanpedro',
+    photo: ['it:Piazza San Pietro'],
+    name: 'Capítulo 2: La última defensa de la Guardia Suiza',
+    jp: 'Piazza San Pietro',
+    lat: 41.9018, lng: 12.45625, radius: 70,
+    story:
+      'Estás en la Plaza de San Pedro. Pero imagínala sin la columnata, que todavía no existe, y con la basílica a medio construir: la vieja iglesia de Constantino convive con los andamios de la nueva cúpula. Roma, mañana del 6 de mayo de 1527. Las tropas del emperador Carlos Quinto acaban de romper la muralla del Vaticano. ' +
+      'En la basílica, el papa Clemente Séptimo está rezando. Le avisan que el enemigo está a las puertas. ' +
+      'Entre el papa y los invasores solo queda la Guardia Suiza: ciento ochenta y nueve soldados venidos de los cantones suizos, con sus alabardas y sus picas. Su capitán, Kaspar Röist, ordena formar en la plaza, por aquí, junto al obelisco que entonces estaba al costado de la basílica. ' +
+      'Son pocos contra miles. Pero cada minuto que resisten es un minuto más para que el papa escape. ' +
+      'La lucha es feroz. Los suizos retroceden paso a paso hacia el altar mayor. El capitán Röist cae herido; lo rematan en su propia casa, frente a su esposa. ' +
+      'Ciento cuarenta y siete guardias suizos mueren esa mañana. Los cuarenta y dos que sobreviven rodean al papa y corren con él hacia un pasadizo secreto. ' +
+      'Por eso, cada 6 de mayo, en el Vaticano, los nuevos reclutas de la Guardia Suiza hacen su juramento. Levantan tres dedos de la mano derecha y prometen dar la vida por el papa, si fuera necesario. Como sus antecesores aquel día.',
+  }),
+  R({
+    id: 'ro_saq_passetto',
+    photo: ['it:Passetto di Borgo'],
+    name: 'Capítulo 3: La huida por el pasadizo',
+    jp: 'Passetto di Borgo',
+    lat: 41.9028, lng: 12.462, radius: 50,
+    story:
+      'Mira arriba, a lo largo de la muralla: ese corredor elevado es el Passetto di Borgo, el pasadizo que une el Vaticano con el Castillo de Sant’Angelo. Roma, 6 de mayo de 1527. Las tropas del emperador Carlos Quinto están dentro del Vaticano, y la Guardia Suiza se está sacrificando para darle tiempo al papa. ' +
+      'Por ese corredor corre Clemente Séptimo, rodeado de sus últimos guardias y de algunos cardenales. Casi ochocientos metros. Se cuenta que un obispo le echó encima un manto oscuro para que su sotana blanca no lo delatara desde abajo, donde los arcabuceros disparaban a todo lo que se movía. ' +
+      'Desde las ventanas del pasadizo, el papa ve la ciudad. Abajo, en estas calles, comienza el saqueo. ' +
+      'Los soldados entran en las casas, en las iglesias, en los conventos. Exigen rescates, y torturan a quien no puede pagar. Roban los cálices y las reliquias. Ni los palacios de los cardenales que apoyaban al emperador se salvan. ' +
+      'En las salas del Vaticano que pintó Rafael, algún soldado graba con la punta de su espada el nombre de Lutero sobre un fresco. Ese grafiti todavía se puede ver. ' +
+      'El papa llega al castillo justo a tiempo. Cuando los últimos rezagados intentan entrar, el rastrillo de hierro de la puerta cae. Algunos se quedan afuera, y se dice que a un cardenal tuvieron que subirlo en una canasta. ' +
+      'Desde ahora, el papa es un prisionero en su propia fortaleza.',
+  }),
+  R({
+    id: 'ro_saq_castillo',
+    photo: ["it:Castel Sant'Angelo"],
+    name: 'Capítulo 4: El papa prisionero',
+    jp: "Castel Sant'Angelo",
+    lat: 41.9027, lng: 12.4652, radius: 60,
+    story:
+      'Frente a ti está el Castillo de Sant’Angelo. En mayo de 1527, tras el asalto de las tropas del emperador Carlos Quinto, aquí se refugió el papa Clemente Séptimo, con unos tres mil hombres, mientras Roma era saqueada. ' +
+      'Desde las terrazas, el papa y su corte ven arder la ciudad. Escuchan los gritos. Los soldados, abajo, se burlan de él: hacen procesiones disfrazados de cardenales, y uno de ellos, vestido de papa, finge bendecir a la multitud. ' +
+      'Adentro está Benvenuto Cellini, el orfebre. Dispara los cañones del castillo, y el papa le encarga una tarea secreta: sacar las piedras preciosas de las tiaras y los objetos sagrados, coserlas en la ropa del papa, y fundir el oro en un horno del castillo para que no caiga en manos enemigas. ' +
+      'El 6 de junio, después de un mes, Clemente se rinde. Debe pagar una fortuna enorme, entregar ciudades y quedar prisionero. Meses después logra escapar, se dice que disfrazado de vendedor, y se refugia en Orvieto. ' +
+      'Las tropas se quedan en Roma casi un año. Cuando se van, la ciudad ha perdido más de la mitad de sus habitantes, por la violencia, el hambre y la peste. Muchos artistas huyen y no vuelven. El saqueo marca el final del gran Renacimiento romano. ' +
+      'Pero la historia da vueltas. Pocos años después, Clemente Séptimo, el papa que vio Roma en llamas, coronará como emperador a Carlos Quinto. Y le encargará a Miguel Ángel un nuevo fresco para la Capilla Sixtina: el Juicio Final.',
+  }),
+
+  // ── Experiencia: Pan y circo, un día en el Coliseo ──
+  R({
+    id: 'ro_pan_ludus',
+    photo: ['it:Ludus Magnus', 'en:Ludus Magnus'],
+    name: 'Capítulo 1: La escuela de gladiadores',
+    jp: 'Ludus Magnus',
+    lat: 41.88992, lng: 12.49557, radius: 45,
+    story:
+      'Asómate a estas ruinas hundidas. Esa forma curva es la mitad de una pequeña arena de entrenamiento, con gradas. Es el Ludus Magnus, la gran escuela de gladiadores de Roma, construida por el emperador Domiciano junto al Coliseo. Un túnel la unía directamente con la arena. ' +
+      'Imagina el amanecer de un día de juegos en el Coliseo, en tiempos del imperio. En las celdas alrededor de este patio duermen los gladiadores. La mayoría son esclavos, prisioneros de guerra o condenados. Algunos son hombres libres que firmaron un contrato por deudas o por fama. ' +
+      'Se entrenan aquí todos los días con espadas de madera, contra un poste, y luego entre ellos. Comen bien, mucha cebada y legumbres, para tener una capa de grasa que los proteja de los cortes. Los romanos los apodaban hordearii, los comedores de cebada. Y tienen los mejores médicos de Roma. ' +
+      'Cada uno pelea en un estilo: el mirmilón, con casco de pez y escudo grande; el reciario, casi desnudo, con red y tridente; el tracio, con espada curva. Los combates se arman entre estilos distintos, para que sean parejos. ' +
+      'Un gladiador es caro. Por eso, aunque nos imaginamos que todos los combates eran a muerte, no siempre era así: muchos perdedores salían vivos, si el público y el emperador lo concedían. ' +
+      'Esta mañana, en las celdas, nadie sabe si volverá esta noche.',
+  }),
+  R({
+    id: 'ro_pan_entrada',
+    photo: ['it:Colosseo'],
+    name: 'Capítulo 2: Las puertas se abren',
+    jp: 'Colosseo',
+    lat: 41.8908, lng: 12.4925, radius: 60,
+    story:
+      'Mira los arcos de este lado del Coliseo. Encima de muchos todavía se ven números romanos grabados. Eran las puertas de entrada. Estamos en el año 80, en los primeros días de juegos del Coliseo, recién inaugurado por el emperador Tito. ' +
+      'Desde antes del amanecer, miles de personas se agolpan aquí. La entrada es gratis: la paga el emperador. Cada uno lleva una ficha con su número de puerta, su sector y su fila. ' +
+      'Adentro, cada clase tiene su lugar. Abajo, cerca de la arena, los senadores con sus togas de franja púrpura. Más arriba, los caballeros, después los ciudadanos, y en lo más alto, de pie, las mujeres y los pobres. ' +
+      'Desde arriba se escuchan gritos de marineros: están tendiendo el velario, el gran toldo que dará sombra al público. ' +
+      'El emperador Tito ocupa su palco. Ha prometido cien días de juegos para inaugurar el anfiteatro. En ellos morirán miles de animales traídos de todo el imperio. ' +
+      'La mañana es para las cacerías. Por trampillas aparecen leones, osos, leopardos, avestruces, a veces elefantes. Los cazadores, los venatores, los enfrentan con lanzas. ' +
+      'Y de vez en cuando, desde el palco, se lanzan al público bolitas de madera con premios escritos: comida, ropa, plata, a veces hasta esclavos o caballos. La multitud se pelea por atraparlas. ' +
+      'Pan y circo, escribió el poeta Juvenal con desprecio. El pueblo que antes gobernaba el mundo, ahora solo pide dos cosas: pan y juegos.',
+  }),
+  R({
+    id: 'ro_pan_meta',
+    photo: ['it:Meta Sudans', 'en:Meta Sudans'],
+    name: 'Capítulo 3: El mediodía',
+    jp: 'Meta Sudans',
+    lat: 41.8898, lng: 12.4912, radius: 45,
+    story:
+      'Mira el suelo entre el Coliseo y el Arco de Constantino. Un círculo marca el lugar donde estaba la Meta Sudans, una gran fuente cónica de la que el agua brotaba como sudor. Ahí refrescaban su sed los espectadores del Coliseo, en los días de juegos del siglo primero. ' +
+      'Es mediodía. Muchos salen a comer, a estirar las piernas, a beber agua de la fuente. Se compran salchichas, pan, garbanzos tostados. ' +
+      'Adentro, mientras tanto, sigue el espectáculo más oscuro del día: las ejecuciones. Los condenados por crímenes graves, muchas veces esclavos o extranjeros, son llevados a la arena sin armas. A algunos los enfrentan a las fieras. A otros los obligan a representar mitos que terminan con su muerte. ' +
+      'Para la mayoría de los romanos esto no era cruel: era justicia, y un recordatorio de lo que le pasa a quien desafía el orden de Roma. ' +
+      'Los juegos inaugurales del año 80 tuvieron también algo nunca visto: según el historiador Dión Casio, el emperador Tito hizo inundar la arena y se representó una batalla naval, con barcos de verdad. ' +
+      'Esa tarde, el público volverá a sus asientos para lo que todos vinieron a ver. Los gladiadores.',
+  }),
+  R({
+    id: 'ro_pan_tarde',
+    photo: ['it:Colosseo'],
+    name: 'Capítulo 4: Vero y Prisco',
+    jp: 'Colosseo',
+    lat: 41.8893, lng: 12.4928, radius: 60,
+    story:
+      'Desde este lado del Coliseo, imagina el rugido que salía de adentro una tarde del año 80, durante los juegos inaugurales del emperador Tito. Es la hora de los gladiadores. ' +
+      'Suenan las trompetas y un órgano de agua. Los gladiadores desfilan por la arena. Luego, los combates, de dos en dos, con un árbitro que separa a los luchadores y marca las reglas. ' +
+      'Esa tarde, el poeta Marcial está en las gradas, y nos dejó el relato de un combate. Dos gladiadores famosos, Vero y Prisco, se enfrentan. Son tan parejos que el combate se alarga, y se alarga. Ninguno cae. ' +
+      'El público grita pidiendo que los liberen a los dos. Pero Tito respeta la regla: el combate sigue hasta que uno levante el dedo para rendirse. ' +
+      'Al final, agotados, Vero y Prisco levantan el dedo al mismo tiempo. Los dos se rinden a la vez. ' +
+      'Y entonces el emperador hace algo que nadie esperaba: los declara vencedores a ambos. A cada uno le entrega la palma de la victoria y la rudis, la espada de madera que significa la libertad. ' +
+      'Fue, escribió Marcial, algo que nunca había pasado bajo ningún emperador: dos lucharon, y los dos ganaron. ' +
+      'El Coliseo siguió funcionando casi cuatro siglos. Los combates de gladiadores terminaron a comienzos del siglo quinto, y las cacerías un siglo después. ' +
+      'Hoy, cada vez que un país del mundo abole la pena de muerte, el Coliseo se ilumina de noche. El lugar de tanta muerte se convirtió en un símbolo de la vida.',
+  }),
+
   // ── Historia inmersiva: Los idus de marzo (sin categoría: solo dentro de la historia) ──
   R({
     id: 'ro_idus_pompeyo',

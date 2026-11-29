@@ -148,6 +148,12 @@ for (const id of TOURS) {
       const k = textKey(t);
       const name = `${voice}-${k}.mp3`;
       let buf;
+      // Mismo texto y misma voz ya grabados (la clave depende del texto): se reutiliza sin volver a grabar
+      if (!(epic && scores.has(t)) && manifest.voices[voice][k] === name && process.env.REUSE !== '0') {
+        files.push(name);
+        bytes += t.length * (voice === EPIC.voice ? 330 : 150);
+        continue;
+      }
       if (epic && scores.has(t)) {
         // con banda sonora (voz «Algenib») y solo voz («Algenib-voz», para quien desactive los efectos)
         const r = await scored(t, scores.get(t), paletteFor(placeById(tour.stops[0].id)));

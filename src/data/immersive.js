@@ -52,7 +52,12 @@ export const IMMERSIVE = [
       { at: 49, sfx: ['shamisen:10'] },
     ],
   },
-  // Capítulos de «Los idus de marzo» que también se ofrecen sueltos en los recorridos de Roma
+  // Capítulos de las experiencias de Roma que también se ofrecen sueltos en los recorridos y fichas
+  { id: 'im_pan_tarde', placeId: 'ro_colosseo', title: 'Pan y circo: Vero y Prisco', subtitle: 'El Coliseo, año 80', chapterOf: 'ro_pan_tarde', experience: 'roma-circo' },
+  { id: 'im_inc_circo', placeId: 'ro_circo', title: 'El gran incendio: la chispa', subtitle: 'Roma, julio del año 64', chapterOf: 'ro_inc_circo', experience: 'roma-incendio' },
+  { id: 'im_saq_sanpedro', placeId: 'ro_sanpietro_plaza', title: 'El saqueo de 1527: la Guardia Suiza', subtitle: 'Roma, 6 de mayo de 1527', chapterOf: 'ro_saq_sanpedro', experience: 'roma-saqueo' },
+  { id: 'im_saq_passetto', placeId: 'ro_passetto', title: 'El saqueo de 1527: la huida del papa', subtitle: 'Roma, 6 de mayo de 1527', chapterOf: 'ro_saq_passetto', experience: 'roma-saqueo' },
+  { id: 'im_saq_castillo', placeId: 'ro_santangelo', title: 'El saqueo de 1527: el papa prisionero', subtitle: 'Roma, mayo de 1527', chapterOf: 'ro_saq_castillo', experience: 'roma-saqueo' },
   {
     id: 'im_idus_curia',
     placeId: 'ro_argentina',

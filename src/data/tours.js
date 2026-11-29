@@ -310,6 +310,12 @@ export const BEST_TIME = {
   'roma-antigua': { slots: ['temprano', 'tarde'], note: 'Temprano evitas el calor y las multitudes del Coliseo; al atardecer, la terraza sobre el Foro es espectacular. Son unos 2 km, todo por fuera y sin entradas.' },
   'roma-centro': { slots: ['temprano', 'noche'], note: 'Antes de las 9:00 la Fontana di Trevi está casi vacía y no se paga para bajar al borde. De noche las plazas se iluminan y se llenan de vida.' },
   'roma-vaticano': { slots: ['manana'], note: 'Empieza temprano: la basílica abre a las 7:00 y la fila crece rápido. Así llegas al Trastévere a la hora de almorzar. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },
+  'roma-incendio': { slots: ['tarde', 'noche'], note: 'Al atardecer, con el Coliseo iluminado al final, la historia gana fuerza. Son unos 1,5 km, todo por fuera y sin entradas.' },
+  'roma-saqueo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se llene la Plaza de San Pedro, o al atardecer. Son unos 1,3 km, todo por fuera. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },
+  'roma-circo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se formen las filas, o al atardecer. Es un circuito corto, de unos 800 m, alrededor del Coliseo.' },
+  'roma-noche': { slots: ['noche'], note: 'Empieza después de las 21:00: después de las 22:00 la Fontana di Trevi está casi vacía y no se paga para bajar al borde.' },
+  'roma-aventino': { slots: ['tarde'], note: 'Empieza a media tarde para ver el atardecer en el Jardín de los Naranjos y terminar comiendo en Testaccio (el mercado cierra temprano; el barrio sigue con trattorias).' },
+  'roma-monti': { slots: ['manana'], note: 'Por la mañana: San Pedro Encadenado y San Clemente cierran a mediodía.' },
   'roma-idus': { slots: ['tarde', 'noche'], note: 'Al atardecer, con las ruinas iluminadas, la historia se vive mejor. Son unos 1,2 km, de Campo de Fiori al Capitolio, todo por fuera.' },
   nara: { slots: ['manana'], note: 'El Gran Buda abre a las 8:00 en invierno. Por la mañana los ciervos están más tranquilos y hay menos grupos.' },
 };
