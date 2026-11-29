@@ -9,6 +9,7 @@ import { TOURS_ROMA } from './tours_roma';
 import { TOURS_MADRID } from './tours_madrid';
 import { TOURS_RIO } from './tours_rio';
 import { TOURS_BUZIOS } from './tours_buzios';
+import { TOURS_FLORIPA } from './tours_floripa';
 
 export const CITIES = [
   { id: 'kyoto', name: 'Kioto', country: 'Japón', cc: 'JP', lat: 35.0116, lng: 135.7681 },
@@ -20,6 +21,7 @@ export const CITIES = [
   { id: 'madrid', name: 'Madrid', country: 'España', cc: 'ES', lat: 40.4168, lng: -3.7038 },
   { id: 'rio', name: 'Río de Janeiro', country: 'Brasil', cc: 'BR', lat: -22.9068, lng: -43.1729 },
   { id: 'buzios', name: 'Búzios', country: 'Brasil', cc: 'BR', lat: -22.7560, lng: -41.8870 },
+  { id: 'floripa', name: 'Florianópolis', country: 'Brasil', cc: 'BR', lat: -27.5954, lng: -48.5480 },
 ];
 
 export const TOURS = [
@@ -289,7 +291,7 @@ export const TOURS = [
   }
 ];
 
-TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO, ...TOURS_BUZIOS);
+TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO, ...TOURS_BUZIOS, ...TOURS_FLORIPA);
 
 // Partituras de intro y cierre de las historias inmersivas
 for (const t of TOURS) {
@@ -339,6 +341,13 @@ export const BEST_TIME = {
   'buzios-ballenas': { slots: ['manana', 'tarde'], note: 'Un circuito corto, de 600 metros. Entre junio y noviembre, mira el mar: es temporada de ballenas.' },
   'buzios-tamoios': { slots: ['manana'], note: 'Unos 3 km con senderos y subidas; puedes bañarte en cada playa.' },
   'buzios-rasa': { slots: ['manana', 'tarde'], note: 'Se hace en auto o taxi: las paradas están a varios kilómetros unas de otras, lejos del centro.' },
+  'floripa-centro': { slots: ['tarde'], note: 'Por la tarde, para llegar al puente con el atardecer. El Mercado Público cierra temprano los domingos.' },
+  'floripa-lagoa': { slots: ['manana', 'tarde'], note: 'Se hace en auto o bus. Por la tarde las dunas tienen mejor luz; quédate a comer en la Lagoa.' },
+  'floripa-santoantonio': { slots: ['tarde'], note: 'Por la tarde, para terminar con el atardecer sobre la bahía. Son unos 2 km.' },
+  'floripa-norte': { slots: ['manana', 'tarde'], note: 'Se hace en auto o bus. Por la mañana, la fortaleza; por la tarde, la playa.' },
+  'floripa-1777': { slots: ['manana', 'tarde'], note: 'Se hace en auto: son unos 30 km entre Canasvieiras y el centro.' },
+  'floripa-1894': { slots: ['manana', 'tarde'], note: 'Un paseo corto por el centro, de 1,5 km. El Museo Histórico del Palacio Cruz e Sousa cierra los lunes.' },
+  'floripa-bruxas': { slots: ['tarde'], note: 'Se hace en auto. Termina en Itaguaçu al atardecer, la hora de las brujas.' },
   'madrid-1936': { slots: ['tarde'], note: 'Son unos 3 km, del Templo de Debod a la Puerta del Sol.' },
   'roma-incendio': { slots: ['tarde', 'noche'], note: 'Al atardecer, con el Coliseo iluminado al final, la historia gana fuerza. Son unos 1,5 km, todo por fuera y sin entradas.' },
   'roma-saqueo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se llene la Plaza de San Pedro, o al atardecer. Son unos 1,3 km, todo por fuera. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },

@@ -64,6 +64,14 @@ export const IMMERSIVE = [
   { id: 'im_cv_imprenta', placeId: 'md_imprenta', title: 'El Madrid de Cervantes: un libro llamado Quijote', subtitle: 'Madrid, 1604', chapterOf: 'md_cv_imprenta', experience: 'madrid-cervantes' },
   { id: 'im_gc_telefonica', placeId: 'md_telefonica', title: 'La defensa de Madrid: la avenida de los obuses', subtitle: 'Madrid, 1937', chapterOf: 'md_gc_telefonica', experience: 'madrid-1936' },
   { id: 'im_gc_montana', placeId: 'md_debod', title: 'La defensa de Madrid: el Cuartel de la Montaña', subtitle: 'Madrid, julio de 1936', chapterOf: 'md_gc_montana', experience: 'madrid-1936' },
+  // Capítulos de las experiencias de Florianópolis que también se ofrecen sueltos en los recorridos y fichas
+  { id: 'im_es_canasvieiras', placeId: 'fl_canasvieiras', title: 'La invasión española: ciento diecisiete velas', subtitle: 'Isla de Santa Catarina, febrero de 1777', chapterOf: 'fl_es_canasvieiras', experience: 'floripa-1777' },
+  { id: 'im_es_fortaleza', placeId: 'fl_pontagrossa', title: 'La invasión española: las fortalezas vacías', subtitle: 'Isla de Santa Catarina, 1777', chapterOf: 'fl_es_fortaleza', experience: 'floripa-1777' },
+  { id: 'im_fd_praca', placeId: 'fl_pracaxv', title: '1894: la capital rebelde', subtitle: 'Desterro, septiembre de 1893', chapterOf: 'fl_fd_praca', experience: 'floripa-1894' },
+  { id: 'im_fd_palacio', placeId: 'fl_palacio', title: '1894: el interventor', subtitle: 'Desterro, abril de 1894', chapterOf: 'fl_fd_palacio', experience: 'floripa-1894' },
+  { id: 'im_fd_ponte', placeId: 'fl_ponte', title: '1894: la ciudad de Floriano', subtitle: 'Desterro, octubre de 1894', chapterOf: 'fl_fd_ponte', experience: 'floripa-1894' },
+  { id: 'im_az_llegada', placeId: 'fl_necessidades', title: 'Azorianos: los que vinieron de las Azores', subtitle: 'Santa Catarina, 1748', chapterOf: 'fl_az_llegada', experience: 'floripa-bruxas' },
+  { id: 'im_az_lagoa', placeId: 'fl_lagoa', title: 'Brujas de la isla: el hombre que las escuchaba', subtitle: 'Florianópolis, siglo XX', chapterOf: 'fl_az_lagoa', experience: 'floripa-bruxas' },
   // Capítulos de las experiencias de Búzios que también se ofrecen sueltos en los recorridos y fichas
   { id: 'im_bd_llegada', placeId: 'bz_bardot', title: 'Bardot, 1964: la fugitiva', subtitle: 'Búzios, enero de 1964', chapterOf: 'bz_bd_llegada', experience: 'buzios-bardot' },
   { id: 'im_bd_legado', placeId: 'bz_ruapedras', title: 'Bardot, 1964: la Saint-Tropez brasileña', subtitle: 'Búzios, de 1964 a hoy', chapterOf: 'bz_bd_legado', experience: 'buzios-bardot' },
