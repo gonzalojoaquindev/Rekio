@@ -451,6 +451,18 @@ export const GLOSSARY = [
     long: 'Los senadores la llevaban con una franja púrpura. Era pesada e incómoda, y se usaba sobre todo en actos públicos, como las sesiones del Senado.',
   },
   {
+    id: 'tamoios', term: 'Tamoios', jp: 'Tamoios', aliases: ['tamoios', 'tamoio'],
+    short: 'El nombre que los portugueses daban a los tupinambás de la costa entre Río de Janeiro y Cabo Frio.',
+    long: 'En el siglo XVI se aliaron con los franceses contra Portugal, en la llamada Confederación de los Tamoios. Fueron derrotados en Guanabara en 1567 y en Cabo Frio en 1575.',
+    related: ['palo-brasil'],
+  },
+  {
+    id: 'palo-brasil', term: 'Palo brasil', jp: 'Pau-brasil', aliases: ['palo brasil', 'pau-brasil'],
+    short: 'Un árbol de la Mata Atlántica cuya madera da un tinte rojo intenso. Le dio su nombre a Brasil.',
+    long: 'En el siglo XVI fue el gran negocio de la costa: portugueses y franceses lo cambiaban a los indígenas por herramientas y telas. Hoy es una especie en peligro de extinción, y su madera se usa para fabricar arcos de violín.',
+    related: ['tamoios'],
+  },
+  {
     id: 'quilombo', term: 'Quilombo', jp: 'Quilombo', aliases: ['quilombo', 'quilombos'],
     short: 'Una comunidad libre fundada por africanos y afrobrasileños que escapaban de la esclavitud.',
     long: 'El más famoso fue Palmares, en el noreste de Brasil, que resistió casi un siglo. Hoy Brasil reconoce como quilombos a miles de comunidades descendientes de esas poblaciones, con derechos sobre sus tierras.',
@@ -493,6 +505,6 @@ export const termById = (id) => GLOSSARY.find((g) => g.id === id);
 // País de cada término: así «emperador» de Japón no aparece en una historia de Roma
 const CL = ['pirata', 'corsario', 'bucanero', 'filibustero', 'cabildo', 'corregidor', 'acequia', 'diaguitas', 'changos', 'calendario', 'charqui', 'ordenes', 'revolucion-constituyente', 'constitucion-1833', 'centralismo', 'intendente', 'chanarcillo', 'peso-constituyente', 'maestranza', 'partido-radical'];
 const ES = ['austrias', 'siglo-de-oro', 'corral', 'mamelucos', 'brigadas'];
-const BR = ['quilombo', 'ley-aurea', 'candomble', 'samba', 'bossa-nova', 'carioca'];
+const BR = ['tamoios', 'palo-brasil', 'quilombo', 'ley-aurea', 'candomble', 'samba', 'bossa-nova', 'carioca'];
 const IT = ['gladiador', 'lansquenete', 'emperador-romano', 'idus', 'curia', 'dictador', 'triunfo', 'vestales', 'toga'];
 GLOSSARY.forEach((g) => (g.region = CL.includes(g.id) ? 'CL' : IT.includes(g.id) ? 'IT' : ES.includes(g.id) ? 'ES' : BR.includes(g.id) ? 'BR' : 'JP'));

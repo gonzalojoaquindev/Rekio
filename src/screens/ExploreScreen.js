@@ -43,7 +43,7 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
   // Sin búsqueda: los lugares de los recorridos (los del catálogo completo están en «Todo <ciudad>»)
   const stopIds = useMemo(() => new Set(TOURS.flatMap((t) => t.stops.map((s) => s.id))), []);
   const places = PLACES.filter((p) =>
-    q ? norm(`${p.name} ${p.jp} ${p.story}`).includes(norm(q)) : !p.id.startsWith('tt_') && (!['roma', 'madrid', 'rio'].includes(p.city) || stopIds.has(p.id))
+    q ? norm(`${p.name} ${p.jp} ${p.story}`).includes(norm(q)) : !p.id.startsWith('tt_') && (!['roma', 'madrid', 'rio', 'buzios'].includes(p.city) || stopIds.has(p.id))
   );
 
   const nearby = here

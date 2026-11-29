@@ -8,6 +8,7 @@ import { TOURS_TOKYO_NARA } from './tours_tokyo_nara';
 import { TOURS_ROMA } from './tours_roma';
 import { TOURS_MADRID } from './tours_madrid';
 import { TOURS_RIO } from './tours_rio';
+import { TOURS_BUZIOS } from './tours_buzios';
 
 export const CITIES = [
   { id: 'kyoto', name: 'Kioto', country: 'Japón', cc: 'JP', lat: 35.0116, lng: 135.7681 },
@@ -18,6 +19,7 @@ export const CITIES = [
   { id: 'roma', name: 'Roma', country: 'Italia', cc: 'IT', lat: 41.8986, lng: 12.4769 },
   { id: 'madrid', name: 'Madrid', country: 'España', cc: 'ES', lat: 40.4168, lng: -3.7038 },
   { id: 'rio', name: 'Río de Janeiro', country: 'Brasil', cc: 'BR', lat: -22.9068, lng: -43.1729 },
+  { id: 'buzios', name: 'Búzios', country: 'Brasil', cc: 'BR', lat: -22.7560, lng: -41.8870 },
 ];
 
 export const TOURS = [
@@ -287,7 +289,7 @@ export const TOURS = [
   }
 ];
 
-TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO);
+TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO, ...TOURS_BUZIOS);
 
 // Partituras de intro y cierre de las historias inmersivas
 for (const t of TOURS) {
@@ -329,6 +331,14 @@ export const BEST_TIME = {
   'rio-africa-1888': { slots: ['manana', 'tarde'], note: 'De día, con calma. Son 1,5 km por la zona portuaria.' },
   'rio-baile': { slots: ['tarde'], note: 'Unos 4 km; el tramo hasta el Campo de Santana conviene hacerlo en el VLT. De jueves a domingo puedes sumar el barco a la Isla Fiscal.' },
   'rio-maracanazo': { slots: ['manana', 'tarde'], note: 'Una vuelta de 1,5 km alrededor del estadio. En días de partido hay mucha gente: mejor otro día, o antes de un partido.' },
+  'buzios-centro': { slots: ['manana', 'tarde'], note: 'Por la mañana, con los pescadores en la playa, o al atardecer, para terminar en el muelle de los Ossos. Son unos 2 km.' },
+  'buzios-playas': { slots: ['manana'], note: 'Temprano, antes de que Azeda y João Fernandes se llenen. Lleva traje de baño: hay tiempo para nadar en cada playa.' },
+  'buzios-noche': { slots: ['noche'], note: 'Después de las 21:00; los fines de semana y en verano la calle se llena hasta la madrugada.' },
+  'buzios-sur': { slots: ['tarde'], note: 'Por la tarde, para llegar a Porto da Barra antes de la puesta de sol. Se hace en auto, taxi o bus.' },
+  'buzios-bardot': { slots: ['manana', 'tarde'], note: 'Un paseo de 2,5 km por la orilla del centro.' },
+  'buzios-ballenas': { slots: ['manana', 'tarde'], note: 'Un circuito corto, de 600 metros. Entre junio y noviembre, mira el mar: es temporada de ballenas.' },
+  'buzios-tamoios': { slots: ['manana'], note: 'Unos 3 km con senderos y subidas; puedes bañarte en cada playa.' },
+  'buzios-rasa': { slots: ['manana', 'tarde'], note: 'Se hace en auto o taxi: las paradas están a varios kilómetros unas de otras, lejos del centro.' },
   'madrid-1936': { slots: ['tarde'], note: 'Son unos 3 km, del Templo de Debod a la Puerta del Sol.' },
   'roma-incendio': { slots: ['tarde', 'noche'], note: 'Al atardecer, con el Coliseo iluminado al final, la historia gana fuerza. Son unos 1,5 km, todo por fuera y sin entradas.' },
   'roma-saqueo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se llene la Plaza de San Pedro, o al atardecer. Son unos 1,3 km, todo por fuera. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },

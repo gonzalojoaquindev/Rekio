@@ -1,0 +1,168 @@
+// Recorridos y experiencias de Búzios. Mismo formato que TOURS en tours.js.
+const intro = (cuando, fuentes) =>
+  `Bienvenido a Búzios. Esta es una historia real en cuatro capítulos, y cada uno empieza al llegar a su lugar. Los hechos vienen de ${fuentes}; donde no coinciden, te lo diré. Las escenas y los sonidos son recreaciones. Ponte los audífonos y viajemos a ${cuando}.`;
+const outro = (titulo, resumen) =>
+  `Así termina ${titulo}. ${resumen} Cada lugar tiene una historia. El pasado te habla. Gracias por caminar conmigo.`;
+
+export const TOURS_BUZIOS = [
+  {
+    id: 'buzios-centro',
+    city: 'buzios',
+    category: 'Historia',
+    badge: 'Popular',
+    description: 'La Rua das Pedras, la estatua de Brigitte Bardot, los Tres Pescadores, la capilla de los balleneros y la Playa de los Ossos.',
+    cover: 'bz_bardot',
+    stamp: { shape: 'pill', color: '#E07A5F', icon: 'wave' },
+    name: 'Centro y Orla Bardot',
+    intro:
+      'Bienvenido a Búzios. Vamos a caminar por la orilla, del centro a la Playa de los Ossos, por el pueblo de pescadores que Brigitte Bardot hizo famoso. Son unos dos kilómetros, sin apuro. Te voy guiando.',
+    outro:
+      'Aquí termina el recorrido por el centro de Búzios. Desde el muelle de los Ossos salen los taxis marítimos a otras playas, si quieres seguir. Gracias por caminar conmigo.',
+    stops: [
+      { id: 'bz_santosdumont', optional: false, guide: 'Primera parada: la Plaza Santos Dumont, en el centro. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'bz_ruapedras', optional: false, guide: 'Toma la Rua das Pedras, la calle empedrada que sigue la orilla, hacia el este.' },
+      { id: 'bz_bardot', optional: false, guide: 'Al final de la calle empieza el paseo junto al mar. Sigue hasta la estatua de una mujer sentada mirando el agua.' },
+      { id: 'bz_pescadores', optional: false, guide: 'Sigue por la orilla unos cuatrocientos metros, hasta tres pescadores de bronce tirando de una red.' },
+      { id: 'bz_armacao', optional: true, guide: 'Mira la playa llena de barcos que tienes enfrente.' },
+      { id: 'bz_santana', optional: false, guide: 'Sube al morro que separa las dos playas, hasta la capilla blanca.' },
+      { id: 'bz_ossos', optional: false, guide: 'Para terminar, baja por el otro lado hasta la Playa de los Ossos.' },
+    ],
+  },
+  {
+    id: 'buzios-playas',
+    city: 'buzios',
+    category: 'Playas',
+    badge: 'Popular',
+    description: 'De la Playa de los Ossos a Azeda y Azedinha, el mirador y la playa de João Fernandes, la Brava y la escondida Playa del Forno.',
+    cover: 'bz_azeda',
+    stamp: { shape: 'hex', color: '#2A9D8F', icon: 'shell' },
+    name: 'Playas a pie: de los Ossos a João Fernandes',
+    intro:
+      'Bienvenido a la punta norte de Búzios. Vamos a caminar de playa en playa, con senderos cortos entre ellas: calas de agua verde, un mirador y el mar abierto. Son unos cuatro kilómetros con subidas. Lleva traje de baño, agua y protector solar. Te voy guiando.',
+    outro:
+      'Aquí termina el recorrido por las playas del norte. Para volver al centro puedes tomar un taxi marítimo desde João Fernandes. Gracias por caminar conmigo.',
+    stops: [
+      { id: 'bz_ossos', optional: false, guide: 'Primera parada: la Playa de los Ossos. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'bz_azeda', optional: false, guide: 'Al final de la playa, a la derecha, sale el sendero hacia Azeda. Son unos cinco minutos, con escalera al final.' },
+      { id: 'bz_mirantejf', optional: false, guide: 'Vuelve a la calle y sube hacia el norte por la calle João Fernandes, unos quince minutos, hasta el mirador.' },
+      { id: 'bz_joaofernandes', optional: false, guide: 'Baja hasta la arena de João Fernandes.' },
+      { id: 'bz_brava', optional: false, guide: 'Cruza la península hacia el este, unos quince minutos, hasta la playa que mira al océano: la Brava.' },
+      { id: 'bz_forno', optional: true, guide: 'Para terminar, desde el extremo norte de la Brava toma el sendero corto que baja a la Playa del Forno.' },
+    ],
+  },
+  {
+    id: 'buzios-noche',
+    city: 'buzios',
+    category: 'Noche',
+    badge: 'Nuevo',
+    description: 'Búzios de noche: la plaza, la Rua das Pedras con sus bares, el muelle iluminado y Bardot bajo las estrellas.',
+    cover: 'bz_ruapedras',
+    stamp: { shape: 'square', color: '#3D405B', icon: 'moon' },
+    name: 'La Rua das Pedras de noche',
+    intro:
+      'Boa noite. Búzios cambia cuando se pone el sol: la calle de los pescadores se llena de música, mesas y gente. Vamos a recorrerla, sin prisa. Es un paseo corto, de un kilómetro. Te voy guiando.',
+    outro:
+      'Aquí termina el paseo nocturno. La noche de Búzios sigue hasta tarde: elige un bar y quédate. Gracias por caminar conmigo.',
+    stops: [
+      { id: 'bz_santosdumont', optional: false, guide: 'Primera parada: la Plaza Santos Dumont. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'bz_ruapedras', optional: false, guide: 'Entra en la Rua das Pedras, la calle empedrada que sale de la plaza junto al mar.' },
+      { id: 'bz_pier', optional: false, guide: 'A mitad de la calle, sal hacia el agua hasta el muelle.' },
+      { id: 'bz_bardot', optional: false, guide: 'Para terminar, sigue por la orilla hasta la estatua de Brigitte Bardot.' },
+    ],
+  },
+  {
+    id: 'buzios-sur',
+    city: 'buzios',
+    category: 'Playas',
+    badge: 'Nuevo',
+    description: 'En auto o en bus: la Ferradura en forma de herradura, Geribá y sus olas, y el atardecer sobre el agua en Porto da Barra.',
+    cover: 'bz_geriba',
+    stamp: { shape: 'pill', color: '#F4A261', icon: 'sun' },
+    name: 'Atardeceres y playas del sur',
+    intro:
+      'Bienvenido al sur de Búzios. Estas playas están lejos unas de otras: muévete en auto, taxi o bus entre parada y parada. Vamos de la playa más tranquila a la más animada, y terminamos con uno de los mejores atardeceres de la península. Te voy guiando.',
+    outro:
+      'Aquí termina el recorrido por el sur de Búzios. Quédate a ver cómo se oscurece el cielo sobre el agua. Gracias por viajar conmigo.',
+    stops: [
+      { id: 'bz_ferradura', optional: false, guide: 'Primera parada: la Playa de la Ferradura. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'bz_geriba', optional: false, guide: 'Sigue hacia el oeste unos tres kilómetros, hasta la Playa de Geribá.' },
+      { id: 'bz_portodabarra', optional: false, guide: 'Para el atardecer, ve hacia el norte, unos dos kilómetros, hasta Porto da Barra, en Manguinhos.' },
+    ],
+  },
+  {
+    id: 'buzios-bardot',
+    city: 'buzios',
+    category: 'Historias inmersivas',
+    badge: 'Historia',
+    unit: 'capitulo',
+    description: '1964: la actriz más famosa del mundo huye de los fotógrafos y se esconde en un pueblito de pescadores sin luz. Así nació Búzios.',
+    cover: 'bz_bd_llegada',
+    stamp: { shape: 'circle', color: '#E07A5F', icon: 'star' },
+    name: 'Búzios: Bardot, 1964',
+    intro: intro('el verano de 1964', 'las crónicas de la época, la prensa brasileña y los vecinos que la conocieron'),
+    outro: outro('Bardot, 1964', 'Caminaste por el pueblo de pescadores que una estrella de cine convirtió, sin quererlo, en un destino del mundo.'),
+    stops: [
+      { id: 'bz_bd_llegada', optional: false, guide: 'Capítulo uno: la estatua de Brigitte Bardot, en la Orla Bardot. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'bz_bd_ossos', optional: false, guide: 'Capítulo dos. La vida en el pueblo. Camina por la orilla hacia el norte, unos diez minutos, hasta la Playa de los Ossos.' },
+      { id: 'bz_bd_fama', optional: false, guide: 'Capítulo tres. El mundo descubre Búzios. Vuelve por la orilla hacia el centro, hasta los tres pescadores de bronce.' },
+      { id: 'bz_bd_legado', optional: false, guide: 'Capítulo cuatro. Lo que vino después. Sigue por la orilla hasta la Rua das Pedras.' },
+    ],
+  },
+  {
+    id: 'buzios-ballenas',
+    city: 'buzios',
+    category: 'Historias inmersivas',
+    badge: 'Historia',
+    unit: 'capitulo',
+    description: 'Siglo XVIII: la factoría ballenera que dio nombre a Búzios, la capilla de los balleneros, la playa de los huesos y el regreso de las ballenas.',
+    cover: 'bz_bl_ossos',
+    stamp: { shape: 'circle', color: '#264653', icon: 'whale' },
+    name: 'Búzios: los balleneros',
+    intro: intro('el siglo dieciocho', 'los documentos de la época, los historiadores de la caza de ballenas en Brasil y la tradición local'),
+    outro: outro('Los balleneros', 'Caminaste del lugar donde se hervía la grasa de las ballenas al muelle desde donde hoy se las ve volver.'),
+    stops: [
+      { id: 'bz_bl_armacao', optional: false, guide: 'Capítulo uno: la Playa de la Armação. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'bz_bl_santana', optional: false, guide: 'Capítulo dos. Los que salían al mar. Sube al morro hasta la capilla blanca de Sant\'Ana.' },
+      { id: 'bz_bl_ossos', optional: false, guide: 'Capítulo tres. La caza. Baja por el otro lado hasta la Playa de los Ossos.' },
+      { id: 'bz_bl_pier', optional: false, guide: 'Capítulo cuatro. Doscientos años después. Camina hasta el muelle y mira el mar.' },
+    ],
+  },
+  {
+    id: 'buzios-tamoios',
+    city: 'buzios',
+    category: 'Historias inmersivas',
+    badge: 'Historia',
+    unit: 'capitulo',
+    description: 'Siglo XVI: el palo brasil, la alianza de los tamoios con los franceses, la Francia Antártica y la guerra de Cabo Frio de 1575.',
+    cover: 'bz_tm_azeda',
+    stamp: { shape: 'circle', color: '#9B2226', icon: 'ship' },
+    name: 'Búzios: franceses y tamoios, 1575',
+    intro: intro('el siglo dieciséis', 'las crónicas portuguesas y francesas de la época y los historiadores de los pueblos indígenas de la costa'),
+    outro: outro('Franceses y tamoios', 'Recorriste las playas donde los tamoios comerciaron con los franceses y resistieron a Portugal, hasta su final en 1575.'),
+    stops: [
+      { id: 'bz_tm_azeda', optional: false, guide: 'Capítulo uno: la Playa de la Azeda. Se llega por un sendero desde el extremo de la Playa de los Ossos. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'bz_tm_jf', optional: false, guide: 'Capítulo dos. Amigos y enemigos. Sube a la calle y camina hacia el norte, unos quince minutos, hasta la Playa de João Fernandes.' },
+      { id: 'bz_tm_mirante', optional: false, guide: 'Capítulo tres. Guanabara. Sube al mirador sobre la playa.' },
+      { id: 'bz_tm_brava', optional: false, guide: 'Capítulo cuatro. El final. Cruza la península hacia el este, hasta la playa que mira al océano: la Brava.' },
+    ],
+  },
+  {
+    id: 'buzios-rasa',
+    city: 'buzios',
+    category: 'Historias inmersivas',
+    badge: 'Historia',
+    unit: 'capitulo',
+    description: 'En auto. Los desembarcos clandestinos de africanos tras la prohibición, el traficante José Gonçalves, la redada de 1851 y el Quilombo da Rasa.',
+    cover: 'bz_ra_rasa',
+    stamp: { shape: 'circle', color: '#6D4C41', icon: 'drum' },
+    name: 'Búzios: tráfico ilegal y Quilombo da Rasa',
+    intro: intro('mediados del siglo diecinueve', 'los documentos policiales y judiciales de la época, los historiadores del tráfico ilegal y la memoria de la comunidad de la Rasa'),
+    outro: outro('Tráfico ilegal y Quilombo da Rasa', 'Recorriste las playas apartadas de Búzios donde terminó, en secreto, la trata de africanos, y el barrio donde sus descendientes siguen guardando la memoria.'),
+    stops: [
+      { id: 'bz_ra_rasa', optional: false, guide: 'Capítulo uno: la Playa Rasa, al noroeste de Búzios. Esta experiencia se hace en auto o taxi. Si no estás ahí, toca Cómo llegar.' },
+      { id: 'bz_ra_jg', optional: false, guide: 'Capítulo dos. El traficante. Ve en auto hacia el sur, a la Playa de José Gonçalves, a unos diez kilómetros por la carretera de Búzios.' },
+      { id: 'bz_ra_formosa', optional: false, guide: 'Capítulo tres. 1851. Vuelve hacia el norte, a la Baía Formosa.' },
+      { id: 'bz_ra_quilombo', optional: false, guide: 'Capítulo cuatro. Los que se quedaron. Para terminar, ve al barrio de la Rasa, a pocos minutos.' },
+    ],
+  },
+];
