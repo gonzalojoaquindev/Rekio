@@ -64,6 +64,14 @@ export const IMMERSIVE = [
   { id: 'im_cv_imprenta', placeId: 'md_imprenta', title: 'El Madrid de Cervantes: un libro llamado Quijote', subtitle: 'Madrid, 1604', chapterOf: 'md_cv_imprenta', experience: 'madrid-cervantes' },
   { id: 'im_gc_telefonica', placeId: 'md_telefonica', title: 'La defensa de Madrid: la avenida de los obuses', subtitle: 'Madrid, 1937', chapterOf: 'md_gc_telefonica', experience: 'madrid-1936' },
   { id: 'im_gc_montana', placeId: 'md_debod', title: 'La defensa de Madrid: el Cuartel de la Montaña', subtitle: 'Madrid, julio de 1936', chapterOf: 'md_gc_montana', experience: 'madrid-1936' },
+  // Capítulos de las experiencias de Búzios que también se ofrecen sueltos en los recorridos y fichas
+  { id: 'im_bd_llegada', placeId: 'bz_bardot', title: 'Bardot, 1964: la fugitiva', subtitle: 'Búzios, enero de 1964', chapterOf: 'bz_bd_llegada', experience: 'buzios-bardot' },
+  { id: 'im_bd_legado', placeId: 'bz_ruapedras', title: 'Bardot, 1964: la Saint-Tropez brasileña', subtitle: 'Búzios, de 1964 a hoy', chapterOf: 'bz_bd_legado', experience: 'buzios-bardot' },
+  { id: 'im_bl_armacao', placeId: 'bz_armacao', title: 'Los balleneros: la armação', subtitle: 'Búzios, siglo XVIII', chapterOf: 'bz_bl_armacao', experience: 'buzios-ballenas' },
+  { id: 'im_bl_santana', placeId: 'bz_santana', title: 'Los balleneros: la capilla', subtitle: 'Búzios, hacia 1740', chapterOf: 'bz_bl_santana', experience: 'buzios-ballenas' },
+  { id: 'im_bl_ossos', placeId: 'bz_ossos', title: 'Los balleneros: la playa de los huesos', subtitle: 'Búzios, siglo XVIII', chapterOf: 'bz_bl_ossos', experience: 'buzios-ballenas' },
+  { id: 'im_tm_azeda', placeId: 'bz_azeda', title: 'Franceses y tamoios: la madera roja', subtitle: 'Cabo Frio, siglo XVI', chapterOf: 'bz_tm_azeda', experience: 'buzios-tamoios' },
+  { id: 'im_tm_brava', placeId: 'bz_brava', title: 'Franceses y tamoios: la guerra de Cabo Frio', subtitle: 'Cabo Frio, 1575', chapterOf: 'bz_tm_brava', experience: 'buzios-tamoios' },
   // Capítulos de las experiencias de Río que también se ofrecen sueltos en los recorridos y fichas
   { id: 'im_ct_cais', placeId: 'rj_pracaxv', title: 'La corte en el trópico: llega un rey', subtitle: 'Río de Janeiro, marzo de 1808', chapterOf: 'rj_ct_cais', experience: 'rio-corte' },
   { id: 'im_ct_paco', placeId: 'rj_paco', title: 'La corte en el trópico: el Día del Fico', subtitle: 'Río de Janeiro, enero de 1822', chapterOf: 'rj_ct_paco', experience: 'rio-corte' },
