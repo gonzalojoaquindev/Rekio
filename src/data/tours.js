@@ -7,6 +7,7 @@ import { SCORES } from './scores';
 import { TOURS_TOKYO_NARA } from './tours_tokyo_nara';
 import { TOURS_ROMA } from './tours_roma';
 import { TOURS_MADRID } from './tours_madrid';
+import { TOURS_RIO } from './tours_rio';
 
 export const CITIES = [
   { id: 'kyoto', name: 'Kioto', country: 'Japón', cc: 'JP', lat: 35.0116, lng: 135.7681 },
@@ -16,6 +17,7 @@ export const CITIES = [
   { id: 'copiapo', name: 'Copiapó', country: 'Chile', cc: 'CL', lat: -27.3665, lng: -70.332 },
   { id: 'roma', name: 'Roma', country: 'Italia', cc: 'IT', lat: 41.8986, lng: 12.4769 },
   { id: 'madrid', name: 'Madrid', country: 'España', cc: 'ES', lat: 40.4168, lng: -3.7038 },
+  { id: 'rio', name: 'Río de Janeiro', country: 'Brasil', cc: 'BR', lat: -22.9068, lng: -43.1729 },
 ];
 
 export const TOURS = [
@@ -285,7 +287,7 @@ export const TOURS = [
   }
 ];
 
-TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID);
+TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO);
 
 // Partituras de intro y cierre de las historias inmersivas
 for (const t of TOURS) {
@@ -319,6 +321,14 @@ export const BEST_TIME = {
   'madrid-dosdemayo': { slots: ['manana', 'tarde'], note: 'Son unos 4 km; el último tramo conviene hacerlo en metro. La ermita de Goya cierra los lunes.' },
   'madrid-cervantes': { slots: ['tarde'], note: 'Un paseo corto, de 1 km, por el Barrio de las Letras.' },
   'madrid-alcazar': { slots: ['tarde'], note: 'Al atardecer, con la luz sobre el palacio. Es un circuito corto, de 1 km.' },
+  'rio-centro': { slots: ['manana'], note: 'Un día de semana por la mañana: el Real Gabinete cierra los domingos y el centro se vacía los fines de semana. Son unos 2,5 km.' },
+  'rio-lapa': { slots: ['tarde'], note: 'Por la tarde, para llegar a las ruinas con la luz del atardecer. Hay subidas; puedes volver en el tranvía.' },
+  'rio-playas': { slots: ['tarde'], note: 'Empieza unas tres horas antes de la puesta de sol, para llegar al Arpoador a tiempo. Son unos 4 km.' },
+  'rio-africa': { slots: ['manana'], note: 'De martes a viernes por la mañana, con el Instituto Pretos Novos abierto. El Museo del Mañana cierra los miércoles.' },
+  'rio-corte': { slots: ['manana', 'tarde'], note: 'Un circuito muy corto, de 300 metros, alrededor de la Praça XV.' },
+  'rio-africa-1888': { slots: ['manana', 'tarde'], note: 'De día, con calma. Son 1,5 km por la zona portuaria.' },
+  'rio-baile': { slots: ['tarde'], note: 'Unos 4 km; el tramo hasta el Campo de Santana conviene hacerlo en el VLT. De jueves a domingo puedes sumar el barco a la Isla Fiscal.' },
+  'rio-maracanazo': { slots: ['manana', 'tarde'], note: 'Una vuelta de 1,5 km alrededor del estadio. En días de partido hay mucha gente: mejor otro día, o antes de un partido.' },
   'madrid-1936': { slots: ['tarde'], note: 'Son unos 3 km, del Templo de Debod a la Puerta del Sol.' },
   'roma-incendio': { slots: ['tarde', 'noche'], note: 'Al atardecer, con el Coliseo iluminado al final, la historia gana fuerza. Son unos 1,5 km, todo por fuera y sin entradas.' },
   'roma-saqueo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se llene la Plaza de San Pedro, o al atardecer. Son unos 1,3 km, todo por fuera. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },

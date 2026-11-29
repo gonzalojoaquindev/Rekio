@@ -94,6 +94,16 @@ const FORO = {
   area: 'el Foro Romano y el Palatino', plural: false,
   seasons: COLOSSEO_SEASONS('09:00'), closedDates: ['12-25', '01-01'], closedDatesReason: 'feriado',
 };
+const RIO_HOURS = {
+  rj_paodeacucar: { area: 'el teleférico del Pan de Azúcar', seasons: ALL_YEAR('08:00', '22:00', '20:30') },
+  rj_cristo: { area: 'el Cristo Redentor', seasons: ALL_YEAR('08:00', '19:00', '18:00') },
+  rj_maracana: { area: 'el tour del Maracaná', seasons: ALL_YEAR('09:00', '17:00', '16:30') },
+  rj_amanha: { area: 'el Museo del Mañana', seasons: ALL_YEAR('10:00', '18:00', '17:00'), closedWeekdays: [3] },
+  rj_ilhafiscal: { area: 'la visita a la Isla Fiscal', seasons: ALL_YEAR('12:45', '17:00', '15:30'), closedWeekdays: [1, 2, 3] },
+  rj_gabinete: { area: 'el Real Gabinete', seasons: ALL_YEAR('10:00', '17:00'), closedWeekdays: [0] },
+  rj_botanico: { area: 'el Jardín Botánico', seasons: ALL_YEAR('08:00', '17:00', '16:30') },
+};
+
 const MADRID_HOURS = {
   md_prado: {
     area: 'el Museo del Prado',
@@ -181,6 +191,7 @@ const ROMA_HOURS = {
 export const HOURS = {
   ...ROMA_HOURS,
   ...MADRID_HOURS,
+  ...RIO_HOURS,
   // Kioto
   seishomon: KYOTO_GOSHO,
   shishinden: KYOTO_GOSHO,
@@ -381,6 +392,11 @@ export const HOURS = {
 const ES_FIXED = ['01-01', '01-06', '05-01', '05-02', '05-15', '08-15', '10-12', '11-01', '11-09', '12-06', '12-08', '12-25'];
 const SEMANA_SANTA = ['2026-04-02', '2026-04-03', '2027-03-25', '2027-03-26', '2028-04-13', '2028-04-14'];
 export const ES_HOLIDAYS = new Set([...[2026, 2027, 2028].flatMap((y) => ES_FIXED.map((d) => `${y}-${d}`)), ...SEMANA_SANTA]);
+
+// Feriados de Brasil (con San Sebastián y San Jorge, feriados de la ciudad de Río, y el Carnaval)
+const BR_FIXED = ['01-01', '01-20', '04-21', '04-23', '05-01', '09-07', '10-12', '11-02', '11-15', '11-20', '12-25'];
+const BR_MOVIL = ['2026-02-16', '2026-02-17', '2026-04-03', '2027-02-08', '2027-02-09', '2027-03-26', '2028-02-28', '2028-02-29', '2028-04-14'];
+export const BR_HOLIDAYS = new Set([...[2026, 2027, 2028].flatMap((y) => BR_FIXED.map((d) => `${y}-${d}`)), ...BR_MOVIL]);
 
 // Feriados de Italia (con el 29 de junio, San Pedro y San Pablo, patrón de Roma)
 const IT_FIXED = ['01-01', '01-06', '04-25', '05-01', '06-02', '06-29', '08-15', '11-01', '12-08', '12-25', '12-26'];

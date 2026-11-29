@@ -64,6 +64,17 @@ export const IMMERSIVE = [
   { id: 'im_cv_imprenta', placeId: 'md_imprenta', title: 'El Madrid de Cervantes: un libro llamado Quijote', subtitle: 'Madrid, 1604', chapterOf: 'md_cv_imprenta', experience: 'madrid-cervantes' },
   { id: 'im_gc_telefonica', placeId: 'md_telefonica', title: 'La defensa de Madrid: la avenida de los obuses', subtitle: 'Madrid, 1937', chapterOf: 'md_gc_telefonica', experience: 'madrid-1936' },
   { id: 'im_gc_montana', placeId: 'md_debod', title: 'La defensa de Madrid: el Cuartel de la Montaña', subtitle: 'Madrid, julio de 1936', chapterOf: 'md_gc_montana', experience: 'madrid-1936' },
+  // Capítulos de las experiencias de Río que también se ofrecen sueltos en los recorridos y fichas
+  { id: 'im_ct_cais', placeId: 'rj_pracaxv', title: 'La corte en el trópico: llega un rey', subtitle: 'Río de Janeiro, marzo de 1808', chapterOf: 'rj_ct_cais', experience: 'rio-corte' },
+  { id: 'im_ct_paco', placeId: 'rj_paco', title: 'La corte en el trópico: el Día del Fico', subtitle: 'Río de Janeiro, enero de 1822', chapterOf: 'rj_ct_paco', experience: 'rio-corte' },
+  { id: 'im_ct_teles', placeId: 'rj_teles', title: 'La corte en el trópico: póngase en la calle', subtitle: 'Río de Janeiro, 1808', chapterOf: 'rj_ct_teles', experience: 'rio-corte' },
+  { id: 'im_ct_se', placeId: 'rj_carmo', title: 'La corte en el trópico: un emperador en América', subtitle: 'Río de Janeiro, diciembre de 1822', chapterOf: 'rj_ct_se', experience: 'rio-corte' },
+  { id: 'im_pa_valongo', placeId: 'rj_valongo', title: 'Pequeña África: el muelle', subtitle: 'Río de Janeiro, 1820', chapterOf: 'rj_pa_valongo', experience: 'rio-africa-1888' },
+  { id: 'im_pa_pretos', placeId: 'rj_pretosnovos', title: 'Pequeña África: los pretos novos', subtitle: 'Río de Janeiro, 1996', chapterOf: 'rj_pa_pretos', experience: 'rio-africa-1888' },
+  { id: 'im_pa_pedra', placeId: 'rj_pedradosal', title: 'Pequeña África: donde nació el samba', subtitle: 'Río de Janeiro, 1916', chapterOf: 'rj_pa_pedra', experience: 'rio-africa-1888' },
+  { id: 'im_bi_baile', placeId: 'rj_ilhafiscal', title: 'El último baile del Imperio', subtitle: 'Río de Janeiro, 9 de noviembre de 1889', chapterOf: 'rj_bi_baile', experience: 'rio-baile' },
+  { id: 'im_bi_campo', placeId: 'rj_campo', title: 'El último baile: el 15 de noviembre', subtitle: 'Río de Janeiro, 1889', chapterOf: 'rj_bi_campo', experience: 'rio-baile' },
+  { id: 'im_mz_gol', placeId: 'rj_maracana', title: 'El Maracanazo: el silencio', subtitle: 'Río de Janeiro, 16 de julio de 1950', chapterOf: 'rj_mz_gol', experience: 'rio-maracanazo' },
   // Capítulos de las experiencias de Roma que también se ofrecen sueltos en los recorridos y fichas
   { id: 'im_pan_tarde', placeId: 'ro_colosseo', title: 'Pan y circo: Vero y Prisco', subtitle: 'El Coliseo, año 80', chapterOf: 'ro_pan_tarde', experience: 'roma-circo' },
   { id: 'im_inc_circo', placeId: 'ro_circo', title: 'El gran incendio: la chispa', subtitle: 'Roma, julio del año 64', chapterOf: 'ro_inc_circo', experience: 'roma-incendio' },

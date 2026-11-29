@@ -450,6 +450,42 @@ export const GLOSSARY = [
     short: 'La prenda de lana blanca, enrollada al cuerpo, que solo podían usar los ciudadanos romanos.',
     long: 'Los senadores la llevaban con una franja púrpura. Era pesada e incómoda, y se usaba sobre todo en actos públicos, como las sesiones del Senado.',
   },
+  {
+    id: 'quilombo', term: 'Quilombo', jp: 'Quilombo', aliases: ['quilombo', 'quilombos'],
+    short: 'Una comunidad libre fundada por africanos y afrobrasileños que escapaban de la esclavitud.',
+    long: 'El más famoso fue Palmares, en el noreste de Brasil, que resistió casi un siglo. Hoy Brasil reconoce como quilombos a miles de comunidades descendientes de esas poblaciones, con derechos sobre sus tierras.',
+    related: ['ley-aurea'],
+  },
+  {
+    id: 'ley-aurea', term: 'Ley Áurea', jp: 'Lei Áurea', aliases: ['ley áurea'],
+    short: 'La ley de 1888 que abolió la esclavitud en Brasil, firmada por la princesa Isabel.',
+    long: 'Tenía solo dos artículos. Brasil fue el último país de América en abolir la esclavitud, y la ley no incluyó ninguna ayuda para las personas liberadas.',
+    related: ['quilombo'],
+  },
+  {
+    id: 'candomble', term: 'Candomblé', jp: 'Candomblé', aliases: ['candomblé'],
+    short: 'Una religión afrobrasileña que rinde culto a los orixás, divinidades de origen africano.',
+    long: 'Nació en Bahía, entre africanos esclavizados de origen yoruba y otros pueblos. Fue perseguida durante mucho tiempo, y hoy es parte central de la cultura afrobrasileña.',
+    related: ['samba'],
+  },
+  {
+    id: 'samba', term: 'Samba', jp: 'Samba', aliases: ['samba', 'roda de samba'],
+    short: 'El ritmo y la danza nacional de Brasil, nacido en las comunidades afrobrasileñas de Río a comienzos del siglo XX.',
+    long: 'En una roda de samba, los músicos tocan sentados en círculo alrededor de una mesa, y la gente canta y baila alrededor. Las escuelas de samba desfilan cada año en el Carnaval.',
+    related: ['candomble'],
+  },
+  {
+    id: 'bossa-nova', term: 'Bossa nova', jp: 'Bossa nova', aliases: ['bossa nova'],
+    short: 'Un estilo musical nacido en Río a fines de los años cincuenta, que mezcla el samba con el jazz.',
+    long: 'Sus grandes nombres son Tom Jobim, Vinicius de Moraes y João Gilberto. Garota de Ipanema es su canción más famosa.',
+    related: ['samba'],
+  },
+  {
+    id: 'carioca', term: 'Carioca', jp: 'Carioca', aliases: ['carioca', 'cariocas'],
+    short: 'Lo que es de la ciudad de Río de Janeiro, y la gente que nace en ella.',
+    long: 'La palabra viene probablemente del tupí, la lengua indígena de la costa, y se usaba para un río de la zona. Quien es del estado de Río, y no de la ciudad, es fluminense.',
+    related: [],
+  },
 ];
 
 export const termById = (id) => GLOSSARY.find((g) => g.id === id);
@@ -457,5 +493,6 @@ export const termById = (id) => GLOSSARY.find((g) => g.id === id);
 // País de cada término: así «emperador» de Japón no aparece en una historia de Roma
 const CL = ['pirata', 'corsario', 'bucanero', 'filibustero', 'cabildo', 'corregidor', 'acequia', 'diaguitas', 'changos', 'calendario', 'charqui', 'ordenes', 'revolucion-constituyente', 'constitucion-1833', 'centralismo', 'intendente', 'chanarcillo', 'peso-constituyente', 'maestranza', 'partido-radical'];
 const ES = ['austrias', 'siglo-de-oro', 'corral', 'mamelucos', 'brigadas'];
+const BR = ['quilombo', 'ley-aurea', 'candomble', 'samba', 'bossa-nova', 'carioca'];
 const IT = ['gladiador', 'lansquenete', 'emperador-romano', 'idus', 'curia', 'dictador', 'triunfo', 'vestales', 'toga'];
-GLOSSARY.forEach((g) => (g.region = CL.includes(g.id) ? 'CL' : IT.includes(g.id) ? 'IT' : ES.includes(g.id) ? 'ES' : 'JP'));
+GLOSSARY.forEach((g) => (g.region = CL.includes(g.id) ? 'CL' : IT.includes(g.id) ? 'IT' : ES.includes(g.id) ? 'ES' : BR.includes(g.id) ? 'BR' : 'JP'));
