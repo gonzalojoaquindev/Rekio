@@ -698,6 +698,7 @@ export const MADRID = [
   // ── Experiencia: La defensa de Madrid, 1936 ──
   M({
     id: 'md_gc_montana',
+    art: require('../../assets/art/madrid-1936-1.jpg'),
     photo: ['es:Cuartel de la Montaña', 'en:Siege of the Cuartel de la Montaña'],
     name: 'Capítulo 1: El Cuartel de la Montaña',
     jp: 'Templo de Debod',
@@ -713,6 +714,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_gc_frente',
+    art: require('../../assets/art/madrid-1936-2.jpg'),
     photo: ['es:Parque del Oeste'],
     name: 'Capítulo 2: El frente en el parque',
     jp: 'Parque del Oeste',
@@ -728,6 +730,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_gc_telefonica',
+    art: require('../../assets/art/madrid-1936-3.jpg'),
     photo: ['es:Edificio Telefónica'],
     name: 'Capítulo 3: La avenida de los obuses',
     jp: 'Edificio Telefónica',
@@ -742,6 +745,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_gc_sol',
+    art: require('../../assets/art/madrid-1936-4.jpg'),
     photo: ['es:Real Casa de Correos', 'en:Royal House of the Post Office'],
     name: 'Capítulo 4: El final y la memoria',
     jp: 'Real Casa de Correos',
