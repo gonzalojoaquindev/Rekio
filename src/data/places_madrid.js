@@ -647,6 +647,7 @@ export const MADRID = [
   // ── Experiencia: El incendio del Alcázar, 1734 ──
   M({
     id: 'md_al_muralla',
+    art: require('../../assets/art/madrid-alcazar-1.jpg'),
     photo: ['es:Muralla árabe de Madrid'],
     name: 'Capítulo 1: La fortaleza de Mayrit',
     jp: 'Muralla árabe',
@@ -659,6 +660,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_al_armeria',
+    art: require('../../assets/art/madrid-alcazar-2.jpg'),
     photo: ['es:Real Alcázar de Madrid', 'en:Royal Alcazar of Madrid'],
     name: 'Capítulo 2: Velázquez en el Alcázar',
     jp: 'Plaza de la Armería',
@@ -673,6 +675,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_al_fuego',
+    art: require('../../assets/art/madrid-alcazar-3.jpg'),
     photo: ['es:Palacio Real de Madrid'],
     name: 'Capítulo 3: Nochebuena de 1734',
     jp: 'Plaza de Oriente',
@@ -689,6 +692,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_al_palacio',
+    art: require('../../assets/art/madrid-alcazar-4.jpg'),
     photo: ['es:Jardines de Sabatini', 'en:Sabatini Gardens'],
     name: 'Capítulo 4: El palacio de piedra',
     jp: 'Jardines de Sabatini',
