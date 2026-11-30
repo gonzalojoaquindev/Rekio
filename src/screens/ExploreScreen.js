@@ -19,6 +19,11 @@ const norm = (s) =>
     .normalize('NFD')
     .replace(/[̀-ͯ]/g, '');
 
+// Ciudades con catálogo completo: sin búsqueda se muestran solo los lugares de sus recorridos
+const CATALOG_CITIES = ['roma', 'madrid', 'rio', 'buzios', 'floripa', 'cusco', 'machupicchu'];
+// Palabras que no ayudan a buscar
+const STOP = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'en', 'y', 'a', 'do', 'da', 'dos', 'das']);
+
 export default function ExploreScreen({ openTour, openPlace, openCity }) {
   const insets = useSafeAreaInsets();
   const { here: rawHere } = useTour();
@@ -35,15 +40,30 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
 
   const categories = useMemo(() => ['Todo', ...Array.from(new Set(TOURS.map((t) => t.category)))], []);
 
+  // Búsqueda por palabras: «rio janeiro» o «Río de Janeiro» encuentran lo mismo
+  const words = norm(q).split(/[^a-z0-9ñ]+/).filter((w) => w.length > 1 && !STOP.has(w));
+  const matches = (text) => {
+    if (!words.length) return norm(text).includes(norm(q));
+    // Cada palabra debe empezar una palabra del texto: «rio» encuentra «Río», no «imperio»
+    const tokens = norm(text).split(/[^a-z0-9ñ]+/);
+    return words.every((w) => tokens.some((t) => t.startsWith(w)));
+  };
+  // Ciudades cuyo nombre o país coincide con la búsqueda: se muestran completas
+  const cityHit = useMemo(
+    () => new Set(CITIES.filter((c) => matches(`${c.name} ${c.country}`)).map((c) => c.id)),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [q]
+  );
   const tours = TOURS.filter(
     (t) =>
       (cat === 'Todo' || t.category === cat) &&
-      (!q || norm(`${t.name} ${t.description} ${t.category}`).includes(norm(q)))
+      (!q || cityHit.has(t.city) || matches(`${t.name} ${t.description} ${t.category}`))
   );
   // Sin búsqueda: los lugares de los recorridos (los del catálogo completo están en «Todo <ciudad>»)
   const stopIds = useMemo(() => new Set(TOURS.flatMap((t) => t.stops.map((s) => s.id))), []);
+  const defaultPlace = (p) => !p.id.startsWith('tt_') && (!CATALOG_CITIES.includes(p.city) || stopIds.has(p.id));
   const places = PLACES.filter((p) =>
-    q ? norm(`${p.name} ${p.jp} ${p.story}`).includes(norm(q)) : !p.id.startsWith('tt_') && (!['roma', 'madrid', 'rio', 'buzios', 'floripa', 'cusco', 'machupicchu'].includes(p.city) || stopIds.has(p.id))
+    !q ? defaultPlace(p) : cityHit.has(p.city) ? defaultPlace(p) : matches(`${p.name} ${p.jp} ${p.short || ''} ${p.story}`)
   );
 
   const nearby = here
@@ -107,7 +127,7 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
         const icons = categoriesFor(city.id).filter((c) => all.some((p) => p.cat === c.id)).map((c) => c.icon).join(' ');
         return (
           <View key={city.id}>
-            {!q && all.length >= 8 && openCity && (
+            {(!q || cityHit.has(city.id)) && all.length >= 8 && openCity && (
               <TouchableOpacity style={st.cityAll} activeOpacity={0.85} onPress={() => openCity(city.id)}>
                 <View style={{ flex: 1 }}>
                   <Text style={st.cityAllTitle}>Todo {city.name}</Text>
