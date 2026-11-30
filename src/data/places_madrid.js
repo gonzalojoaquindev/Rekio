@@ -517,6 +517,7 @@ export const MADRID = [
   // ── Experiencia: El Dos de Mayo de 1808 ──
   M({
     id: 'md_dm_palacio',
+    art: require('../../assets/art/madrid-dosdemayo-1.jpg'),
     photo: ['es:Palacio Real de Madrid'],
     name: 'Capítulo 1: ¡Que se los llevan!',
     jp: 'Plaza de la Armería',
@@ -533,6 +534,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_dm_sol',
+    art: require('../../assets/art/madrid-dosdemayo-2.jpg'),
     photo: ['es:Puerta del Sol'],
     name: 'Capítulo 2: La carga de los mamelucos',
     jp: 'Puerta del Sol',
@@ -547,6 +549,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_dm_monteleon',
+    art: require('../../assets/art/madrid-dosdemayo-3.jpg'),
     photo: ['es:Plaza del Dos de Mayo'],
     name: 'Capítulo 3: Daoíz, Velarde y Manuela Malasaña',
     jp: 'Plaza del Dos de Mayo',
@@ -561,6 +564,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_dm_florida',
+    art: require('../../assets/art/madrid-dosdemayo-4.jpg'),
     photo: ['es:El tres de mayo de 1808 en Madrid'],
     name: 'Capítulo 4: Los fusilamientos del 3 de mayo',
     jp: 'Cementerio de la Florida',
