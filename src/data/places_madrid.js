@@ -582,6 +582,7 @@ export const MADRID = [
   // ── Experiencia: El Madrid de Cervantes ──
   M({
     id: 'md_cv_imprenta',
+    art: require('../../assets/art/madrid-cervantes-1.jpg'),
     photo: ['es:Don Quijote de la Mancha'],
     name: 'Capítulo 1: Un libro llamado Quijote',
     jp: 'Calle de Atocha 87',
@@ -598,6 +599,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_cv_corral',
+    art: require('../../assets/art/madrid-cervantes-2.jpg'),
     photo: ['es:Teatro Español'],
     name: 'Capítulo 2: El corral de comedias',
     jp: 'Plaza de Santa Ana',
@@ -612,6 +614,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_cv_lope',
+    art: require('../../assets/art/madrid-cervantes-3.jpg'),
     photo: ['es:Casa Museo de Lope de Vega'],
     name: 'Capítulo 3: La casa del rival',
     jp: 'Calle de Cervantes 11',
@@ -626,6 +629,7 @@ export const MADRID = [
   }),
   M({
     id: 'md_cv_trinitarias',
+    art: require('../../assets/art/madrid-cervantes-4.jpg'),
     photo: ['es:Convento de las Trinitarias Descalzas de San Ildefonso'],
     name: 'Capítulo 4: El pie en el estribo',
     jp: 'Convento de las Trinitarias',
