@@ -33,6 +33,16 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
   const here = useMemo(() => rawHere, [hk]);
   const store = useStore();
   const [q, setQ] = useState('');
+  // Ciudad elegida desde las sugerencias: se muestra solo esa ciudad
+  const [onlyCity, setOnlyCity] = useState(null);
+  const changeQ = (t) => {
+    setQ(t);
+    setOnlyCity(null);
+  };
+  const pickCity = (c) => {
+    setQ(c.name);
+    setOnlyCity(c.id);
+  };
   const [cat, setCat] = useState('Todo');
   const done = earnedStamps(store.completed);
   const now = useNow();
@@ -57,13 +67,13 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
   const tours = TOURS.filter(
     (t) =>
       (cat === 'Todo' || t.category === cat) &&
-      (!q || cityHit.has(t.city) || matches(`${t.name} ${t.description} ${t.category}`))
+      (!q || (onlyCity ? t.city === onlyCity : cityHit.has(t.city) || matches(`${t.name} ${t.description} ${t.category}`)))
   );
   // Sin búsqueda: los lugares de los recorridos (los del catálogo completo están en «Todo <ciudad>»)
   const stopIds = useMemo(() => new Set(TOURS.flatMap((t) => t.stops.map((s) => s.id))), []);
   const defaultPlace = (p) => !p.id.startsWith('tt_') && (!CATALOG_CITIES.includes(p.city) || stopIds.has(p.id));
   const places = PLACES.filter((p) =>
-    !q ? defaultPlace(p) : cityHit.has(p.city) ? defaultPlace(p) : matches(`${p.name} ${p.jp} ${p.short || ''} ${p.story}`)
+    !q ? defaultPlace(p) : onlyCity ? p.city === onlyCity && defaultPlace(p) : cityHit.has(p.city) ? defaultPlace(p) : matches(`${p.name} ${p.jp} ${p.short || ''} ${p.story}`)
   );
 
   const nearby = here
@@ -83,12 +93,32 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
         <Icon name="search" size={20} color={C.text} />
         <TextInput
           value={q}
-          onChangeText={setQ}
+          onChangeText={changeQ}
           placeholder="¿Qué quieres descubrir?"
           placeholderTextColor={C.muted}
           style={st.input}
         />
+        {!!q && (
+          <TouchableOpacity onPress={() => changeQ('')} hitSlop={12} accessibilityLabel="Borrar búsqueda">
+            <Text style={st.clear}>✕</Text>
+          </TouchableOpacity>
+        )}
       </View>
+
+      {!!q && !onlyCity && cityHit.size > 0 && (
+        <View style={st.suggest}>
+          {CITIES.filter((c) => cityHit.has(c.id)).map((c) => (
+            <TouchableOpacity key={c.id} style={st.suggestRow} activeOpacity={0.8} onPress={() => pickCity(c)}>
+              <Text style={st.suggestPin}>📍</Text>
+              <View style={{ flex: 1 }}>
+                <Text style={st.suggestName}>{c.name}</Text>
+                <Text style={st.suggestSub}>{c.country} · ver solo esta ciudad</Text>
+              </View>
+              <Text style={st.vocabArrow}>›</Text>
+            </TouchableOpacity>
+          ))}
+        </View>
+      )}
 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -20, marginTop: 14 }}
         contentContainerStyle={{ gap: 8, paddingHorizontal: 20 }}>
@@ -119,7 +149,9 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
         </>
       )}
 
-      {(here ? [...CITIES].sort((a, b) => distanceM(here, a) - distanceM(here, b)) : CITIES).map((city) => {
+      {(here ? [...CITIES].sort((a, b) => distanceM(here, a) - distanceM(here, b)) : CITIES)
+        .filter((city) => !onlyCity || city.id === onlyCity)
+        .map((city) => {
         const ct = tours.filter((t) => t.city === city.id);
         const cp = places.filter((p) => p.city === city.id);
         if (!ct.length && !cp.length) return null;
@@ -127,7 +159,7 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
         const icons = categoriesFor(city.id).filter((c) => all.some((p) => p.cat === c.id)).map((c) => c.icon).join(' ');
         return (
           <View key={city.id}>
-            {(!q || cityHit.has(city.id)) && all.length >= 8 && openCity && (
+            {(!q || onlyCity === city.id || cityHit.has(city.id)) && all.length >= 8 && openCity && (
               <TouchableOpacity style={st.cityAll} activeOpacity={0.85} onPress={() => openCity(city.id)}>
                 <View style={{ flex: 1 }}>
                   <Text style={st.cityAllTitle}>Todo {city.name}</Text>
@@ -185,6 +217,12 @@ const st = StyleSheet.create({
   vocabTitle: { fontSize: 16, fontWeight: '800', color: C.text },
   vocabSub: { fontSize: 13, color: C.muted, marginTop: 2, lineHeight: 18 },
   vocabArrow: { fontSize: 26, color: C.muted },
+  clear: { fontSize: 18, color: C.muted, paddingHorizontal: 4 },
+  suggest: { marginTop: 10, backgroundColor: '#fff', borderRadius: 16, overflow: 'hidden', ...shadow, shadowOpacity: 0.1 },
+  suggestRow: { flexDirection: 'row', alignItems: 'center', gap: 12, paddingVertical: 12, paddingHorizontal: 16, borderBottomWidth: StyleSheet.hairlineWidth, borderBottomColor: '#E6E6E6' },
+  suggestPin: { fontSize: 20 },
+  suggestName: { fontSize: 16, fontWeight: '800', color: C.text },
+  suggestSub: { fontSize: 13, color: C.muted, marginTop: 2 },
   search: {
     flexDirection: 'row',
     alignItems: 'center',
