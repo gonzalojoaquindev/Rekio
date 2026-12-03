@@ -10,6 +10,7 @@ import { TOURS_MADRID } from './tours_madrid';
 import { TOURS_RIO } from './tours_rio';
 import { TOURS_BUZIOS } from './tours_buzios';
 import { TOURS_FLORIPA } from './tours_floripa';
+import { TOURS_LASERENA } from './tours_laserena';
 import { TOURS_CUSCO } from './tours_cusco';
 
 export const CITIES = [
@@ -17,6 +18,7 @@ export const CITIES = [
   { id: 'tokyo', name: 'Tokio', country: 'Japón', cc: 'JP', lat: 35.6812, lng: 139.7671 },
   { id: 'nara', name: 'Nara', country: 'Japón', cc: 'JP', lat: 34.6851, lng: 135.8329 },
   { id: 'laserena', name: 'La Serena', country: 'Chile', cc: 'CL', lat: -29.9027, lng: -71.252 },
+  { id: 'coquimbo', name: 'Coquimbo', country: 'Chile', cc: 'CL', lat: -29.9533, lng: -71.3436 },
   { id: 'copiapo', name: 'Copiapó', country: 'Chile', cc: 'CL', lat: -27.3665, lng: -70.332 },
   { id: 'roma', name: 'Roma', country: 'Italia', cc: 'IT', lat: 41.8986, lng: 12.4769 },
   { id: 'madrid', name: 'Madrid', country: 'España', cc: 'ES', lat: 40.4168, lng: -3.7038 },
@@ -294,7 +296,7 @@ export const TOURS = [
   }
 ];
 
-TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO, ...TOURS_BUZIOS, ...TOURS_FLORIPA, ...TOURS_CUSCO);
+TOURS.push(...TOURS_TOKYO_NARA, ...TOURS_ROMA, ...TOURS_MADRID, ...TOURS_RIO, ...TOURS_BUZIOS, ...TOURS_FLORIPA, ...TOURS_CUSCO, ...TOURS_LASERENA);
 
 // Partituras de intro y cierre de las historias inmersivas
 for (const t of TOURS) {
@@ -363,6 +365,14 @@ export const BEST_TIME = {
   'machupicchu-pueblo': { slots: ['tarde'], note: 'La tarde de llegada, o al volver de la ciudadela, para terminar en los baños termales.' },
   'machupicchu-bingham': { slots: ['manana'], note: 'El capítulo uno se escucha en el pueblo; los demás, dentro de la ciudadela.' },
   'machupicchu-1450': { slots: ['manana'], note: 'Dentro de la ciudadela; el orden puede variar según tu circuito.' },
+  'laserena-centro': { slots: ['manana', 'tarde'], note: 'De martes a sábado, con los museos abiertos. Son unos 2 km; el jardín japonés cobra entrada.' },
+  'laserena-avmar': { slots: ['tarde'], note: 'Por la tarde, para terminar con el atardecer en la playa. Son unos 4 km; ideal en bicicleta.' },
+  'coquimbo-puerto': { slots: ['tarde', 'noche'], note: 'Por la tarde, para subir a la cruz con luz, y bajar al Barrio Inglés de noche. Hay subidas fuertes.' },
+  'laserena-elqui': { slots: ['manana'], note: 'Todo un día en auto: sal temprano de La Serena. Si pruebas pisco, que maneje otro.' },
+  'laserena-1549': { slots: ['manana', 'tarde'], note: 'Un paseo de 1 km por el centro. El Museo Arqueológico cierra los lunes.' },
+  'laserena-1851': { slots: ['tarde'], note: 'Un paseo de 1,2 km alrededor de la Plaza de Armas.' },
+  'laserena-plan': { slots: ['tarde'], note: 'Por la tarde, para llegar al faro con el atardecer. Son unos 2,5 km.' },
+  'coquimbo-cobre': { slots: ['manana', 'tarde'], note: 'Se hace en auto: unos 10 km entre La Herradura y el Fuerte Lambert.' },
   'madrid-1936': { slots: ['tarde'], note: 'Son unos 3 km, del Templo de Debod a la Puerta del Sol.' },
   'roma-incendio': { slots: ['tarde', 'noche'], note: 'Al atardecer, con el Coliseo iluminado al final, la historia gana fuerza. Son unos 1,5 km, todo por fuera y sin entradas.' },
   'roma-saqueo': { slots: ['temprano', 'tarde'], note: 'Temprano, antes de que se llene la Plaza de San Pedro, o al atardecer. Son unos 1,3 km, todo por fuera. Los miércoles en la mañana hay audiencia del papa y la plaza se cierra.' },

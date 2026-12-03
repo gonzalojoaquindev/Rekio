@@ -20,7 +20,7 @@ const norm = (s) =>
     .replace(/[̀-ͯ]/g, '');
 
 // Ciudades con catálogo completo: sin búsqueda se muestran solo los lugares de sus recorridos
-const CATALOG_CITIES = ['roma', 'madrid', 'rio', 'buzios', 'floripa', 'cusco', 'machupicchu'];
+const CATALOG_CITIES = ['roma', 'madrid', 'rio', 'buzios', 'floripa', 'cusco', 'machupicchu', 'laserena', 'coquimbo'];
 // Palabras que no ayudan a buscar
 const STOP = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'en', 'y', 'a', 'do', 'da', 'dos', 'das']);
 

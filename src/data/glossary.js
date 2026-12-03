@@ -540,12 +540,26 @@ export const GLOSSARY = [
     long: 'La palabra viene probablemente del tupí, la lengua indígena de la costa, y se usaba para un río de la zona. Quien es del estado de Río, y no de la ciudad, es fluminense.',
     related: [],
   },
+  // ── La Serena y Coquimbo ──
+  {
+    id: 'encomienda', term: 'Encomienda', aliases: ['encomienda', 'encomiendas'],
+    short: 'Sistema colonial que entregaba a un español un grupo de indígenas, obligados a trabajar o pagarle tributo a cambio, en teoría, de protección y evangelización.',
+    related: ['diaguitas'],
+  },
+  {
+    id: 'plan-serena', term: 'Plan Serena', aliases: ['plan serena'],
+    short: 'Plan de obras de 1948 a 1952, impulsado por el presidente González Videla, que rehízo La Serena en estilo neocolonial y la abrió al turismo.',
+  },
+  {
+    id: 'pisco', term: 'Pisco', aliases: ['pisco', 'piscos', 'pisquera', 'pisqueras'],
+    short: 'Aguardiente de uva destilado, producido en Chile y en Perú, que se disputan su origen y su nombre. En Chile, su tierra es el Valle del Elqui.',
+  },
 ];
 
 export const termById = (id) => GLOSSARY.find((g) => g.id === id);
 
 // País de cada término: así «emperador» de Japón no aparece en una historia de Roma
-const CL = ['pirata', 'corsario', 'bucanero', 'filibustero', 'cabildo', 'corregidor', 'acequia', 'diaguitas', 'changos', 'calendario', 'charqui', 'ordenes', 'revolucion-constituyente', 'constitucion-1833', 'centralismo', 'intendente', 'chanarcillo', 'peso-constituyente', 'maestranza', 'partido-radical'];
+const CL = ['pirata', 'corsario', 'bucanero', 'filibustero', 'cabildo', 'corregidor', 'acequia', 'diaguitas', 'changos', 'calendario', 'charqui', 'ordenes', 'revolucion-constituyente', 'constitucion-1833', 'centralismo', 'intendente', 'chanarcillo', 'peso-constituyente', 'maestranza', 'partido-radical', 'encomienda', 'plan-serena', 'pisco'];
 const ES = ['austrias', 'siglo-de-oro', 'corral', 'mamelucos', 'brigadas'];
 const PE = ['tawantinsuyu', 'qhapaq-nan', 'curaca', 'mita', 'apu'];
 const BR = ['renda-de-bilro', 'revolucion-federalista', 'tamoios', 'palo-brasil', 'quilombo', 'ley-aurea', 'candomble', 'samba', 'bossa-nova', 'carioca'];
