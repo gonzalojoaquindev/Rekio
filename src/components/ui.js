@@ -1,6 +1,6 @@
 // Piezas de interfaz reutilizables
 import React, { useEffect, useState } from 'react';
-import { View, Text, TouchableOpacity, StyleSheet, ScrollView } from 'react-native';
+import { View, Text, TouchableOpacity, StyleSheet, ScrollView, FlatList } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import * as ImagePicker from 'expo-image-picker';
 import { Alert } from 'react-native';
@@ -221,7 +221,7 @@ export function Stars({ value = 0, size = 18, onChange }) {
 }
 
 // ── Tarjeta pequeña de lugar ──
-export function PlaceCard({ place, onPress, dist, heard }) {
+export const PlaceCard = React.memo(function PlaceCard({ place, onPress, dist, heard }) {
   return (
     <TouchableOpacity onPress={onPress} activeOpacity={0.85} style={{ width: 150 }}>
       <PointPhoto point={place} thumb size={150} radius={R.md} />
@@ -231,6 +231,25 @@ export function PlaceCard({ place, onPress, dist, heard }) {
       </Text>
       {dist != null && <Text style={st.cardMeta}>a {fmtDist(dist)}</Text>}
     </TouchableOpacity>
+  );
+});
+
+// Fila horizontal que solo dibuja las tarjetas visibles (con muchas ciudades, dibujarlas todas hacía lenta la app)
+export function HList({ data, renderItem, keyExtractor = (x) => x.id }) {
+  return (
+    <FlatList
+      horizontal
+      data={data}
+      renderItem={({ item }) => renderItem(item)}
+      keyExtractor={keyExtractor}
+      showsHorizontalScrollIndicator={false}
+      contentContainerStyle={{ gap: 16, paddingHorizontal: 20 }}
+      style={{ marginHorizontal: -20 }}
+      initialNumToRender={3}
+      maxToRenderPerBatch={3}
+      windowSize={3}
+      removeClippedSubviews
+    />
   );
 }
 

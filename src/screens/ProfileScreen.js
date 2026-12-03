@@ -16,7 +16,7 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Stamp from '../components/Stamp';
 import Icon from '../components/Icon';
-import { ScreenTitle, SectionTitle, Btn, HScroll, pickPhoto } from '../components/ui';
+import { ScreenTitle, SectionTitle, Btn, HList, pickPhoto } from '../components/ui';
 import { C, R, shadow } from '../theme';
 import { TOURS } from '../data/tours';
 import { PLACES } from '../data/places';
@@ -91,19 +91,20 @@ export default function ProfileScreen({ goPassport, openTour }) {
           <Text style={st.link}>Ver todas</Text>
         </TouchableOpacity>
       </View>
-      <HScroll>
-        {TOURS.map((t) => {
+      <HList
+        data={TOURS}
+        renderItem={(t) => {
           const c = cityById(t.city);
           return (
-            <TouchableOpacity key={t.id} onPress={() => openTour(t.id)} style={{ alignItems: 'center' }}>
+            <TouchableOpacity onPress={() => openTour(t.id)} style={{ alignItems: 'center' }}>
               <Stamp stamp={t.stamp} title={c.name} cc={c.cc} locked={!earned[t.id]} size={100} />
               <Text style={st.stampName} numberOfLines={1}>
                 {earned[t.id] ? new Date(earned[t.id].date).toLocaleDateString('es-CL', { month: 'short', year: 'numeric' }) : 'Por descubrir'}
               </Text>
             </TouchableOpacity>
           );
-        })}
-      </HScroll>
+        }}
+      />
 
       {/* Fotos */}
       <SectionTitle sub="Tus recuerdos de cada recorrido">Mis fotos</SectionTitle>

@@ -2,7 +2,7 @@ import React, { useMemo, useState } from 'react';
 import { View, Text, TouchableOpacity, ScrollView, TextInput, StyleSheet } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Icon from '../components/Icon';
-import { ScreenTitle, SectionTitle, Chip, TourCard, PlaceCard, HScroll, useNow } from '../components/ui';
+import { ScreenTitle, SectionTitle, Chip, TourCard, PlaceCard, HList, useNow } from '../components/ui';
 import { useGlossary } from '../components/Glossary';
 import { C, R, shadow } from '../theme';
 import { TOURS, CITIES } from '../data/tours';
@@ -21,6 +21,13 @@ const norm = (s) =>
 
 // Ciudades con catálogo completo: sin búsqueda se muestran solo los lugares de sus recorridos
 const CATALOG_CITIES = ['roma', 'madrid', 'rio', 'buzios', 'floripa', 'cusco', 'machupicchu', 'laserena', 'coquimbo'];
+// Palabras de cada texto, calculadas una sola vez (antes se recalculaban con cada letra escrita)
+const TOK = new Map();
+const tokensOf = (text) => {
+  let t = TOK.get(text);
+  if (!t) TOK.set(text, (t = norm(text).split(/[^a-z0-9ñ]+/)));
+  return t;
+};
 // Palabras que no ayudan a buscar
 const STOP = new Set(['de', 'del', 'la', 'las', 'el', 'los', 'en', 'y', 'a', 'do', 'da', 'dos', 'das']);
 
@@ -44,6 +51,11 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
     setOnlyCity(c.id);
   };
   const [cat, setCat] = useState('Todo');
+  // Las ciudades se van mostrando de a poco al bajar, para que la pestaña abra rápido
+  const [shown, setShown] = useState(3);
+  const onScroll = ({ nativeEvent: e }) => {
+    if (e.layoutMeasurement.height + e.contentOffset.y > e.contentSize.height - 900) setShown((n) => n + 3);
+  };
   const done = earnedStamps(store.completed);
   const now = useNow();
   const { openList } = useGlossary();
@@ -55,7 +67,7 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
   const matches = (text) => {
     if (!words.length) return norm(text).includes(norm(q));
     // Cada palabra debe empezar una palabra del texto: «rio» encuentra «Río», no «imperio»
-    const tokens = norm(text).split(/[^a-z0-9ñ]+/);
+    const tokens = tokensOf(text);
     return words.every((w) => tokens.some((t) => t.startsWith(w)));
   };
   // Ciudades cuyo nombre o país coincide con la búsqueda: se muestran completas
@@ -64,16 +76,26 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
     // eslint-disable-next-line react-hooks/exhaustive-deps
     [q]
   );
-  const tours = TOURS.filter(
-    (t) =>
-      (cat === 'Todo' || t.category === cat) &&
-      (!q || (onlyCity ? t.city === onlyCity : cityHit.has(t.city) || matches(`${t.name} ${t.description} ${t.category}`)))
+  const tours = useMemo(
+    () =>
+      TOURS.filter(
+        (t) =>
+          (cat === 'Todo' || t.category === cat) &&
+          (!q || (onlyCity ? t.city === onlyCity : cityHit.has(t.city) || matches(`${t.name} ${t.description} ${t.category}`)))
+      ),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [q, cat, onlyCity, cityHit]
   );
   // Sin búsqueda: los lugares de los recorridos (los del catálogo completo están en «Todo <ciudad>»)
   const stopIds = useMemo(() => new Set(TOURS.flatMap((t) => t.stops.map((s) => s.id))), []);
   const defaultPlace = (p) => !p.id.startsWith('tt_') && (!CATALOG_CITIES.includes(p.city) || stopIds.has(p.id));
-  const places = PLACES.filter((p) =>
-    !q ? defaultPlace(p) : onlyCity ? p.city === onlyCity && defaultPlace(p) : cityHit.has(p.city) ? defaultPlace(p) : matches(`${p.name} ${p.jp} ${p.short || ''} ${p.story}`)
+  const places = useMemo(
+    () =>
+      PLACES.filter((p) =>
+        !q ? defaultPlace(p) : onlyCity ? p.city === onlyCity && defaultPlace(p) : cityHit.has(p.city) ? defaultPlace(p) : matches(`${p.name} ${p.jp} ${p.short || ''} ${p.story}`)
+      ),
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+    [q, onlyCity, cityHit]
   );
 
   const nearby = here
@@ -88,6 +110,8 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
       style={{ flex: 1, backgroundColor: C.bg }}
       contentContainerStyle={{ padding: 20, paddingTop: insets.top + 12, paddingBottom: 30 }}
       keyboardShouldPersistTaps="handled"
+      onScroll={onScroll}
+      scrollEventThrottle={250}
     >
       <View style={st.search}>
         <Icon name="search" size={20} color={C.text} />
@@ -141,16 +165,17 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
       {!q && nearby.length > 0 && (
         <>
           <SectionTitle sub="Lugares con historia a pocos pasos">Cerca de ti</SectionTitle>
-          <HScroll>
-            {nearby.map(({ p, d }) => (
-              <PlaceCard key={p.id} place={p} dist={d} heard={store.heard.includes(p.id)} onPress={() => openPlace(p.id)} />
-            ))}
-          </HScroll>
+          <HList
+            data={nearby}
+            keyExtractor={(x) => x.p.id}
+            renderItem={({ p, d }) => <PlaceCard place={p} dist={d} heard={store.heard.includes(p.id)} onPress={() => openPlace(p.id)} />}
+          />
         </>
       )}
 
       {(here ? [...CITIES].sort((a, b) => distanceM(here, a) - distanceM(here, b)) : CITIES)
-        .filter((city) => !onlyCity || city.id === onlyCity)
+        .filter((city) => (!onlyCity || city.id === onlyCity) && (tours.some((t) => t.city === city.id) || places.some((p) => p.city === city.id)))
+        .slice(0, q ? 99 : shown)
         .map((city) => {
         const ct = tours.filter((t) => t.city === city.id);
         const cp = places.filter((p) => p.city === city.id);
@@ -172,21 +197,19 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
             {ct.length > 0 && (
               <>
                 <SectionTitle sub={`${city.country} · audioguías a pie con GPS`}>Recorridos en {city.name}</SectionTitle>
-                <HScroll>
-                  {ct.map((t) => (
-                    <TourCard key={t.id} tour={t} done={!!done[t.id]} myStars={(store.reviews || {})[t.id]?.stars} now={now} onPress={() => openTour(t.id)} />
-                  ))}
-                </HScroll>
+                <HList
+                  data={ct}
+                  renderItem={(t) => <TourCard tour={t} done={!!done[t.id]} myStars={(store.reviews || {})[t.id]?.stars} now={now} onPress={() => openTour(t.id)} />}
+                />
               </>
             )}
             {cp.length > 0 && (
               <>
                 <SectionTitle sub="Toca un lugar para escuchar su historia">Lugares en {city.name}</SectionTitle>
-                <HScroll>
-                  {cp.map((p) => (
-                    <PlaceCard key={p.id} place={p} heard={store.heard.includes(p.id)} onPress={() => openPlace(p.id)} />
-                  ))}
-                </HScroll>
+                <HList
+                  data={cp}
+                  renderItem={(p) => <PlaceCard place={p} heard={store.heard.includes(p.id)} onPress={() => openPlace(p.id)} />}
+                />
               </>
             )}
           </View>

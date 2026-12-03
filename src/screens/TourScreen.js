@@ -26,6 +26,8 @@ const routeCache = {};
 export default function TourScreen({ openPlace, openTour, goPassport }) {
   const insets = useSafeAreaInsets();
   const t = useTour();
+  // Sin recorrido activo, las tarjetas se dibujan de a poco al bajar (son muchas y con foto)
+  const [shownTours, setShownTours] = useState(6);
   const store = useStore();
   const [route, setRoute] = useState(null);
   const [asking, setAsking] = useState(false);
@@ -75,6 +77,10 @@ export default function TourScreen({ openPlace, openTour, goPassport }) {
       <ScrollView
         style={{ flex: 1, backgroundColor: C.bg }}
         contentContainerStyle={{ padding: 20, paddingTop: insets.top + 16, paddingBottom: 30 }}
+        scrollEventThrottle={250}
+        onScroll={({ nativeEvent: e }) => {
+          if (e.layoutMeasurement.height + e.contentOffset.y > e.contentSize.height - 1200) setShownTours((n) => n + 6);
+        }}
       >
         <ScreenTitle>Recorrido</ScreenTitle>
         {(() => {
@@ -101,7 +107,7 @@ export default function TourScreen({ openPlace, openTour, goPassport }) {
         </View>
         <Text style={st.pickTitle}>Elige uno para empezar</Text>
         <View style={{ gap: 26 }}>
-          {TOURS.map((tt) => (
+          {TOURS.slice(0, shownTours).map((tt) => (
             <TourCard key={tt.id} tour={tt} width={Dimensions.get('window').width - 40} onPress={() => openTour(tt.id)} />
           ))}
         </View>
