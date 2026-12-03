@@ -21,17 +21,17 @@ jobs:
           GOOGLE_TTS_KEY: ${{ secrets.GOOGLE_TTS_KEY }}
           TOURS: ${{ hashFiles('scripts/audio-tours.txt') != '' && '' || 'copiapo-1859,laserena-1680' }}
           VOICES: ${{ hashFiles('scripts/audio-voices.txt') != '' && '' || 'Algenib,Fenrir,Iapetus,Leda,Kore' }}
-          AUDIO_RELEASE: audio-v2
+          AUDIO_RELEASE: audio-v3
           PREVIEWS: Algenib
           NAV: '1'
       - run: python3 tools/bank.py /tmp/audio
-      - name: Subir audios (banco de sonidos a audio-v1; narraciones nuevas a audio-v2)
+      - name: Subir audios (banco de sonidos a audio-v1; narraciones nuevas a audio-v3)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release view audio-v2 >/dev/null 2>&1 || gh release create audio-v2 --prerelease --title "Narraciones (audio) 2" --notes "Audios de las narraciones. No es un APK."
+          gh release view audio-v3 >/dev/null 2>&1 || gh release create audio-v3 --prerelease --title "Narraciones (audio) 3" --notes "Audios de las narraciones. No es un APK."
           ls /tmp/audio/banco-*.mp3 | xargs -n 40 gh release upload audio-v1 --clobber
-          ls /tmp/audio/*.mp3 | grep -v '/banco-' | xargs -r -n 40 gh release upload audio-v2 --clobber
+          ls /tmp/audio/*.mp3 | grep -v '/banco-' | xargs -r -n 40 gh release upload audio-v3 --clobber
       - run: |
           git config user.name rekio-bot; git config user.email actions@users.noreply.github.com
           cp /tmp/audio/audio-manifest.json /tmp/m.json
