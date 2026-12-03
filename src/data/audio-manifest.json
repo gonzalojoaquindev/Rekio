@@ -967,7 +967,133 @@
    "af-57f4e470": "audio-v2/Algenib-af-57f4e470.mp3",
    "2v-d74a13ce": "audio-v2/Algenib-2v-d74a13ce.mp3",
    "u-ab1a7fb9": "audio-v2/Algenib-u-ab1a7fb9.mp3",
-   "9n-27890d57": "audio-v2/Algenib-9n-27890d57.mp3"
+   "9n-27890d57": "audio-v2/Algenib-9n-27890d57.mp3",
+   "6q-3e6188e0": "audio-v3/Algenib-6q-3e6188e0.mp3",
+   "4o-ab234ecc": "audio-v3/Algenib-4o-ab234ecc.mp3",
+   "2p-0d7bc6ed": "audio-v3/Algenib-2p-0d7bc6ed.mp3",
+   "p-b6914147": "audio-v3/Algenib-p-b6914147.mp3",
+   "c9-cddbc37e": "audio-v3/Algenib-c9-cddbc37e.mp3",
+   "1l-355427e7": "audio-v3/Algenib-1l-355427e7.mp3",
+   "17-10147e87": "audio-v3/Algenib-17-10147e87.mp3",
+   "gp-d5a411e9": "audio-v3/Algenib-gp-d5a411e9.mp3",
+   "1x-ed0b6b85": "audio-v3/Algenib-1x-ed0b6b85.mp3",
+   "1j-4a3e5724": "audio-v3/Algenib-1j-4a3e5724.mp3",
+   "en-5e942fc6": "audio-v3/Algenib-en-5e942fc6.mp3",
+   "1t-8373af10": "audio-v3/Algenib-1t-8373af10.mp3",
+   "11-ec40ebc8": "audio-v3/Algenib-11-ec40ebc8.mp3",
+   "db-49bce76b": "audio-v3/Algenib-db-49bce76b.mp3",
+   "3c-9c61479f": "audio-v3/Algenib-3c-9c61479f.mp3",
+   "14-cda12501": "audio-v3/Algenib-14-cda12501.mp3",
+   "cp-6359d4db": "audio-v3/Algenib-cp-6359d4db.mp3",
+   "3f-d6e93075": "audio-v3/Algenib-3f-d6e93075.mp3",
+   "1b-ff69d2bf": "audio-v3/Algenib-1b-ff69d2bf.mp3",
+   "bl-85e6f95b": "audio-v3/Algenib-bl-85e6f95b.mp3",
+   "39-8e865a1a": "audio-v3/Algenib-39-8e865a1a.mp3",
+   "19-7e6aca85": "audio-v3/Algenib-19-7e6aca85.mp3",
+   "az-bfc8a212": "audio-v3/Algenib-az-bfc8a212.mp3",
+   "q0-8fc2583a": "audio-v3/Algenib-q0-8fc2583a.mp3",
+   "sl-55863b95": "audio-v3/Algenib-sl-55863b95.mp3",
+   "s6-8fd320d6": "audio-v3/Algenib-s6-8fd320d6.mp3",
+   "rx-59f2a3a6": "audio-v3/Algenib-rx-59f2a3a6.mp3",
+   "qb-2592e9de": "audio-v3/Algenib-qb-2592e9de.mp3",
+   "sf-933ba601": "audio-v3/Algenib-sf-933ba601.mp3",
+   "63-eda11152": "audio-v3/Algenib-63-eda11152.mp3",
+   "57-88473d18": "audio-v3/Algenib-57-88473d18.mp3",
+   "3d-b96d6b91": "audio-v3/Algenib-3d-b96d6b91.mp3",
+   "18-6383c102": "audio-v3/Algenib-18-6383c102.mp3",
+   "bg-21fbf1c9": "audio-v3/Algenib-bg-21fbf1c9.mp3",
+   "1z-28369b49": "audio-v3/Algenib-1z-28369b49.mp3",
+   "v-ea0f2e18": "audio-v3/Algenib-v-ea0f2e18.mp3",
+   "bc-45124c5c": "audio-v3/Algenib-bc-45124c5c.mp3",
+   "1j-6da6a9e4": "audio-v3/Algenib-1j-6da6a9e4.mp3",
+   "v-814f5fa9": "audio-v3/Algenib-v-814f5fa9.mp3",
+   "b5-50d8ac3a": "audio-v3/Algenib-b5-50d8ac3a.mp3",
+   "28-fd2301f2": "audio-v3/Algenib-28-fd2301f2.mp3",
+   "v-6bd5b43b": "audio-v3/Algenib-v-6bd5b43b.mp3",
+   "91-28945a8d": "audio-v3/Algenib-91-28945a8d.mp3",
+   "hv-ce3bc4b4": "audio-v3/Algenib-hv-ce3bc4b4.mp3",
+   "pt-28e3ff01": "audio-v3/Algenib-pt-28e3ff01.mp3",
+   "90-d278cc01": "audio-v3/Algenib-90-d278cc01.mp3",
+   "3o-7212dd01": "audio-v3/Algenib-3o-7212dd01.mp3",
+   "3a-99c605a6": "audio-v3/Algenib-3a-99c605a6.mp3",
+   "u-5e286cda": "audio-v3/Algenib-u-5e286cda.mp3",
+   "dv-fbdf8d1f": "audio-v3/Algenib-dv-fbdf8d1f.mp3",
+   "26-ee2c58d9": "audio-v3/Algenib-26-ee2c58d9.mp3",
+   "1a-c56412a4": "audio-v3/Algenib-1a-c56412a4.mp3",
+   "aw-27f9cb16": "audio-v3/Algenib-aw-27f9cb16.mp3",
+   "2e-29267e48": "audio-v3/Algenib-2e-29267e48.mp3",
+   "t-3ad42487": "audio-v3/Algenib-t-3ad42487.mp3",
+   "ct-4aa88501": "audio-v3/Algenib-ct-4aa88501.mp3",
+   "25-d91193c5": "audio-v3/Algenib-25-d91193c5.mp3",
+   "y-096b4a22": "audio-v3/Algenib-y-096b4a22.mp3",
+   "b6-9891a7c4": "audio-v3/Algenib-b6-9891a7c4.mp3",
+   "2f-7b125bab": "audio-v3/Algenib-2f-7b125bab.mp3",
+   "13-b287f3d7": "audio-v3/Algenib-13-b287f3d7.mp3",
+   "cz-c311c9e8": "audio-v3/Algenib-cz-c311c9e8.mp3",
+   "tj-8b7b092a": "audio-v3/Algenib-tj-8b7b092a.mp3",
+   "tm-ba94d1b1": "audio-v3/Algenib-tm-ba94d1b1.mp3",
+   "7n-68b7b660": "audio-v3/Algenib-7n-68b7b660.mp3",
+   "4u-382b7a37": "audio-v3/Algenib-4u-382b7a37.mp3",
+   "40-eb83ebee": "audio-v3/Algenib-40-eb83ebee.mp3",
+   "17-dcda35ce": "audio-v3/Algenib-17-dcda35ce.mp3",
+   "c7-35672da2": "audio-v3/Algenib-c7-35672da2.mp3",
+   "1x-d321bacd": "audio-v3/Algenib-1x-d321bacd.mp3",
+   "y-e917df98": "audio-v3/Algenib-y-e917df98.mp3",
+   "f5-c5d0babf": "audio-v3/Algenib-f5-c5d0babf.mp3",
+   "v-cee60be2": "audio-v3/Algenib-v-cee60be2.mp3",
+   "15-53822e61": "audio-v3/Algenib-15-53822e61.mp3",
+   "db-6337a18f": "audio-v3/Algenib-db-6337a18f.mp3",
+   "2o-e1b843dc": "audio-v3/Algenib-2o-e1b843dc.mp3",
+   "r-21f585be": "audio-v3/Algenib-r-21f585be.mp3",
+   "d7-9379d5f5": "audio-v3/Algenib-d7-9379d5f5.mp3",
+   "1p-583c3b21": "audio-v3/Algenib-1p-583c3b21.mp3",
+   "r-86c96732": "audio-v3/Algenib-r-86c96732.mp3",
+   "h0-504a3a08": "audio-v3/Algenib-h0-504a3a08.mp3",
+   "9c-00466473": "audio-v3/Algenib-9c-00466473.mp3",
+   "5n-d1f63443": "audio-v3/Algenib-5n-d1f63443.mp3",
+   "33-b8341125": "audio-v3/Algenib-33-b8341125.mp3",
+   "1h-492471b1": "audio-v3/Algenib-1h-492471b1.mp3",
+   "2y-b76e0133": "audio-v3/Algenib-2y-b76e0133.mp3",
+   "1f-0657b204": "audio-v3/Algenib-1f-0657b204.mp3",
+   "32-42617334": "audio-v3/Algenib-32-42617334.mp3",
+   "19-1ff92ea6": "audio-v3/Algenib-19-1ff92ea6.mp3",
+   "n6-1a8d403f": "audio-v3/Algenib-n6-1a8d403f.mp3",
+   "2h-a93fccf4": "audio-v3/Algenib-2h-a93fccf4.mp3",
+   "1i-e917a23c": "audio-v3/Algenib-1i-e917a23c.mp3",
+   "ai-a098dbc6": "audio-v3/Algenib-ai-a098dbc6.mp3",
+   "5y-53c843dd": "audio-v3/Algenib-5y-53c843dd.mp3",
+   "1a-97bd613d": "audio-v3/Algenib-1a-97bd613d.mp3",
+   "rm-ea1694e3": "audio-v3/Algenib-rm-ea1694e3.mp3",
+   "36-fe2eb176": "audio-v3/Algenib-36-fe2eb176.mp3",
+   "16-25e63a16": "audio-v3/Algenib-16-25e63a16.mp3",
+   "se-23c54716": "audio-v3/Algenib-se-23c54716.mp3",
+   "3h-084e68e9": "audio-v3/Algenib-3h-084e68e9.mp3",
+   "1h-edfb9b7a": "audio-v3/Algenib-1h-edfb9b7a.mp3",
+   "22-57ea3b26": "audio-v3/Algenib-22-57ea3b26.mp3",
+   "1i-3f33ed83": "audio-v3/Algenib-1i-3f33ed83.mp3",
+   "9r-04a27470": "audio-v3/Algenib-9r-04a27470.mp3",
+   "5g-a9863114": "audio-v3/Algenib-5g-a9863114.mp3",
+   "2w-b3b0b1d3": "audio-v3/Algenib-2w-b3b0b1d3.mp3",
+   "1i-48898980": "audio-v3/Algenib-1i-48898980.mp3",
+   "1d-6596d804": "audio-v3/Algenib-1d-6596d804.mp3",
+   "1h-16ee0ab3": "audio-v3/Algenib-1h-16ee0ab3.mp3",
+   "re-07d17d45": "audio-v3/Algenib-re-07d17d45.mp3",
+   "2i-a569e486": "audio-v3/Algenib-2i-a569e486.mp3",
+   "1g-54e72217": "audio-v3/Algenib-1g-54e72217.mp3",
+   "2q-c25c8ed3": "audio-v3/Algenib-2q-c25c8ed3.mp3",
+   "1g-576cc683": "audio-v3/Algenib-1g-576cc683.mp3",
+   "a9-2046a4c4": "audio-v3/Algenib-a9-2046a4c4.mp3",
+   "6r-e9fb0459": "audio-v3/Algenib-6r-e9fb0459.mp3",
+   "2m-929ced6c": "audio-v3/Algenib-2m-929ced6c.mp3",
+   "1f-8e441ee1": "audio-v3/Algenib-1f-8e441ee1.mp3",
+   "ru-95d09208": "audio-v3/Algenib-ru-95d09208.mp3",
+   "2s-ed552875": "audio-v3/Algenib-2s-ed552875.mp3",
+   "1c-8ff34bf0": "audio-v3/Algenib-1c-8ff34bf0.mp3",
+   "tu-ce995cef": "audio-v3/Algenib-tu-ce995cef.mp3",
+   "2o-c61988e6": "audio-v3/Algenib-2o-c61988e6.mp3",
+   "1f-1ced5854": "audio-v3/Algenib-1f-1ced5854.mp3",
+   "34-ba039071": "audio-v3/Algenib-34-ba039071.mp3",
+   "1d-c8abbe61": "audio-v3/Algenib-1d-c8abbe61.mp3"
   },
   "Fenrir": {
    "2a-e545ffb5": "Fenrir-2a-e545ffb5.mp3",
@@ -1718,7 +1844,31 @@
    "os-b24e028c": "audio-v2/Algenib-voz-os-b24e028c.mp3",
    "py-cbce1375": "audio-v2/Algenib-voz-py-cbce1375.mp3",
    "o8-3d1ae310": "audio-v2/Algenib-voz-o8-3d1ae310.mp3",
-   "ti-32cb6263": "audio-v2/Algenib-voz-ti-32cb6263.mp3"
+   "ti-32cb6263": "audio-v2/Algenib-voz-ti-32cb6263.mp3",
+   "q0-8fc2583a": "audio-v3/Algenib-voz-q0-8fc2583a.mp3",
+   "sl-55863b95": "audio-v3/Algenib-voz-sl-55863b95.mp3",
+   "s6-8fd320d6": "audio-v3/Algenib-voz-s6-8fd320d6.mp3",
+   "rx-59f2a3a6": "audio-v3/Algenib-voz-rx-59f2a3a6.mp3",
+   "qb-2592e9de": "audio-v3/Algenib-voz-qb-2592e9de.mp3",
+   "sf-933ba601": "audio-v3/Algenib-voz-sf-933ba601.mp3",
+   "hv-ce3bc4b4": "audio-v3/Algenib-voz-hv-ce3bc4b4.mp3",
+   "pt-28e3ff01": "audio-v3/Algenib-voz-pt-28e3ff01.mp3",
+   "tj-8b7b092a": "audio-v3/Algenib-voz-tj-8b7b092a.mp3",
+   "tm-ba94d1b1": "audio-v3/Algenib-voz-tm-ba94d1b1.mp3",
+   "9c-00466473": "audio-v3/Algenib-voz-9c-00466473.mp3",
+   "5n-d1f63443": "audio-v3/Algenib-voz-5n-d1f63443.mp3",
+   "n6-1a8d403f": "audio-v3/Algenib-voz-n6-1a8d403f.mp3",
+   "ai-a098dbc6": "audio-v3/Algenib-voz-ai-a098dbc6.mp3",
+   "5y-53c843dd": "audio-v3/Algenib-voz-5y-53c843dd.mp3",
+   "rm-ea1694e3": "audio-v3/Algenib-voz-rm-ea1694e3.mp3",
+   "se-23c54716": "audio-v3/Algenib-voz-se-23c54716.mp3",
+   "9r-04a27470": "audio-v3/Algenib-voz-9r-04a27470.mp3",
+   "5g-a9863114": "audio-v3/Algenib-voz-5g-a9863114.mp3",
+   "re-07d17d45": "audio-v3/Algenib-voz-re-07d17d45.mp3",
+   "a9-2046a4c4": "audio-v3/Algenib-voz-a9-2046a4c4.mp3",
+   "6r-e9fb0459": "audio-v3/Algenib-voz-6r-e9fb0459.mp3",
+   "ru-95d09208": "audio-v3/Algenib-voz-ru-95d09208.mp3",
+   "tu-ce995cef": "audio-v3/Algenib-voz-tu-ce995cef.mp3"
   }
  },
  "tours": {
@@ -4252,6 +4402,291 @@
      "audio-v2/Algenib-9n-27890d57.mp3"
     ],
     "bytes": 2146960
+   }
+  },
+  "laserena-centro": {
+   "Algenib": {
+    "files": [
+     "audio-v3/Algenib-6q-3e6188e0.mp3",
+     "audio-v3/Algenib-4o-ab234ecc.mp3",
+     "Algenib-1c-ac524a0f.mp3",
+     "audio-v3/Algenib-2p-0d7bc6ed.mp3",
+     "audio-v3/Algenib-p-b6914147.mp3",
+     "audio-v3/Algenib-c9-cddbc37e.mp3",
+     "audio-v3/Algenib-1l-355427e7.mp3",
+     "audio-v3/Algenib-17-10147e87.mp3",
+     "audio-v3/Algenib-gp-d5a411e9.mp3",
+     "audio-v3/Algenib-1x-ed0b6b85.mp3",
+     "audio-v3/Algenib-1j-4a3e5724.mp3",
+     "audio-v3/Algenib-en-5e942fc6.mp3",
+     "audio-v3/Algenib-1t-8373af10.mp3",
+     "audio-v3/Algenib-11-ec40ebc8.mp3",
+     "audio-v3/Algenib-db-49bce76b.mp3",
+     "audio-v3/Algenib-3c-9c61479f.mp3",
+     "audio-v3/Algenib-14-cda12501.mp3",
+     "audio-v3/Algenib-cp-6359d4db.mp3",
+     "audio-v3/Algenib-3f-d6e93075.mp3",
+     "audio-v3/Algenib-1b-ff69d2bf.mp3",
+     "audio-v3/Algenib-bl-85e6f95b.mp3",
+     "audio-v3/Algenib-39-8e865a1a.mp3",
+     "audio-v3/Algenib-19-7e6aca85.mp3",
+     "audio-v3/Algenib-az-bfc8a212.mp3"
+    ],
+    "bytes": 2891284
+   },
+   "extra": {
+    "files": [
+     "audio-v3/Algenib-q0-8fc2583a.mp3",
+     "audio-v3/Algenib-sl-55863b95.mp3",
+     "audio-v3/Algenib-s6-8fd320d6.mp3",
+     "audio-v3/Algenib-rx-59f2a3a6.mp3",
+     "audio-v3/Algenib-qb-2592e9de.mp3",
+     "audio-v3/Algenib-sf-933ba601.mp3"
+    ],
+    "bytes": 6468744
+   },
+   "extra-voz": {
+    "files": [
+     "audio-v3/Algenib-voz-q0-8fc2583a.mp3",
+     "audio-v3/Algenib-voz-sl-55863b95.mp3",
+     "audio-v3/Algenib-voz-s6-8fd320d6.mp3",
+     "audio-v3/Algenib-voz-rx-59f2a3a6.mp3",
+     "audio-v3/Algenib-voz-qb-2592e9de.mp3",
+     "audio-v3/Algenib-voz-sf-933ba601.mp3"
+    ],
+    "bytes": 4168584
+   }
+  },
+  "laserena-avmar": {
+   "Algenib": {
+    "files": [
+     "audio-v3/Algenib-63-eda11152.mp3",
+     "audio-v3/Algenib-57-88473d18.mp3",
+     "Algenib-1c-ac524a0f.mp3",
+     "audio-v3/Algenib-3d-b96d6b91.mp3",
+     "audio-v3/Algenib-18-6383c102.mp3",
+     "audio-v3/Algenib-bg-21fbf1c9.mp3",
+     "audio-v3/Algenib-1z-28369b49.mp3",
+     "audio-v3/Algenib-v-ea0f2e18.mp3",
+     "audio-v3/Algenib-bc-45124c5c.mp3",
+     "audio-v3/Algenib-1j-6da6a9e4.mp3",
+     "audio-v3/Algenib-v-814f5fa9.mp3",
+     "audio-v3/Algenib-b5-50d8ac3a.mp3",
+     "audio-v3/Algenib-28-fd2301f2.mp3",
+     "audio-v3/Algenib-v-6bd5b43b.mp3",
+     "audio-v3/Algenib-91-28945a8d.mp3"
+    ],
+    "bytes": 1469128
+   },
+   "extra": {
+    "files": [
+     "audio-v3/Algenib-hv-ce3bc4b4.mp3",
+     "audio-v3/Algenib-pt-28e3ff01.mp3"
+    ],
+    "bytes": 1762072
+   },
+   "extra-voz": {
+    "files": [
+     "audio-v3/Algenib-voz-hv-ce3bc4b4.mp3",
+     "audio-v3/Algenib-voz-pt-28e3ff01.mp3"
+    ],
+    "bytes": 1126744
+   }
+  },
+  "coquimbo-puerto": {
+   "Algenib": {
+    "files": [
+     "audio-v3/Algenib-90-d278cc01.mp3",
+     "audio-v3/Algenib-3o-7212dd01.mp3",
+     "Algenib-1c-ac524a0f.mp3",
+     "audio-v3/Algenib-3a-99c605a6.mp3",
+     "audio-v3/Algenib-u-5e286cda.mp3",
+     "audio-v3/Algenib-dv-fbdf8d1f.mp3",
+     "audio-v3/Algenib-26-ee2c58d9.mp3",
+     "audio-v3/Algenib-1a-c56412a4.mp3",
+     "audio-v3/Algenib-aw-27f9cb16.mp3",
+     "audio-v3/Algenib-2e-29267e48.mp3",
+     "audio-v3/Algenib-t-3ad42487.mp3",
+     "audio-v3/Algenib-ct-4aa88501.mp3",
+     "audio-v3/Algenib-25-d91193c5.mp3",
+     "audio-v3/Algenib-y-096b4a22.mp3",
+     "audio-v3/Algenib-b6-9891a7c4.mp3",
+     "audio-v3/Algenib-2f-7b125bab.mp3",
+     "audio-v3/Algenib-13-b287f3d7.mp3",
+     "audio-v3/Algenib-cz-c311c9e8.mp3"
+    ],
+    "bytes": 2042764
+   },
+   "extra": {
+    "files": [
+     "audio-v3/Algenib-tj-8b7b092a.mp3",
+     "audio-v3/Algenib-tm-ba94d1b1.mp3"
+    ],
+    "bytes": 2284504
+   },
+   "extra-voz": {
+    "files": [
+     "audio-v3/Algenib-voz-tj-8b7b092a.mp3",
+     "audio-v3/Algenib-voz-tm-ba94d1b1.mp3"
+    ],
+    "bytes": 1475032
+   }
+  },
+  "laserena-elqui": {
+   "Algenib": {
+    "files": [
+     "audio-v3/Algenib-7n-68b7b660.mp3",
+     "audio-v3/Algenib-4u-382b7a37.mp3",
+     "Algenib-1c-ac524a0f.mp3",
+     "audio-v3/Algenib-40-eb83ebee.mp3",
+     "audio-v3/Algenib-17-dcda35ce.mp3",
+     "audio-v3/Algenib-c7-35672da2.mp3",
+     "audio-v3/Algenib-1x-d321bacd.mp3",
+     "audio-v3/Algenib-y-e917df98.mp3",
+     "audio-v3/Algenib-f5-c5d0babf.mp3",
+     "audio-v3/Algenib-v-cee60be2.mp3",
+     "audio-v3/Algenib-15-53822e61.mp3",
+     "audio-v3/Algenib-db-6337a18f.mp3",
+     "audio-v3/Algenib-2o-e1b843dc.mp3",
+     "audio-v3/Algenib-r-21f585be.mp3",
+     "audio-v3/Algenib-d7-9379d5f5.mp3",
+     "audio-v3/Algenib-1p-583c3b21.mp3",
+     "audio-v3/Algenib-r-86c96732.mp3",
+     "audio-v3/Algenib-h0-504a3a08.mp3"
+    ],
+    "bytes": 2221132
+   }
+  },
+  "laserena-1549": {
+   "Algenib-voz": {
+    "files": [
+     "audio-v3/Algenib-voz-9c-00466473.mp3",
+     "audio-v3/Algenib-voz-5n-d1f63443.mp3",
+     "audio-v3/Algenib-voz-sf-933ba601.mp3",
+     "audio-v3/Algenib-voz-q0-8fc2583a.mp3",
+     "audio-v3/Algenib-voz-n6-1a8d403f.mp3",
+     "audio-v3/Algenib-voz-sl-55863b95.mp3"
+    ],
+    "bytes": 3109704
+   },
+   "Algenib": {
+    "files": [
+     "audio-v3/Algenib-9c-00466473.mp3",
+     "audio-v3/Algenib-5n-d1f63443.mp3",
+     "Algenib-1c-ac524a0f.mp3",
+     "audio-v3/Algenib-33-b8341125.mp3",
+     "audio-v3/Algenib-1h-492471b1.mp3",
+     "audio-v3/Algenib-sf-933ba601.mp3",
+     "audio-v3/Algenib-2y-b76e0133.mp3",
+     "audio-v3/Algenib-1f-0657b204.mp3",
+     "audio-v3/Algenib-q0-8fc2583a.mp3",
+     "audio-v3/Algenib-32-42617334.mp3",
+     "audio-v3/Algenib-19-1ff92ea6.mp3",
+     "audio-v3/Algenib-n6-1a8d403f.mp3",
+     "audio-v3/Algenib-2h-a93fccf4.mp3",
+     "audio-v3/Algenib-1i-e917a23c.mp3",
+     "audio-v3/Algenib-sl-55863b95.mp3"
+    ],
+    "bytes": 5341480
+   }
+  },
+  "laserena-1851": {
+   "Algenib-voz": {
+    "files": [
+     "audio-v3/Algenib-voz-ai-a098dbc6.mp3",
+     "audio-v3/Algenib-voz-5y-53c843dd.mp3",
+     "audio-v3/Algenib-voz-rm-ea1694e3.mp3",
+     "audio-v3/Algenib-voz-se-23c54716.mp3",
+     "audio-v3/Algenib-voz-qb-2592e9de.mp3",
+     "audio-v3/Algenib-voz-rx-59f2a3a6.mp3"
+    ],
+    "bytes": 3209352
+   },
+   "Algenib": {
+    "files": [
+     "audio-v3/Algenib-ai-a098dbc6.mp3",
+     "audio-v3/Algenib-5y-53c843dd.mp3",
+     "Algenib-1c-ac524a0f.mp3",
+     "Algenib-28-fe7b1443.mp3",
+     "audio-v3/Algenib-1a-97bd613d.mp3",
+     "audio-v3/Algenib-rm-ea1694e3.mp3",
+     "audio-v3/Algenib-36-fe2eb176.mp3",
+     "audio-v3/Algenib-16-25e63a16.mp3",
+     "audio-v3/Algenib-se-23c54716.mp3",
+     "audio-v3/Algenib-3h-084e68e9.mp3",
+     "audio-v3/Algenib-1h-edfb9b7a.mp3",
+     "audio-v3/Algenib-qb-2592e9de.mp3",
+     "audio-v3/Algenib-22-57ea3b26.mp3",
+     "audio-v3/Algenib-1i-3f33ed83.mp3",
+     "audio-v3/Algenib-rx-59f2a3a6.mp3"
+    ],
+    "bytes": 5455100
+   }
+  },
+  "laserena-plan": {
+   "Algenib-voz": {
+    "files": [
+     "audio-v3/Algenib-voz-9r-04a27470.mp3",
+     "audio-v3/Algenib-voz-5g-a9863114.mp3",
+     "audio-v3/Algenib-voz-s6-8fd320d6.mp3",
+     "audio-v3/Algenib-voz-re-07d17d45.mp3",
+     "audio-v3/Algenib-voz-hv-ce3bc4b4.mp3",
+     "audio-v3/Algenib-voz-pt-28e3ff01.mp3"
+    ],
+    "bytes": 2856264
+   },
+   "Algenib": {
+    "files": [
+     "audio-v3/Algenib-9r-04a27470.mp3",
+     "audio-v3/Algenib-5g-a9863114.mp3",
+     "Algenib-1c-ac524a0f.mp3",
+     "audio-v3/Algenib-2w-b3b0b1d3.mp3",
+     "audio-v3/Algenib-1i-48898980.mp3",
+     "audio-v3/Algenib-s6-8fd320d6.mp3",
+     "audio-v3/Algenib-1d-6596d804.mp3",
+     "audio-v3/Algenib-1h-16ee0ab3.mp3",
+     "audio-v3/Algenib-re-07d17d45.mp3",
+     "audio-v3/Algenib-2i-a569e486.mp3",
+     "audio-v3/Algenib-1g-54e72217.mp3",
+     "audio-v3/Algenib-hv-ce3bc4b4.mp3",
+     "audio-v3/Algenib-2q-c25c8ed3.mp3",
+     "audio-v3/Algenib-1g-576cc683.mp3",
+     "audio-v3/Algenib-pt-28e3ff01.mp3"
+    ],
+    "bytes": 4897768
+   }
+  },
+  "coquimbo-cobre": {
+   "Algenib-voz": {
+    "files": [
+     "audio-v3/Algenib-voz-a9-2046a4c4.mp3",
+     "audio-v3/Algenib-voz-6r-e9fb0459.mp3",
+     "audio-v3/Algenib-voz-ru-95d09208.mp3",
+     "audio-v3/Algenib-voz-tu-ce995cef.mp3",
+     "audio-v3/Algenib-voz-tm-ba94d1b1.mp3",
+     "audio-v3/Algenib-voz-tj-8b7b092a.mp3"
+    ],
+    "bytes": 3240456
+   },
+   "Algenib": {
+    "files": [
+     "audio-v3/Algenib-a9-2046a4c4.mp3",
+     "audio-v3/Algenib-6r-e9fb0459.mp3",
+     "Algenib-1c-ac524a0f.mp3",
+     "audio-v3/Algenib-2m-929ced6c.mp3",
+     "audio-v3/Algenib-1f-8e441ee1.mp3",
+     "audio-v3/Algenib-ru-95d09208.mp3",
+     "audio-v3/Algenib-2s-ed552875.mp3",
+     "audio-v3/Algenib-1c-8ff34bf0.mp3",
+     "audio-v3/Algenib-tu-ce995cef.mp3",
+     "audio-v3/Algenib-2o-c61988e6.mp3",
+     "audio-v3/Algenib-1f-1ced5854.mp3",
+     "audio-v3/Algenib-tm-ba94d1b1.mp3",
+     "audio-v3/Algenib-34-ba039071.mp3",
+     "audio-v3/Algenib-1d-c8abbe61.mp3",
+     "audio-v3/Algenib-tj-8b7b092a.mp3"
+    ],
+    "bytes": 5521288
    }
   }
  },
@@ -14064,6 +14499,1118 @@
    [
     87.85,
     91.04
+   ]
+  ],
+  "q0-8fc2583a": [
+   [
+    0.35,
+    6.44
+   ],
+   [
+    6.94,
+    11.84
+   ],
+   [
+    12.34,
+    15.43
+   ],
+   [
+    15.93,
+    19.13
+   ],
+   [
+    19.63,
+    26.12
+   ],
+   [
+    26.62,
+    34.07
+   ],
+   [
+    34.57,
+    39.51
+   ],
+   [
+    40.01,
+    51
+   ],
+   [
+    51.5,
+    62.8
+   ],
+   [
+    63.3,
+    71.19
+   ],
+   [
+    71.69,
+    81.39
+   ],
+   [
+    81.89,
+    84.03
+   ],
+   [
+    84.53,
+    85.23
+   ]
+  ],
+  "sl-55863b95": [
+   [
+    0.35,
+    3.29
+   ],
+   [
+    3.79,
+    8.39
+   ],
+   [
+    8.89,
+    12.38
+   ],
+   [
+    12.88,
+    20.48
+   ],
+   [
+    20.98,
+    23.57
+   ],
+   [
+    24.07,
+    29.97
+   ],
+   [
+    30.47,
+    37.56
+   ],
+   [
+    38.06,
+    44.8
+   ],
+   [
+    45.3,
+    54.6
+   ],
+   [
+    55.1,
+    61.14
+   ],
+   [
+    61.64,
+    65.19
+   ],
+   [
+    65.69,
+    68.88
+   ],
+   [
+    69.38,
+    77.03
+   ],
+   [
+    77.53,
+    84.92
+   ],
+   [
+    85.42,
+    91.71
+   ]
+  ],
+  "s6-8fd320d6": [
+   [
+    0.35,
+    4.54
+   ],
+   [
+    5.04,
+    8.09
+   ],
+   [
+    8.59,
+    12.63
+   ],
+   [
+    13.13,
+    20.53
+   ],
+   [
+    21.03,
+    26.37
+   ],
+   [
+    26.87,
+    30.52
+   ],
+   [
+    31.02,
+    38.06
+   ],
+   [
+    38.56,
+    40.5
+   ],
+   [
+    41,
+    43.7
+   ],
+   [
+    44.2,
+    51.79
+   ],
+   [
+    52.29,
+    54.39
+   ],
+   [
+    54.89,
+    58.73
+   ],
+   [
+    59.23,
+    69.48
+   ],
+   [
+    69.98,
+    76.47
+   ],
+   [
+    76.97,
+    84.91
+   ]
+  ],
+  "rx-59f2a3a6": [
+   [
+    0.35,
+    3.49
+   ],
+   [
+    3.99,
+    8.14
+   ],
+   [
+    8.64,
+    12.03
+   ],
+   [
+    12.53,
+    18.93
+   ],
+   [
+    19.43,
+    26.22
+   ],
+   [
+    26.72,
+    31.72
+   ],
+   [
+    32.22,
+    38.81
+   ],
+   [
+    39.31,
+    41.1
+   ],
+   [
+    41.6,
+    45.05
+   ],
+   [
+    45.55,
+    50.39
+   ],
+   [
+    50.89,
+    53.64
+   ],
+   [
+    54.14,
+    60.53
+   ],
+   [
+    61.03,
+    70.98
+   ],
+   [
+    71.48,
+    74.92
+   ],
+   [
+    75.42,
+    83.21
+   ],
+   [
+    83.71,
+    93.11
+   ]
+  ],
+  "qb-2592e9de": [
+   [
+    0.35,
+    5.89
+   ],
+   [
+    6.39,
+    9.84
+   ],
+   [
+    10.34,
+    13.68
+   ],
+   [
+    14.18,
+    17.63
+   ],
+   [
+    18.13,
+    22.22
+   ],
+   [
+    22.72,
+    28.02
+   ],
+   [
+    28.52,
+    30.76
+   ],
+   [
+    31.26,
+    39.7
+   ],
+   [
+    40.2,
+    46.05
+   ],
+   [
+    46.55,
+    54.29
+   ],
+   [
+    54.79,
+    62.14
+   ],
+   [
+    62.64,
+    70.58
+   ],
+   [
+    71.08,
+    76.28
+   ],
+   [
+    76.78,
+    79.87
+   ]
+  ],
+  "sf-933ba601": [
+   [
+    0.35,
+    8.14
+   ],
+   [
+    8.64,
+    12.49
+   ],
+   [
+    12.99,
+    14.78
+   ],
+   [
+    15.28,
+    22.78
+   ],
+   [
+    23.28,
+    25.42
+   ],
+   [
+    25.92,
+    31.77
+   ],
+   [
+    32.27,
+    35.11
+   ],
+   [
+    35.61,
+    41.5
+   ],
+   [
+    42,
+    48.9
+   ],
+   [
+    49.4,
+    57.34
+   ],
+   [
+    57.84,
+    60.79
+   ],
+   [
+    61.29,
+    69.28
+   ],
+   [
+    69.78,
+    73.48
+   ],
+   [
+    73.98,
+    82.57
+   ],
+   [
+    83.07,
+    85.72
+   ],
+   [
+    86.22,
+    88.46
+   ]
+  ],
+  "hv-ce3bc4b4": [
+   [
+    0.35,
+    7.99
+   ],
+   [
+    8.49,
+    12.69
+   ],
+   [
+    13.19,
+    20.38
+   ],
+   [
+    20.88,
+    31.83
+   ],
+   [
+    32.33,
+    38.72
+   ],
+   [
+    39.22,
+    45.42
+   ],
+   [
+    45.92,
+    49.71
+   ],
+   [
+    50.21,
+    52.85
+   ],
+   [
+    53.35,
+    55.2
+   ]
+  ],
+  "pt-28e3ff01": [
+   [
+    0.35,
+    3.84
+   ],
+   [
+    4.34,
+    15.79
+   ],
+   [
+    16.29,
+    22.53
+   ],
+   [
+    23.03,
+    27.28
+   ],
+   [
+    27.78,
+    35.07
+   ],
+   [
+    35.57,
+    39.92
+   ],
+   [
+    40.42,
+    49.01
+   ],
+   [
+    49.51,
+    54.5
+   ],
+   [
+    55,
+    57.25
+   ],
+   [
+    57.75,
+    63.94
+   ],
+   [
+    64.44,
+    71.34
+   ],
+   [
+    71.84,
+    78.58
+   ],
+   [
+    79.08,
+    83.58
+   ]
+  ],
+  "tj-8b7b092a": [
+   [
+    0.35,
+    6.39
+   ],
+   [
+    6.89,
+    9.24
+   ],
+   [
+    9.74,
+    17.78
+   ],
+   [
+    18.28,
+    22.33
+   ],
+   [
+    22.83,
+    29.87
+   ],
+   [
+    30.37,
+    41.17
+   ],
+   [
+    41.67,
+    53.11
+   ],
+   [
+    53.61,
+    59.65
+   ],
+   [
+    60.15,
+    61.8
+   ],
+   [
+    62.3,
+    69.19
+   ],
+   [
+    69.69,
+    72.79
+   ],
+   [
+    73.29,
+    76.68
+   ],
+   [
+    77.18,
+    84.43
+   ]
+  ],
+  "tm-ba94d1b1": [
+   [
+    0.35,
+    4.59
+   ],
+   [
+    5.09,
+    7.79
+   ],
+   [
+    8.29,
+    12.53
+   ],
+   [
+    13.03,
+    19.38
+   ],
+   [
+    19.88,
+    26.27
+   ],
+   [
+    26.77,
+    37.32
+   ],
+   [
+    37.82,
+    43.46
+   ],
+   [
+    43.96,
+    45.65
+   ],
+   [
+    46.15,
+    54.7
+   ],
+   [
+    55.2,
+    60.09
+   ],
+   [
+    60.59,
+    63.64
+   ],
+   [
+    64.14,
+    68.43
+   ],
+   [
+    68.93,
+    71.53
+   ],
+   [
+    72.03,
+    78.17
+   ],
+   [
+    78.67,
+    80.81
+   ],
+   [
+    81.31,
+    83.66
+   ],
+   [
+    84.16,
+    85.75
+   ],
+   [
+    86.25,
+    91.6
+   ]
+  ],
+  "9c-00466473": [
+   [
+    0.35,
+    2.79
+   ],
+   [
+    3.29,
+    10.09
+   ],
+   [
+    10.59,
+    18.33
+   ],
+   [
+    18.83,
+    22.03
+   ],
+   [
+    22.53,
+    27.67
+   ]
+  ],
+  "5n-d1f63443": [
+   [
+    0.35,
+    3.29
+   ],
+   [
+    3.79,
+    9.64
+   ],
+   [
+    10.14,
+    11.88
+   ],
+   [
+    12.38,
+    13.68
+   ],
+   [
+    14.18,
+    15.97
+   ]
+  ],
+  "n6-1a8d403f": [
+   [
+    0.35,
+    5.39
+   ],
+   [
+    5.89,
+    8.64
+   ],
+   [
+    9.14,
+    13.03
+   ],
+   [
+    13.53,
+    17.88
+   ],
+   [
+    18.38,
+    25.67
+   ],
+   [
+    26.17,
+    32.72
+   ],
+   [
+    33.22,
+    35.91
+   ],
+   [
+    36.41,
+    40.25
+   ],
+   [
+    40.75,
+    48.6
+   ],
+   [
+    49.1,
+    51.44
+   ],
+   [
+    51.94,
+    55.34
+   ],
+   [
+    55.84,
+    62.03
+   ],
+   [
+    62.53,
+    68.58
+   ],
+   [
+    69.08,
+    71.97
+   ],
+   [
+    72.47,
+    75.91
+   ]
+  ],
+  "ai-a098dbc6": [
+   [
+    0.35,
+    1.74
+   ],
+   [
+    2.24,
+    8.74
+   ],
+   [
+    9.24,
+    20.08
+   ],
+   [
+    20.58,
+    24.38
+   ],
+   [
+    24.88,
+    29.67
+   ]
+  ],
+  "5y-53c843dd": [
+   [
+    0.35,
+    3.19
+   ],
+   [
+    3.69,
+    10.04
+   ],
+   [
+    10.54,
+    12.63
+   ],
+   [
+    13.13,
+    15.53
+   ],
+   [
+    16.03,
+    18.62
+   ]
+  ],
+  "rm-ea1694e3": [
+   [
+    0.35,
+    3.74
+   ],
+   [
+    4.24,
+    7.59
+   ],
+   [
+    8.09,
+    10.03
+   ],
+   [
+    10.53,
+    21.33
+   ],
+   [
+    21.83,
+    27.57
+   ],
+   [
+    28.07,
+    39.47
+   ],
+   [
+    39.97,
+    43.31
+   ],
+   [
+    43.81,
+    51.4
+   ],
+   [
+    51.9,
+    61.35
+   ],
+   [
+    61.85,
+    64.59
+   ],
+   [
+    65.09,
+    67.94
+   ],
+   [
+    68.44,
+    72.78
+   ],
+   [
+    73.28,
+    77.58
+   ],
+   [
+    78.08,
+    84.12
+   ],
+   [
+    84.62,
+    88.16
+   ]
+  ],
+  "se-23c54716": [
+   [
+    0.35,
+    5.64
+   ],
+   [
+    6.14,
+    12.24
+   ],
+   [
+    12.74,
+    16.58
+   ],
+   [
+    17.08,
+    21.03
+   ],
+   [
+    21.53,
+    26.07
+   ],
+   [
+    26.57,
+    30.32
+   ],
+   [
+    30.82,
+    39.51
+   ],
+   [
+    40.01,
+    43.4
+   ],
+   [
+    43.9,
+    46.95
+   ],
+   [
+    47.45,
+    51.14
+   ],
+   [
+    51.64,
+    55.64
+   ],
+   [
+    56.14,
+    59.83
+   ],
+   [
+    60.33,
+    67.58
+   ],
+   [
+    68.08,
+    72.27
+   ],
+   [
+    72.77,
+    76.81
+   ],
+   [
+    77.31,
+    87.96
+   ]
+  ],
+  "9r-04a27470": [
+   [
+    0.35,
+    1.94
+   ],
+   [
+    2.44,
+    8.64
+   ],
+   [
+    9.14,
+    17.68
+   ],
+   [
+    18.18,
+    21.33
+   ],
+   [
+    21.83,
+    26.47
+   ]
+  ],
+  "5g-a9863114": [
+   [
+    0.35,
+    3.14
+   ],
+   [
+    3.64,
+    9.54
+   ],
+   [
+    10.04,
+    11.78
+   ],
+   [
+    12.28,
+    13.88
+   ],
+   [
+    14.38,
+    16.92
+   ]
+  ],
+  "re-07d17d45": [
+   [
+    0.35,
+    3.49
+   ],
+   [
+    3.99,
+    16.29
+   ],
+   [
+    16.79,
+    18.38
+   ],
+   [
+    18.88,
+    26.48
+   ],
+   [
+    26.98,
+    34.82
+   ],
+   [
+    35.32,
+    46.12
+   ],
+   [
+    46.62,
+    55.51
+   ],
+   [
+    56.01,
+    57.9
+   ],
+   [
+    58.4,
+    65.95
+   ],
+   [
+    66.45,
+    72.29
+   ],
+   [
+    72.79,
+    81.09
+   ],
+   [
+    81.59,
+    86.18
+   ]
+  ],
+  "a9-2046a4c4": [
+   [
+    0.35,
+    2.04
+   ],
+   [
+    2.54,
+    8.64
+   ],
+   [
+    9.14,
+    19.33
+   ],
+   [
+    19.83,
+    22.98
+   ],
+   [
+    23.48,
+    28.02
+   ]
+  ],
+  "6r-e9fb0459": [
+   [
+    0.35,
+    4.19
+   ],
+   [
+    4.69,
+    14.04
+   ],
+   [
+    14.54,
+    17.18
+   ],
+   [
+    17.68,
+    19.43
+   ],
+   [
+    19.93,
+    21.67
+   ]
+  ],
+  "ru-95d09208": [
+   [
+    0.35,
+    5.09
+   ],
+   [
+    5.59,
+    10.54
+   ],
+   [
+    11.04,
+    14.23
+   ],
+   [
+    14.73,
+    18.73
+   ],
+   [
+    19.23,
+    30.17
+   ],
+   [
+    30.67,
+    39.87
+   ],
+   [
+    40.37,
+    47.21
+   ],
+   [
+    47.71,
+    58.5
+   ],
+   [
+    59,
+    68.5
+   ],
+   [
+    69,
+    70.39
+   ],
+   [
+    70.89,
+    72.19
+   ],
+   [
+    72.69,
+    78.08
+   ],
+   [
+    78.58,
+    80.23
+   ],
+   [
+    80.73,
+    82.42
+   ],
+   [
+    82.92,
+    84.31
+   ]
+  ],
+  "tu-ce995cef": [
+   [
+    0.35,
+    7.84
+   ],
+   [
+    8.34,
+    13.79
+   ],
+   [
+    14.29,
+    17.03
+   ],
+   [
+    17.53,
+    24.73
+   ],
+   [
+    25.23,
+    31.72
+   ],
+   [
+    32.22,
+    48.37
+   ],
+   [
+    48.87,
+    54.11
+   ],
+   [
+    54.61,
+    63.15
+   ],
+   [
+    63.65,
+    74.2
+   ],
+   [
+    74.7,
+    83.09
+   ],
+   [
+    83.59,
+    91.24
    ]
   ]
  }
