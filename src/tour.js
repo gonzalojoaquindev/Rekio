@@ -169,7 +169,7 @@ export function TourProvider({ children }) {
   const playPlace = useCallback((id) => {
     const p = placeById(id);
     if (!p) return;
-    say(placeNarration(p, false), { key: `place:${p.id}`, onDone: () => storeRef.current.markHeard(p.id) });
+    say(placeNarration(p, false), { key: `place:${p.id}`, onDone: () => storeRef.current.markHeard(p.id, { recent: true }) });
   }, []);
 
   // ── Recorrido guiado ──
@@ -350,7 +350,7 @@ export function TourProvider({ children }) {
       if (near) {
         say(placeNarration(near.p, true), {
           key: `place:${near.p.id}`,
-          onDone: () => storeRef.current.markHeard(near.p.id),
+          onDone: () => storeRef.current.markHeard(near.p.id, { recent: true }),
         });
       }
       return;

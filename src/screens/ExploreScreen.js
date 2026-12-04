@@ -7,11 +7,13 @@ import { useGlossary } from '../components/Glossary';
 import { C, R, shadow } from '../theme';
 import { TOURS, CITIES } from '../data/tours';
 import { PLACES } from '../data/places';
-import { distanceM } from '../geo';
+import { distanceM, placeById, unitOf, cityById } from '../geo';
 import { useTour } from '../tour';
 import { useStore, earnedStamps } from '../store';
 import { cityPlaces } from '../components/CityCatalog';
 import { categoriesFor } from '../data/categories';
+import PointPhoto from '../components/PointPhoto';
+import { countriesFor, recentItems, cityCover, cityMeta } from '../cities';
 
 const norm = (s) =>
   (s || '')
@@ -46,18 +48,17 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
     setQ(t);
     setOnlyCity(null);
   };
+  // Una sugerencia de ciudad abre la página de esa ciudad
   const pickCity = (c) => {
+    if (openCity) return openCity(c.id);
     setQ(c.name);
     setOnlyCity(c.id);
   };
   const [cat, setCat] = useState('Todo');
-  // Las ciudades se van mostrando de a poco al bajar, para que la pestaña abra rápido
-  const [shown, setShown] = useState(3);
-  const onScroll = ({ nativeEvent: e }) => {
-    if (e.layoutMeasurement.height + e.contentOffset.y > e.contentSize.height - 900) setShown((n) => n + 3);
-  };
   const done = earnedStamps(store.completed);
   const now = useNow();
+  const countries = useMemo(() => countriesFor(here), [here]);
+  const recent = useMemo(() => recentItems(store), [store.progress, store.completed, store.recentPlaces]); // eslint-disable-line react-hooks/exhaustive-deps
   const { openList } = useGlossary();
 
   const categories = useMemo(() => ['Todo', ...Array.from(new Set(TOURS.map((t) => t.category)))], []);
@@ -110,8 +111,6 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
       style={{ flex: 1, backgroundColor: C.bg }}
       contentContainerStyle={{ padding: 20, paddingTop: insets.top + 12, paddingBottom: 30 }}
       keyboardShouldPersistTaps="handled"
-      onScroll={onScroll}
-      scrollEventThrottle={250}
     >
       <View style={st.search}>
         <Icon name="search" size={20} color={C.text} />
@@ -144,12 +143,14 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
         </View>
       )}
 
-      <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -20, marginTop: 14 }}
-        contentContainerStyle={{ gap: 8, paddingHorizontal: 20 }}>
-        {categories.map((c) => (
-          <Chip key={c} label={c} on={cat === c} onPress={() => setCat(c)} />
-        ))}
-      </ScrollView>
+      {!!q && (
+        <ScrollView horizontal showsHorizontalScrollIndicator={false} style={{ marginHorizontal: -20, marginTop: 14 }}
+          contentContainerStyle={{ gap: 8, paddingHorizontal: 20 }}>
+          {categories.map((c) => (
+            <Chip key={c} label={c} on={cat === c} onPress={() => setCat(c)} />
+          ))}
+        </ScrollView>
+      )}
 
       {!q && (
         <TouchableOpacity style={st.vocab} onPress={openList} activeOpacity={0.85}>
@@ -173,9 +174,23 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
         </>
       )}
 
-      {(here ? [...CITIES].sort((a, b) => distanceM(here, a) - distanceM(here, b)) : CITIES)
+      {!q && recent.length > 0 && (
+        <>
+          <SectionTitle sub="Retoma donde quedaste">Escuchado hace poco</SectionTitle>
+          <HList data={recent} keyExtractor={(r) => `${r.kind}:${r.id}`} renderItem={(r) => <RecentCard item={r} onPress={() => (r.kind === 'tour' ? openTour(r.id) : openPlace(r.id))} />} />
+        </>
+      )}
+
+      {!q &&
+        countries.map((co) => (
+          <View key={co.cc}>
+            <SectionTitle sub={co.here ? 'Estás aquí' : `${co.cities.length} ${co.cities.length === 1 ? 'ciudad' : 'ciudades'}`}>{co.name}</SectionTitle>
+            <HList data={co.cities} renderItem={(c) => <CityCard city={c} onPress={() => openCity && openCity(c.id)} />} />
+          </View>
+        ))}
+
+      {!!q && (here ? [...CITIES].sort((a, b) => distanceM(here, a) - distanceM(here, b)) : CITIES)
         .filter((city) => (!onlyCity || city.id === onlyCity) && (tours.some((t) => t.city === city.id) || places.some((p) => p.city === city.id)))
-        .slice(0, q ? 99 : shown)
         .map((city) => {
         const ct = tours.filter((t) => t.city === city.id);
         const cp = places.filter((p) => p.city === city.id);
@@ -184,11 +199,11 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
         const icons = categoriesFor(city.id).filter((c) => all.some((p) => p.cat === c.id)).map((c) => c.icon).join(' ');
         return (
           <View key={city.id}>
-            {(!q || onlyCity === city.id || cityHit.has(city.id)) && all.length >= 8 && openCity && (
+            {(onlyCity === city.id || cityHit.has(city.id)) && openCity && (
               <TouchableOpacity style={st.cityAll} activeOpacity={0.85} onPress={() => openCity(city.id)}>
                 <View style={{ flex: 1 }}>
-                  <Text style={st.cityAllTitle}>Todo {city.name}</Text>
-                  <Text style={st.cityAllSub}>{all.length} lugares para elegir, con filtros y mapa</Text>
+                  <Text style={st.cityAllTitle}>{city.name}</Text>
+                  <Text style={st.cityAllSub}>{[cityMeta(city.id), all.length ? `${all.length} lugares` : ''].filter(Boolean).join(' · ')}</Text>
                   <Text style={st.cityAllIcons}>{icons}</Text>
                 </View>
                 <Text style={st.vocabArrow}>›</Text>
@@ -216,21 +231,57 @@ export default function ExploreScreen({ openTour, openPlace, openCity }) {
         );
       })}
 
-      {tours.length === 0 && places.length === 0 && (
+      {!!q && tours.length === 0 && places.length === 0 && (
         <Text style={st.empty}>No encontramos nada con "{q}". Prueba con otra palabra.</Text>
       )}
 
       <View style={st.soon}>
         <Text style={st.soonTitle}>Pronto, más ciudades</Text>
         <Text style={st.soonText}>
-          Rekio ya recorre Roma, Madrid, Kioto, Tokio, Nara, La Serena y Copiapó. Cada nueva ciudad suma recorridos, lugares y estampillas.
+          Rekio ya recorre {CITIES.length} ciudades en {countries.length} países. Cada nueva ciudad suma recorridos, historias y estampillas.
         </Text>
       </View>
     </ScrollView>
   );
 }
 
+// Tarjeta de ciudad: foto, nombre y cuántos recorridos e historias tiene
+const CityCard = React.memo(function CityCard({ city, onPress }) {
+  const cover = cityCover(city.id);
+  return (
+    <TouchableOpacity onPress={onPress} activeOpacity={0.85} style={{ width: 230 }} accessibilityLabel={`Abrir ${city.name}`}>
+      {cover ? <PointPhoto point={cover} height={150} radius={R.md} credit={false} /> : <View style={{ height: 150, borderRadius: R.md, backgroundColor: C.surface }} />}
+      <Text style={st.cityName}>{city.name}</Text>
+      <Text style={st.cityMeta}>{cityMeta(city.id)}</Text>
+    </TouchableOpacity>
+  );
+}, (a, b) => a.city.id === b.city.id);
+
+// Tarjeta de «Escuchado hace poco»
+function RecentCard({ item, onPress }) {
+  const tour = item.kind === 'tour' ? TOURS.find((t) => t.id === item.id) : null;
+  const p = tour ? placeById(tour.cover) : placeById(item.id);
+  const city = cityById((tour || p || {}).city) || {};
+  const kind = tour ? (tour.unit === 'capitulo' ? 'Historia' : 'Recorrido') : 'Lugar';
+  const action = !tour ? 'Escuchado' : item.done ? 'Terminado' : `Seguir en ${unitOf(tour).one.toLowerCase()} ${item.pos + 1}`;
+  return (
+    <TouchableOpacity onPress={onPress} activeOpacity={0.85} style={st.recent}>
+      {!!p && <PointPhoto point={p} thumb size={56} radius={R.sm} />}
+      <View style={{ flex: 1 }}>
+        <Text style={st.recentTitle} numberOfLines={2}>{tour ? tour.name : p ? p.name : ''}</Text>
+        <Text style={st.cityMeta} numberOfLines={1}>{kind} · {city.name}</Text>
+        <Text style={st.recentAction}>{action}</Text>
+      </View>
+    </TouchableOpacity>
+  );
+}
+
 const st = StyleSheet.create({
+  cityName: { fontSize: 16, fontWeight: '800', color: C.text, marginTop: 8 },
+  cityMeta: { fontSize: 13, color: C.muted, marginTop: 2 },
+  recent: { width: 250, flexDirection: 'row', alignItems: 'center', gap: 10, padding: 10, borderRadius: R.md, borderWidth: 1, borderColor: C.line, backgroundColor: '#fff' },
+  recentTitle: { fontSize: 14, fontWeight: '700', color: C.text, lineHeight: 18 },
+  recentAction: { fontSize: 12, fontWeight: '700', color: '#C13A1F', marginTop: 2 },
   cityAll: { flexDirection: 'row', alignItems: 'center', marginTop: 24, padding: 16, borderRadius: 16, backgroundColor: C.text },
   cityAllTitle: { fontSize: 20, fontWeight: '900', color: '#fff' },
   cityAllSub: { fontSize: 14, color: '#E6E6E6', marginTop: 3 },

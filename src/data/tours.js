@@ -14,19 +14,19 @@ import { TOURS_LASERENA } from './tours_laserena';
 import { TOURS_CUSCO } from './tours_cusco';
 
 export const CITIES = [
-  { id: 'kyoto', name: 'Kioto', country: 'Japón', cc: 'JP', lat: 35.0116, lng: 135.7681 },
-  { id: 'tokyo', name: 'Tokio', country: 'Japón', cc: 'JP', lat: 35.6812, lng: 139.7671 },
-  { id: 'nara', name: 'Nara', country: 'Japón', cc: 'JP', lat: 34.6851, lng: 135.8329 },
-  { id: 'laserena', name: 'La Serena', country: 'Chile', cc: 'CL', lat: -29.9027, lng: -71.252 },
-  { id: 'coquimbo', name: 'Coquimbo', country: 'Chile', cc: 'CL', lat: -29.9533, lng: -71.3436 },
-  { id: 'copiapo', name: 'Copiapó', country: 'Chile', cc: 'CL', lat: -27.3665, lng: -70.332 },
-  { id: 'roma', name: 'Roma', country: 'Italia', cc: 'IT', lat: 41.8986, lng: 12.4769 },
-  { id: 'madrid', name: 'Madrid', country: 'España', cc: 'ES', lat: 40.4168, lng: -3.7038 },
-  { id: 'rio', name: 'Río de Janeiro', country: 'Brasil', cc: 'BR', lat: -22.9068, lng: -43.1729 },
-  { id: 'buzios', name: 'Búzios', country: 'Brasil', cc: 'BR', lat: -22.7560, lng: -41.8870 },
-  { id: 'floripa', name: 'Florianópolis', country: 'Brasil', cc: 'BR', lat: -27.5954, lng: -48.5480 },
-  { id: 'cusco', name: 'Cusco', country: 'Perú', cc: 'PE', lat: -13.5167, lng: -71.9787 },
-  { id: 'machupicchu', name: 'Machu Picchu', country: 'Perú', cc: 'PE', lat: -13.1590, lng: -72.5350 },
+  { id: 'kyoto', name: 'Kioto', country: 'Japón', cc: 'JP', lat: 35.0116, lng: 135.7681, blurb: 'La antigua capital imperial: templos, geishas de Gion, samuráis y mil años de historia.' },
+  { id: 'tokyo', name: 'Tokio', country: 'Japón', cc: 'JP', lat: 35.6812, lng: 139.7671, blurb: 'De la Edo de los shōgun a una de las ciudades más grandes del mundo, barrio por barrio.' },
+  { id: 'nara', name: 'Nara', country: 'Japón', cc: 'JP', lat: 34.6851, lng: 135.8329, blurb: 'La primera capital permanente de Japón, con su Gran Buda y sus ciervos sagrados.' },
+  { id: 'laserena', name: 'La Serena', country: 'Chile', cc: 'CL', lat: -29.9027, lng: -71.252, blurb: 'La segunda ciudad más antigua de Chile: iglesias de piedra, piratas, una revolución y un faro frente al Pacífico.' },
+  { id: 'coquimbo', name: 'Coquimbo', country: 'Chile', cc: 'CL', lat: -29.9533, lng: -71.3436, blurb: 'El puerto del cobre: corsarios, comerciantes ingleses, un fuerte frente al mar y una cruz gigante.' },
+  { id: 'copiapo', name: 'Copiapó', country: 'Chile', cc: 'CL', lat: -27.3665, lng: -70.332, blurb: 'La ciudad de la plata de Chañarcillo y de la revolución de 1859.' },
+  { id: 'roma', name: 'Roma', country: 'Italia', cc: 'IT', lat: 41.8986, lng: 12.4769, blurb: 'Veintisiete siglos de historia: césares, papas, plazas y fuentes.' },
+  { id: 'madrid', name: 'Madrid', country: 'España', cc: 'ES', lat: 40.4168, lng: -3.7038, blurb: 'La capital de los Austrias, de Cervantes, del Dos de Mayo y del Prado.' },
+  { id: 'rio', name: 'Río de Janeiro', country: 'Brasil', cc: 'BR', lat: -22.9068, lng: -43.1729, blurb: 'Una corte imperial, la herencia africana, la samba, el fútbol y las playas más famosas del mundo.' },
+  { id: 'buzios', name: 'Búzios', country: 'Brasil', cc: 'BR', lat: -22.7560, lng: -41.8870, blurb: 'Un pueblo de pescadores que Brigitte Bardot hizo famoso, con más de veinte playas.' },
+  { id: 'floripa', name: 'Florianópolis', country: 'Brasil', cc: 'BR', lat: -27.5954, lng: -48.5480, blurb: 'La isla de la magia: fortalezas, colonos de las Azores, brujas y playas.' },
+  { id: 'cusco', name: 'Cusco', country: 'Perú', cc: 'PE', lat: -13.5167, lng: -71.9787, blurb: 'El ombligo del mundo: capital de los incas, conquistada y rebelde.' },
+  { id: 'machupicchu', name: 'Machu Picchu', country: 'Perú', cc: 'PE', lat: -13.1590, lng: -72.5350, blurb: 'La ciudad de Pachacútec en las nubes, y el viajero que la mostró al mundo.' },
 ];
 
 export const TOURS = [

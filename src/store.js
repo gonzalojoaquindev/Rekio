@@ -11,6 +11,7 @@ const KEY = 'rekio:v1';
 const INITIAL = {
   profile: { name: 'Viajero', home: '', bio: '' },
   heard: [], // ids de lugares escuchados
+  recentPlaces: [], // { id, date }: lugares escuchados fuera de un recorrido, el más reciente primero (Explora › Escuchado hace poco)
   completed: [], // { tourId, date, simulated, km }
   photos: [], // { id, uri, tourId, placeId, date }
   reviews: {}, // { [tourId]: { stars: 0-5, text, date } } — por ahora solo en este teléfono
@@ -59,7 +60,12 @@ export function StoreProvider({ children }) {
   }, [state, loaded]);
 
   const markHeard = useCallback(
-    (id) => setState((s) => (s.heard.includes(id) ? s : { ...s, heard: [...s.heard, id] })),
+    (id, { recent = false } = {}) =>
+      setState((s) => {
+        let n = s.heard.includes(id) ? s : { ...s, heard: [...s.heard, id] };
+        if (recent) n = { ...n, recentPlaces: [{ id, date: new Date().toISOString() }, ...(s.recentPlaces || []).filter((r) => r.id !== id)].slice(0, 10) };
+        return n;
+      }),
     []
   );
 
