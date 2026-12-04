@@ -527,6 +527,7 @@ export const COQUIMBO = [
   // ── Experiencia: Coquimbo inglés y el cobre ──
   CQ({
     id: 'cq_co_herradura',
+    art: require('../../assets/art/coquimbo-cobre-1.jpg'),
     photo: ['es:Bahía La Herradura', 'es:Guayacán (Chile)'],
     name: 'Capítulo 1: La bahía de los piratas',
     jp: 'Bahía La Herradura',
@@ -541,6 +542,7 @@ export const COQUIMBO = [
   }),
   CQ({
     id: 'cq_co_guayacan',
+    art: require('../../assets/art/coquimbo-cobre-2.jpg'),
     photo: ['es:Iglesia de Guayacán', 'es:Guayacán (Chile)'],
     name: 'Capítulo 2: La iglesia de hierro',
     jp: 'Iglesia de Guayacán',
@@ -555,6 +557,7 @@ export const COQUIMBO = [
   }),
   CQ({
     id: 'cq_co_barrio',
+    art: require('../../assets/art/coquimbo-cobre-3.jpg'),
     photo: ['es:Barrio Inglés (Coquimbo)'],
     name: 'Capítulo 3: Los ingleses del puerto',
     jp: 'Barrio Inglés',
@@ -570,6 +573,7 @@ export const COQUIMBO = [
   }),
   CQ({
     id: 'cq_co_fuerte',
+    art: require('../../assets/art/coquimbo-cobre-4.jpg'),
     photo: ['es:Fuerte Lambert'],
     name: 'Capítulo 4: Los cañones del cobre',
     jp: 'Fuerte Lambert',
