@@ -1,0 +1,400 @@
+12-04 15:57:29.660  3484  3621 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=0 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.014s
+12-04 15:57:29.660  3484  3628 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=1 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.008s
+12-04 15:57:29.660  3484  3630 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=2 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.006s
+12-04 15:57:29.660  3484  3631 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=3 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.006s
+12-04 15:57:29.661  3484  3632 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=4 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.002s
+12-04 15:57:29.715  3484  3637 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=5 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.008s
+12-04 15:57:29.718  3484  3636 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=6 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.010s
+12-04 15:57:29.718  3484  3635 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=7 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.010s
+12-04 15:57:29.719  3484  3634 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider()(WebViewFactory.java:365) waiters=8 in android.webkit.WebViewFactoryProvider android.webkit.WebViewFactory.getProvider() for 1.011s
+12-04 15:57:29.887  3484  3628 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager()(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:22) waiters=1 in android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager() for 226ms
+12-04 15:57:29.887  3484  3631 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager()(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:22) waiters=2 in android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager() for 226ms
+12-04 15:57:29.887  3484  3621 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager()(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:22) waiters=3 in android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager() for 226ms
+12-04 15:57:29.888  3484  3636 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager()(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:22) waiters=6 in android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager() for 171ms
+12-04 15:57:29.888  3484  3675 W oaquindev.rekio: Long monitor contention with owner OkHttp https://pt.wikipedia.org/... (3633) at android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager()(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:22) waiters=9 in android.webkit.CookieManager com.android.webview.chromium.WebViewChromiumFactoryProvider.getCookieManager() for 169ms
+12-04 15:57:30.054  1047  1047 W Telephony: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: code: 1
+12-04 15:57:30.135  1416  3532 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:30.303   522  2134 I ImeTracker: com.gonzalojoaquindev.rekio:faeffb9d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-04 15:57:30.358   522  2134 I ImeTracker: com.gonzalojoaquindev.rekio:faeffb9d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-04 15:57:30.365  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.gonzalojoaquindev.rekio fieldId=0 fieldName=null extras=null}, false)
+12-04 15:57:30.439  1047  1047 W Telephony: registerMmTelCapabilityCallback: registration failed, no ImsService available. Exception: code: 1
+12-04 15:57:30.460   522  1696 I ImeTracker: com.gonzalojoaquindev.rekio:a7548c5b: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+12-04 15:57:30.461   522  1696 I ImeTracker: com.gonzalojoaquindev.rekio:a7548c5b: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-04 15:57:30.592   999  1019 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:57:30.658  1534  1534 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.gonzalojoaquindev.rekio fieldId=0 fieldName=null extras=null}, false)
+12-04 15:57:30.733  1454  1502 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:30.892  1454  1502 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:31.417   522   550 E PackageManager: java.util.concurrent.TimeoutException: [Optimistic Bind] Didn't bind to resolver in time!
+12-04 15:57:31.431  1601  1601 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.gonzalojoaquindev.rekio], userId:[0], reason:[package is added.].
+12-04 15:57:31.580  1047  1047 D CarrierSvcBindHelper: onPackageModified: com.gonzalojoaquindev.rekio
+12-04 15:57:31.828  1454  3459 E constellation: java.io.IOException: AUTHENTICATION_FAILED
+12-04 15:57:31.836  1416  3532 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:31.839  1047  1368 D ImsResolver: maybeAddedImsService, packageName: com.gonzalojoaquindev.rekio
+12-04 15:57:31.872  1601  1601 I AiAiEcho: AppFetcherImpl onPackageChanged com.gonzalojoaquindev.rekio.
+12-04 15:57:31.873  1601  3370 I AiAiEcho: AppIndexer Package:[com.gonzalojoaquindev.rekio] UserProfile:[0] Enabled:[true].
+12-04 15:57:31.873  1601  3370 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.gonzalojoaquindev.rekio], userId:[0], reason:[package is updated.].
+12-04 15:57:32.136  1416  2752 W SemanticLocation: java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 1 milliseconds, 430403 nanoseconds delay) for dlnx@607ed5f[status=PENDING, info=[function=[bzrs@22d33ac]]]
+12-04 15:57:32.638  1714  4011 E TaskWorkerFactory: java.lang.NoSuchMethodException: com.android.devicelockcontroller.provision.worker.DeviceCheckInWorker.<init> [class android.content.Context, class androidx.work.WorkerParameters, interface com.google.common.util.concurrent.ListeningExecutorService]
+12-04 15:57:33.383  3484  4097 D ProfileInstaller: Installing profile for com.gonzalojoaquindev.rekio
+12-04 15:57:33.462  1416  3532 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:33.610  1416  2078 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:33.654  1416  2078 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:33.996  1601  1601 I AiAiEcho: AppFetcherImpl onPackageChanged com.gonzalojoaquindev.rekio.
+12-04 15:57:33.998  1601  3371 I AiAiEcho: AppIndexer Package:[com.gonzalojoaquindev.rekio] UserProfile:[0] Enabled:[true].
+12-04 15:57:33.998  1601  3371 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.gonzalojoaquindev.rekio], userId:[0], reason:[package is updated.].
+12-04 15:57:34.639  1416  3642 E bwel    : java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:34.937  1416  3713 E dlpn    : RuntimeException while executing runnable dlqc{qze@5190d75} with executor MoreExecutors.directExecutor()
+12-04 15:57:34.937  1416  3713 E dlpn    : java.lang.NullPointerException: Attempt to get length of null array
+12-04 15:57:35.811  1601  1878 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-04 15:57:36.007  1416  3532 I NearbyDiscovery: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:36.166  1454  3894 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:36.317  1454  3894 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:36.419  1416  2669 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:36.909  1416  2669 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:37.211  1454  3899 W GCM-GMS : Failed to get registration: java.io.IOException: AUTHENTICATION_FAILED
+12-04 15:57:37.218  1454  2683 W Icing   : Failed to get Lockbox signed-in status: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:37.343  1719  1719 W SnapshotHandler: java.io.FileNotFoundException: /data/user/0/com.google.android.googlequicksearchbox/files/phenotype/shared/com.google.android.libraries.notifications#com.google.android.googlequicksearchbox.pb: open failed: ENOENT (No such file or directory)
+12-04 15:57:37.343  1719  1719 W SnapshotHandler: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:37.546  1719  2811 W SnapshotHandler: java.io.FileNotFoundException: /data/user/0/com.google.android.googlequicksearchbox/files/phenotype/shared/com.google.android.libraries.notifications.platform#com.google.android.googlequicksearchbox.pb: open failed: ENOENT (No such file or directory)
+12-04 15:57:37.546  1719  2811 W SnapshotHandler: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:38.080  1719  2593 E cr_CronetUrlRequestContext: Exception in upload method
+12-04 15:57:38.080  1719  2593 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-04 15:57:38.178  1719  1719 E A       : onError
+12-04 15:57:38.218  1541  1592 W WellbeingSettingsProvid: java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 3 milliseconds, 781495 nanoseconds delay) for lki@52e7209[status=PENDING, info=[inputFuture=[lkh@77b7c0e[status=PENDING, setFuture=[ljp@34462f[status=PENDING, info=[inputFuture=[lki@afe643c[status=PENDING, info=[inputFuture=[lki@34325c5[status=PENDING, info=[inputFuture=[lld@4774b1a[status=PENDING, info=[futures=[lki@fc9164b[status=PENDING, info=[inputFuture=[lki@66b8828[status=PENDING, info=[inputFuture=[lmb@6355941[status=PENDING, info=[delegate=[lng@f2efee6[status=PENDING, setFuture=[lki@490cc27[status=PENDING, info=[inputFuture=[lkh@d04fed4[status=PENDING, info=[inputFuture=[lmb@cbd487d[status=PENDING, info=[delegate=[lng@65c2372[status=PENDING, setFuture=[lkh@43403c3[status=PENDING, info=[function=[propagating=[cac@f1d3440]]]]]]]]]], function=[propagating=[bwd@edaef79]]]]], function=[propagating=[bwc@440dd1f]]]]]]]]]], function=[propagating=[bvr@8c504be]]]]], function=[propagating=[cur@c49191f]]]]]]]], function=[propagating=[dce@36642ca]]]]], function=[propagating=[bvq@dc1546c]]]]], exceptionType=[class java.lang.Throwable], fallback=[propagating=[bwc@4ceff58]]]]]]], function=[propagating=[bvq@a920a35]]]]
+12-04 15:57:38.255   522   958 W FileUtils: android.system.ErrnoException: chmod failed: ENOENT (No such file or directory)
+12-04 15:57:38.285  1049  1076 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-04 15:57:38.359  4149  4281 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:38.486   522   612 E RoleControllerManager: Error calling grantDefaultRoles()
+12-04 15:57:38.486   522   612 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-04 15:57:38.658  1049  1076 W BaseSearchIndex: Error initial controller
+12-04 15:57:38.978  1626  2631 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-04 15:57:39.026  1416  2852 W Looper  : java.lang.RuntimeException: Handler (acdu) {1f6ee9d} sendMessageAtTime() called with no mQueue
+12-04 15:57:39.027  1416  2852 W Looper  : java.lang.RuntimeException: Handler (acdu) {1f6ee9d} sendMessageAtTime() called with no mQueue
+12-04 15:57:39.229  1454  3899 W GCM-GMS : Failed to get direct boot token: java.io.IOException: AUTHENTICATION_FAILED
+12-04 15:57:39.401  1416  1431 W Looper  : java.lang.RuntimeException: Handler (acdu) {1f6ee9d} sendMessageAtTime() called with no mQueue
+12-04 15:57:39.403  1416  1431 W Looper  : java.lang.RuntimeException: Handler (acdu) {1f6ee9d} sendMessageAtTime() called with no mQueue
+12-04 15:57:39.403  1416  1431 W Looper  : java.lang.RuntimeException: Handler (acdu) {1f6ee9d} sendMessageAtTime() called with no mQueue
+12-04 15:57:39.404  1416  1431 W Looper  : java.lang.RuntimeException: Handler (acdu) {1f6ee9d} sendMessageAtTime() called with no mQueue
+12-04 15:57:39.438   522   612 E RoleControllerManager: Error calling grantDefaultRoles()
+12-04 15:57:39.438   522   612 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-04 15:57:39.501  1416  3718 W Looper  : java.lang.RuntimeException: Handler (acdu) {1f6ee9d} sendMessageAtTime() called with no mQueue
+12-04 15:57:39.634  1047  1047 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:57:39.645  1047  1047 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:57:39.826  1049  1076 W BaseSearchIndex: Error initial controller
+12-04 15:57:39.832  1049  1076 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:57:40.296  1454  3514 W PhenotypeRegOp: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:40.672  1454  3514 I BlockstoreStorage: Clearing Blockstore Data for package com.gonzalojoaquindev.rekio [CONTEXT service_id=258 ]
+12-04 15:57:41.121   522   612 E RoleControllerManager: Error calling grantDefaultRoles()
+12-04 15:57:41.121   522   612 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-04 15:57:41.348  1416  2695 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/default_model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:57:41.348  1416  2695 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:41.352  1416  2695 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:57:41.352  1416  2695 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:41.536  1416  2695 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:57:41.536  1416  2695 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:41.538  4416  4536 W BugleRcs: android.content.pm.PackageManager$NameNotFoundException: com.google.android.ims
+12-04 15:57:42.109  3484  3490 I oaquindev.rekio: Background concurrent copying GC freed 602923(28MB) AllocSpace objects, 34(976KB) LOS objects, 49% free, 11MB/22MB, paused 2.101ms,29us total 133.517ms
+12-04 15:57:42.195   522   612 E RoleControllerManager: Error calling grantDefaultRoles()
+12-04 15:57:42.195   522   612 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-04 15:57:42.954  1454  3522 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:43.152  1416  2669 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:57:43.152  1416  2669 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:43.223  1541  1592 W WellbeingSettingsProvid: java.util.concurrent.TimeoutException: Waited 5000 milliseconds (plus 160965 nanoseconds delay) for lki@6cc1907[status=PENDING, info=[inputFuture=[lkh@6f0fa34[status=PENDING, setFuture=[ljp@90e905d[status=PENDING, info=[inputFuture=[lki@1dfdd2[status=PENDING, info=[inputFuture=[lki@2873ea3[status=PENDING, info=[inputFuture=[lld@dbd85a0[status=PENDING, info=[futures=[lki@228d559[status=PENDING, info=[inputFuture=[lki@83a251e[status=PENDING, info=[inputFuture=[lmb@b4521ff[status=PENDING, info=[delegate=[lng@7055bcc[status=PENDING, setFuture=[lki@b086e15[status=PENDING, info=[inputFuture=[lkh@d5f752a[status=PENDING, setFuture=[lkh@fd3df1b[status=PENDING, setFuture=[lmm@51268b8[Not completed]]]]]], function=[propagating=[bwc@440dd1f]]]]]]]]]], function=[propagating=[bvr@b0ed691]]]]], function=[propagating=[cur@fd7b9f6]]]]]]]], function=[propagating=[dce@36642ca]]]]], function=[propagating=[bvq@3c751f7]]]]], exceptionType=[class java.lang.Throwable], fallback=[propagating=[bwc@4ceff58]]]]]]], function=[propagating=[bvq@2e15864]]]]
+12-04 15:57:43.308  1454  3985 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-04 15:57:43.308  1454  3985 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-04 15:57:43.308  1454  3985 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:57:43.308  1454  3985 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:57:43.308  1454  3985 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:57:43.308  1454  3985 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-04 15:57:43.461  1454  3745 E enyj    : java.lang.RuntimeException: ManagedChannel allocation site
+12-04 15:57:43.461  1454  3745 E enyj    : java.lang.RuntimeException: ManagedChannel allocation site
+12-04 15:57:43.511  1454  1515 W PeoplePU: android.content.pm.PackageManager$NameNotFoundException: ComponentInfo{com.google.android.gms/com.google.android.gms.people.sync.focus.ContactsSyncAdapterService}
+12-04 15:57:43.723   522   612 E RoleControllerManager: Error calling grantDefaultRoles()
+12-04 15:57:43.723   522   612 E RoleControllerManager: java.util.concurrent.TimeoutException
+12-04 15:57:44.266  1416  1470 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:44.268  1416  4146 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:57:44.268  1416  4146 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:44.303  1416  4146 I SemanticLocation: java.io.FileNotFoundException: /data/user/0/com.google.android.gms/files/model_bundle_metadata.pb: open failed: ENOENT (No such file or directory)
+12-04 15:57:44.303  1416  4146 I SemanticLocation: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:44.323  1454  3455 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:44.367  1416  1470 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:44.442  1416  1470 W GLSUser : [AppCertManager] Exception while requesting key: 
+12-04 15:57:44.442  1416  1470 W GLSUser : java.io.IOException: Invalid device key response.
+12-04 15:57:44.491  1454  3455 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:45.723  1454  4600 E PhenotypeFlagCommitter: java.util.concurrent.TimeoutException: Timed out waiting for Task
+12-04 15:57:46.282   522  1696 E RecoverySnapshotStorage: Error reading snapshot for 10132 from disk
+12-04 15:57:46.282   522  1696 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-04 15:57:46.282   522  1696 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:46.610  1416  2743 W NetworkScheduler: java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-04 15:57:46.869   522   536 E RecoverySnapshotStorage: Error reading snapshot for 10132 from disk
+12-04 15:57:46.869   522   536 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-04 15:57:46.869   522   536 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:46.879   158   166 E keystore2:     3: Error::Rc(r#SYSTEM_ERROR)
+12-04 15:57:46.882  1454  1515 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-04 15:57:46.882  1454  1515 W RecoverableKeyStoreGms: android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-04 15:57:46.882  1454  1515 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-04 15:57:46.882  1454  1515 W RecoverableKeyStoreGms: Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-04 15:57:46.882  1454  1515 W RecoverableKeyStoreGms: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-04 15:57:46.882  1454  1515 W RecoverableKeyStoreGms: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:57:46.882  1454  1515 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:57:46.882  1454  1515 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:57:46.917  1416  2695 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:47.120  1416  2695 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:47.466  1454  3459 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:47.499  1454  3459 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:47.694  1626  2631 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-04 15:57:47.695  1626  2631 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-04 15:57:48.015   522   536 E RecoverySnapshotStorage: Error reading snapshot for 10132 from disk
+12-04 15:57:48.015   522   536 E RecoverySnapshotStorage: java.io.FileNotFoundException: /data/system/recoverablekeystore/snapshots/10132.xml: open failed: ENOENT (No such file or directory)
+12-04 15:57:48.015   522   536 E RecoverySnapshotStorage: Caused by: android.system.ErrnoException: open failed: ENOENT (No such file or directory)
+12-04 15:57:48.025   158   166 E keystore2:     3: Error::Rc(r#SYSTEM_ERROR)
+12-04 15:57:48.026  1454  3107 W RecoverableKeyStoreGms: [WrappingKeyManager] InternalRecoveryServiceException during wrapping key generation [CONTEXT service_id=172 ]
+12-04 15:57:48.026  1454  3107 W RecoverableKeyStoreGms: android.security.keystore.recovery.InternalRecoveryServiceException: Failed to import secret key.
+12-04 15:57:48.026  1454  3107 W RecoverableKeyStoreGms: 	at android.security.keystore.recovery.RecoveryController.wrapUnexpectedServiceSpecificException(RecoveryController.java:783)
+12-04 15:57:48.026  1454  3107 W RecoverableKeyStoreGms: Caused by: android.os.ServiceSpecificException: Failed to import secret key. (code 22)
+12-04 15:57:48.026  1454  3107 W RecoverableKeyStoreGms: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3071)
+12-04 15:57:48.026  1454  3107 W RecoverableKeyStoreGms: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:57:48.026  1454  3107 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:57:48.026  1454  3107 W RecoverableKeyStoreGms: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:57:48.124  1416  2752 W NetworkScheduler: java.lang.IllegalArgumentException: Only the following extra parameter types are supported: Integer, Long, Double, String, Boolean, and nested Bundles with the same restrictions.
+12-04 15:57:48.209  1416  2743 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:48.494  1454  3459 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:48.498  1416  2743 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:48.752  1626  2631 W ModernMediaScanner: android.database.sqlite.SQLiteConstraintException: UNIQUE constraint failed: files._data (code 2067 SQLITE_CONSTRAINT_UNIQUE)
+12-04 15:57:48.801  1626  2077 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android
+12-04 15:57:48.803  1626  2077 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Android/media
+12-04 15:57:48.998  1454  3459 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:49.681  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.accessibility.VibrationMainSwitchPreferenceController
+12-04 15:57:49.681  1049  1082 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-04 15:57:49.681  1049  1082 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1049_4,5,main] that has not called Looper.prepare()
+12-04 15:57:49.700  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-04 15:57:49.700  1049  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-04 15:57:49.700  1049  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.development.DevelopmentMemtagFooterPreferenceController
+12-04 15:57:49.718  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController
+12-04 15:57:49.718  1049  1082 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.fuelgauge.batteryusage.BatteryChartPreferenceController.<init> [class android.content.Context, class java.lang.String]
+12-04 15:57:49.740  1049  1082 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-04 15:57:49.746  1049  1082 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:57:49.757  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.credentials.CredentialManagerPreferenceController
+12-04 15:57:49.757  1049  1082 W SliceDataConverter: Caused by: java.lang.reflect.InvocationTargetException
+12-04 15:57:49.757  1049  1082 W SliceDataConverter: Caused by: java.lang.RuntimeException: Can't create handler inside thread Thread[binder:1049_4,5,main] that has not called Looper.prepare()
+12-04 15:57:49.763  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-04 15:57:49.763  1049  1082 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-04 15:57:49.764  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:57:49.764  1049  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:57:49.764  1049  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:57:49.802  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.telephony.CallsDefaultSubscriptionController
+12-04 15:57:49.802  1049  1082 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.telephony.CallsDefaultSubscriptionController.<init> [class android.content.Context, class java.lang.String]
+12-04 15:57:49.803  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.network.NetworkProviderSimsCategoryController
+12-04 15:57:49.803  1049  1082 W SliceDataConverter: Caused by: java.lang.NoSuchMethodException: com.android.settings.network.NetworkProviderSimsCategoryController.<init> [class android.content.Context, class java.lang.String]
+12-04 15:57:49.807  1049  1082 W SliceDataConverter: java.lang.IllegalStateException: Invalid preference controller: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:57:49.807  1049  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:57:49.807  1049  1082 W SliceDataConverter: Caused by: java.lang.ClassNotFoundException: com.android.settings.applications.appinfo.ManageAppLocalePreferenceController
+12-04 15:57:50.090  1049  2346 D SettingsSliceProvider: java.lang.IllegalStateException: Invalid Slices key from path: wifi_calling
+12-04 15:57:52.766  1719  2477 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:57:52.766  1719  2477 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:57:53.034  1606  1606 E VS.BluetoothShim: Error locating SCO method
+12-04 15:57:53.034  1606  1606 E VS.BluetoothShim: java.lang.NoSuchMethodException: android.bluetooth.BluetoothHeadset.startScoUsingVirtualVoiceCall [class android.bluetooth.BluetoothDevice]
+12-04 15:57:53.586  1719  1719 E A       : onError
+12-04 15:57:53.594  1719  2507 E cr_CronetUrlRequestContext: Exception in upload method
+12-04 15:57:53.594  1719  2507 E cr_CronetUrlRequestContext: com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-04 15:57:56.338  1416  2743 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:56.440  1416  2743 W Conscrypt: Could not set socket write timeout: java.net.SocketException: Socket closed
+12-04 15:57:56.661  1416  1476 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.libraries.communications.conference.device#com.google.android.gm(change count changed - expected 2  but was 0), resolution=null}]
+12-04 15:57:56.661  1416  1476 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.apps.dynamite.device#com.google.android.gm(change count changed - expected 1  but was 0), resolution=null}]
+12-04 15:57:57.105  1719  2493 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:57:57.105  1719  2493 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:57:57.533   522  1645 W AppSearchIcing: icing-search-engine.cc:283: Error: 5, Message: Document (com.google.android.googlequicksearchbox$OneSearchZeroStateGoogleSuggestions/default, zp) not found.
+12-04 15:57:57.600   522   541 V WindowManager:     info={id=9 t=TO_FRONT f=0x80 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{84c1043 Task{d6c067 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0x86ac119 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{57a0aa8 Task{c7399c #8 type=standard A=10192:com.gonzalojoaquindev.rekio}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xbbf6c53 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{60b6011 token=android.os.Binder@a6d2838})/@0xec2fb7f sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-04 15:57:57.688  1601  2901 W AiAiAutofill: java.lang.SecurityException: caller is not user's Augmented Autofill Service
+12-04 15:57:57.727  3484  3484 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.maps#com.gonzalojoaquindev.rekio, using defaults.
+12-04 15:57:57.768  1719  2493 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:57:57.768  1719  2493 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:57:58.014   522   544 W ActivityTaskManager: Activity top resumed state loss timeout for ActivityRecord{f1cade9 u0 com.gonzalojoaquindev.rekio/.MainActivity t8}
+12-04 15:57:58.333   522  2604 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:57:58.333   522  2604 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:57:58.333   522  2604 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:57:58.333   522  2604 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:57:59.324  4416  4512 W RcsClientLib: Error while stopping RCS engine.
+12-04 15:57:59.324  4416  4512 W RcsClientLib: java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:57:59.324  4416  4512 W RcsClientLib: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:57:59.324  4416  4512 W RcsClientLib: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:57:59.324  4416  4512 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:57:59.324  4416  4512 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:57:59.324  4416  4512 W RcsClientLib: 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:57:59.324  4416  4535 W RcsClientLib: Error while stopping RCS engine.
+12-04 15:57:59.325  4416  4535 W RcsClientLib: java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:57:59.325  4416  4535 W RcsClientLib: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:57:59.325  4416  4535 W RcsClientLib: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:57:59.325  4416  4535 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:57:59.325  4416  4535 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:57:59.325  4416  4535 W RcsClientLib: 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:57:59.329  4416  4891 W RcsClientLib: Error while stopping RCS engine.
+12-04 15:57:59.330  4416  4891 W RcsClientLib: java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:57:59.330  4416  4891 W RcsClientLib: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:57:59.330  4416  4891 W RcsClientLib: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:57:59.330  4416  4891 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:57:59.330  4416  4891 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:57:59.330  4416  4891 W RcsClientLib: 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:57:59.343  4416  4514 W RcsClientLib: Error while stopping RCS engine.
+12-04 15:57:59.343  4416  4514 W RcsClientLib: java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:57:59.343  4416  4514 W RcsClientLib: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:57:59.343  4416  4514 W RcsClientLib: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:57:59.343  4416  4514 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:57:59.343  4416  4514 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:57:59.343  4416  4514 W RcsClientLib: 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:57:59.718  3484  3490 I oaquindev.rekio: NativeAlloc concurrent copying GC freed 161390(6774KB) AllocSpace objects, 39(828KB) LOS objects, 50% free, 15MB/31MB, paused 47us,31us total 250.537ms
+12-04 15:57:59.747  1416  4877 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.apps.messaging#com.google.android.apps.messaging(change count changed - expected 3  but was 2), resolution=null}]
+12-04 15:57:59.856  4959  4959 E BugleRcsEngine: [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@e2b08b3
+12-04 15:57:59.915  3484  4907 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.libraries.consentverifier#com.gonzalojoaquindev.rekio, using defaults.
+12-04 15:57:59.922  3484  4911 W MobStoreFlagStore: Unable to update local snapshot for com.google.android.libraries.consentverifier#com.gonzalojoaquindev.rekio, may result in stale flags.
+12-04 15:57:59.922  3484  4911 W MobStoreFlagStore: java.util.concurrent.ExecutionException: java.lang.SecurityException: GoogleCertificatesRslt: not allowed: pkg=com.gonzalojoaquindev.rekio, sha256=[fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c], atk=true, ver=231818047.true (go/gsrlt)
+12-04 15:57:59.922  3484  4911 W MobStoreFlagStore: Caused by: java.lang.SecurityException: GoogleCertificatesRslt: not allowed: pkg=com.gonzalojoaquindev.rekio, sha256=[fac61745dc0903786fb9ede62a962b399f7348f0bb6f899b8332667591033b9c], atk=true, ver=231818047.true (go/gsrlt)
+12-04 15:57:59.922  3484  4911 W MobStoreFlagStore: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3057)
+12-04 15:57:59.922  3484  4911 W MobStoreFlagStore: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:57:59.922  3484  4911 W MobStoreFlagStore: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:57:59.922  3484  4911 W MobStoreFlagStore: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:58:00.219  1416  4877 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 2  but was 1), resolution=null}]
+12-04 15:58:00.252  1416  4877 I HeterodyneSyncScheduler: Scheduling Phenotype for a PhenotypeSyncImmediately(6, com.google.android.gms.maps#com.gonzalojoaquindev.rekio) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-04 15:58:00.340  3484  3490 I oaquindev.rekio: Background concurrent copying GC freed 102996(2888KB) AllocSpace objects, 9(420KB) LOS objects, 49% free, 18MB/36MB, paused 129us,6.369ms total 301.873ms
+12-04 15:58:00.445  1416  4877 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.apps.messaging.auto#com.google.android.apps.messaging(change count changed - expected 3  but was 2), resolution=null}]
+12-04 15:58:01.047  4416  4891 W RcsClientLib: Error while stopping RCS engine.
+12-04 15:58:01.047  4416  4891 W RcsClientLib: java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:58:01.047  4416  4891 W RcsClientLib: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:58:01.047  4416  4891 W RcsClientLib: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:58:01.047  4416  4891 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:58:01.047  4416  4891 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:58:01.047  4416  4891 W RcsClientLib: 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:58:01.240  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:01.240  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:01.592  4959  4959 E BugleRcsEngine: [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@e2b08b3
+12-04 15:58:01.651  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:01.651  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:02.138  1049  4382 W BaseSearchIndex: Error initial controller
+12-04 15:58:02.142  1049  4382 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-04 15:58:02.172  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:02.172  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:02.227  1049  4381 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:58:02.266  1049  4382 W BaseSearchIndex: Error initial controller
+12-04 15:58:02.310  1049  4381 W BaseSearchIndex: Error initial controller
+12-04 15:58:02.322  1049  4381 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-04 15:58:02.599  1049  4382 E JavaBinder: *** Uncaught remote exception! Exceptions are not yet supported across processes. Client PID 4287 UID 10117.
+12-04 15:58:02.599  1049  4382 E JavaBinder: android.database.StaleDataException: Attempted to access a cursor after it has been closed.
+12-04 15:58:03.056  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:03.056  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:03.581  1601  1611 E native  : E0000 00:00:1796399883.578782    1611 mmap.cc:233] Error during Unmap / munmap: Invalid argument
+12-04 15:58:03.601  1719  2493 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:03.601  1719  2493 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:03.700   522  1698 W WifiService: Permission violation - getConfiguredNetworks not allowed for uid=10117, packageName=com.google.android.settings.intelligence, reason=java.lang.SecurityException: UID 10117 has no location permission
+12-04 15:58:03.785  4416  4535 W RcsClientLib: Error while stopping RCS engine.
+12-04 15:58:03.786  4416  4535 W RcsClientLib: java.lang.IllegalStateException: JibeService Not Initialized
+12-04 15:58:03.786  4416  4535 W RcsClientLib: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3065)
+12-04 15:58:03.786  4416  4535 W RcsClientLib: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:58:03.786  4416  4535 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:58:03.786  4416  4535 W RcsClientLib: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:58:03.786  4416  4535 W RcsClientLib: 	at com.google.android.aidl.BaseProxy.transactAndReadExceptionReturnVoid(PG:3)
+12-04 15:58:03.794   522  1698 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:58:03.795   522  1698 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:58:03.795   522  1698 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:58:03.795   522  1698 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:58:03.864  1719  2477 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:03.864  1719  2477 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:04.052  1047  1047 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:58:04.052  1047  1047 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:58:04.057  1049  4381 W BaseSearchIndex: Error initial controller
+12-04 15:58:04.075  1601  1878 E AmbientMusicServiceMana: oxe: java.lang.reflect.InvocationTargetException
+12-04 15:58:04.075  1601  1878 E AmbientMusicServiceMana: Caused by: java.lang.reflect.InvocationTargetException
+12-04 15:58:04.075  1601  1878 E AmbientMusicServiceMana: Caused by: java.lang.IllegalStateException: No underlying SoundTriggerModule available
+12-04 15:58:04.121  1049  1076 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:58:04.135  1049  4382 W BaseSearchIndex: Error initial controller
+12-04 15:58:04.172  1049  4382 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-04 15:58:04.235  1049  1076 W BaseSearchIndex: Error initial controller
+12-04 15:58:04.241  1049  1076 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-04 15:58:04.351  1719  2477 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:04.351  1719  2477 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:04.370  1049  4382 W BaseSearchIndex: Error initial controller
+12-04 15:58:04.639  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:04.639  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:04.848  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:04.848  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:05.021  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:05.021  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:05.431  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:05.431  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:05.558  1047  1047 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:58:05.586  1047  1047 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:58:05.611  1049  1076 W BaseSearchIndex: Error initial controller
+12-04 15:58:05.879  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:05.879  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:06.134  1719  2470 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:06.134  1719  2470 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:06.718  1719  2470 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:06.718  1719  2470 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:08.031  1416  1496 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.dtdi#com.google.android.gms(change count changed - expected 3  but was 1), resolution=null}]
+12-04 15:58:08.104  1719  2470 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:08.104  1719  2470 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:08.769  1416  1477 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.gms.personalsafety(change count changed - expected 1  but was 0), resolution=null}]
+12-04 15:58:09.235  1719  2493 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:09.235  1719  2493 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:09.854  1719  2493 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:09.854  1719  2493 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:11.771  1719  2477 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:11.771  1719  2477 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:12.152  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:12.152  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:12.328  1719  2477 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:12.328  1719  2477 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:12.551  1719  2470 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:12.551  1719  2470 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:12.800  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/ifw-empty-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/ifw-empty-metadata.txt
+12-04 15:58:12.808  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/ifw-empty.xml: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/ifw-empty.xml
+12-04 15:58:12.876  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-metadata.txt
+12-04 15:58:12.881  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/08202014-pins.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/08202014-pins.txt
+12-04 15:58:13.023  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist-metadata.txt
+12-04 15:58:13.039  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/11042026-sms-denylist.txt
+12-04 15:58:13.194  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb.metadata
+12-04 15:58:13.199  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/model.smfb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/model.smfb
+12-04 15:58:13.535  1416  4984 W AsyncOperation: OperationException[Status{statusCode=Stale snapshot for com.google.android.googlequicksearchbox(change count changed - expected 3  but was 2), resolution=null}]
+12-04 15:58:14.244  1454  5594 W PeoplePU: android.content.pm.PackageManager$NameNotFoundException: ComponentInfo{com.google.android.gms/com.google.android.gms.people.sync.focus.ContactsSyncAdapterService}
+12-04 15:58:14.246  1454  5594 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-04 15:58:14.246  1454  5594 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-04 15:58:14.246  1454  5594 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:58:14.246  1454  5594 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:58:14.246  1454  5594 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:58:14.246  1454  5594 W PeoplePU: Caused by: android.os.RemoteException: Remote stack trace:
+12-04 15:58:14.288  1454  5594 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ContactsSyncAdapterService}
+12-04 15:58:14.288  1454  5594 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-04 15:58:14.288  1454  5594 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:58:14.288  1454  5594 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:58:14.288  1454  5594 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:58:14.322  1049  1075 W BaseSearchIndex: Error initial controller
+12-04 15:58:14.327  1049  1075 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-04 15:58:14.332  1454  5594 W PeoplePU: java.lang.IllegalArgumentException: Unknown component: ComponentInfo{com.google.android.syncadapters.contacts/com.google.android.syncadapters.contacts.ProxyGalProvider}
+12-04 15:58:14.332  1454  5594 W PeoplePU: 	at android.os.Parcel.createExceptionOrNull(Parcel.java:3061)
+12-04 15:58:14.332  1454  5594 W PeoplePU: 	at android.os.Parcel.createException(Parcel.java:3041)
+12-04 15:58:14.332  1454  5594 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:3024)
+12-04 15:58:14.332  1454  5594 W PeoplePU: 	at android.os.Parcel.readException(Parcel.java:2966)
+12-04 15:58:14.383  1049  1075 W BaseSearchIndex: Error initial controller
+12-04 15:58:14.390  1049  1081 E SystemServiceRegistry: android.os.ServiceManager$ServiceNotFoundException: No service published for: ethernet
+12-04 15:58:14.437  1049  1081 W BaseSearchIndex: Error initial controller
+12-04 15:58:14.442  1049  1081 E HardwareInfoFeatureProviderImpl: java.lang.NumberFormatException: For input string: "E"
+12-04 15:58:14.562  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.model.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.model.metadata
+12-04 15:58:14.627   522   535 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:58:14.630   522   535 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:58:14.630   522   535 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:58:14.630   522   535 E AppOps  : java.lang.SecurityException: Specified package "android" under uid 10183 but it is not
+12-04 15:58:14.650  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.model: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.model
+12-04 15:58:14.810  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:14.810  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:15.007  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb.metadata: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb.metadata
+12-04 15:58:15.008  1047  1047 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:58:15.014  1049  1081 W BaseSearchIndex: Error initial controller
+12-04 15:58:15.025  1047  1047 E PhoneInterfaceManager: isVoNrEnabled: CommandException: com.android.internal.telephony.CommandException: REQUEST_NOT_SUPPORTED
+12-04 15:58:15.027  1626  3950 W ModernMediaScanner: Failed to visit /data/data/com.android.providers.downloads/cache/en.fb: java.nio.file.NoSuchFileException: /data/data/com.android.providers.downloads/cache/en.fb
+12-04 15:58:15.260  1719  2492 W CorpusConfigHelper: android.util.MalformedJsonException: Use JsonReader.setLenient(true) to accept malformed JSON at line 123 column 2
+12-04 15:58:15.260  1719  2492 W CorpusConfigHelper: 	at android.util.JsonReader.syntaxError(JsonReader.java:1162)
+12-04 15:58:16.903   522  1693 W ActivityManager: Exception when unbinding service com.google.android.gms/.chimera.PersistentApiService
+12-04 15:58:16.903   522  1693 W ActivityManager: android.os.DeadObjectException
+12-04 15:58:16.905   522  1693 W ActivityManager: Exception when unbinding service com.google.android.gms/.lockbox.service.LockboxBrokerService
+12-04 15:58:16.905   522  1693 W ActivityManager: android.os.DeadObjectException
+12-04 15:58:17.385   522   551 W BroadcastQueue: Failed to schedule BroadcastRecord{e9f8786 com.google.android.chimera.MODULE_CONFIGURATION_CHANGED/u0} to BroadcastFilter{8f8966 10132/u0 ReceiverList{6ef7dc1 5325 com.google.android.gms.ui/10132/u0 remote:fdd6ea8}} via ProcessRecord{354d2d1 5325:com.google.android.gms.ui/u0a132}: android.os.DeadObjectException
+12-04 15:58:17.617  1049  2346 D SettingsSliceProvider: java.lang.IllegalStateException: Invalid Slices key from path: wifi_calling

@@ -1,0 +1,200 @@
+12-04 15:58:16.347  1416  5597 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-04 15:58:16.347  1416  5597 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-04 15:58:16.347  1416  5597 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-04 15:58:16.349  1454  5591 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.351  1454  5594 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-04 15:58:16.352  1454  5578 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.353  1454  5577 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.romanesco [CONTEXT service_id=204 ]
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.romanesco
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-04 15:58:16.364  1416  5597 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-04 15:58:16.366  1454  5791 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.366  1416  5788 I PTCommittedOperation: Receive new configuration for com.google.android.gms.romanesco
+12-04 15:58:16.367  1454  5791 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.369  1454  5791 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.370  1454  5791 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-04 15:58:16.372  1454  5791 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-04 15:58:16.372  1454  5791 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.romanesco [CONTEXT service_id=340 ]
+12-04 15:58:16.373  1454  5789 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.374  1454  5789 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-04 15:58:16.382  1416  5219 I PTCommittedOperation: Receive new configuration for com.google.android.gms.platformconfigurator
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: Update for unknown DeviceConfig package com.google.android.gms.platformconfigurator [CONTEXT service_id=204 ]
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: bwix: No package exists for config package: com.google.android.gms.platformconfigurator
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.b(:com.google.android.gms@231818047@23.18.18 (190800-535401451):6)
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.a(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: 	at com.google.android.gms.platformconfigurator.PhenotypeConfigurationUpdateListener.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):21)
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: 	at com.google.android.chimera.IntentOperation.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: 	at zhv.onHandleIntent(:com.google.android.gms@231818047@23.18.18 (190800-535401451):4)
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: 	at hjm.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3)
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: 	at hjl.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):11)
+12-04 15:58:16.387  1416  5597 W PhenotypeConfigurationU: 	at dfhf.run(:com.google.android.gms@231818047@23.18.18 (190800-535401451):2)
+12-04 15:58:16.391  1454  5791 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-04 15:58:16.391  1454  5791 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-04 15:58:16.393  1454  5791 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-04 15:58:16.394  1454  5594 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.394  1454  5789 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.395  1454  5789 I SyncIntentOperation: Handling the intent: Intent { act=com.google.android.gms.phenotype.COMMITTED flg=0x10 pkg=com.google.android.gms cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }. [CONTEXT service_id=80 ]
+12-04 15:58:16.396  1454  5591 W ModuleInitIntentOp: Dropping unexpected action com.google.android.gms.phenotype.COMMITTED
+12-04 15:58:16.396  1454  5591 I MlBenchmarkInstaller: Intent: com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=340 ]
+12-04 15:58:16.397  1454  5591 I MlBenchmarkInstaller: COMMITTED Extra package name: com.google.android.gms.platformconfigurator [CONTEXT service_id=340 ]
+12-04 15:58:16.398  1454  5591 I LocationHistory: [IntentOperation] Handling action com.google.android.gms.phenotype.COMMITTED [CONTEXT service_id=314 ]
+12-04 15:58:16.399  1454  5594 I GmsSyncPolicyEngine: Periodic sync 1 disabled by policy, cancelled.
+12-04 15:58:16.399  1454  5594 I GmsSyncPolicyEngine: Periodic sync 2 disabled by policy, cancelled.
+12-04 15:58:16.400  1454  5594 I GmsSyncPolicyEngine: Periodic sync 3 disabled by policy, cancelled.
+12-04 15:58:16.700  1454  3896 I GmsModuleFndr: Beginning GMS chimera module scan
+12-04 15:58:16.710  1454  3896 I ModuleSetMgr: Computing pending module set with APKs: [[AdsFdrDynamite.integ:231004600100000], [Cronetdynamite:231818190800], [Dynamiteloader:231818190000], [Dynamitemodulesa:231818190000], [Dynamitemodulesc:231818190000], [Googlecertificates:231818190000], [Mapsdynamite:231818190000], [Measurementdynamite:231818190000]]
+12-04 15:58:16.714  1454  3896 I ModuleSetMgr: Download of container feature maps_core is disabled.
+12-04 15:58:16.722  1454  3896 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000000/AdsDynamite.apk Binary XML file line #15
+12-04 15:58:16.740  1454  3896 W PackageParser: Unknown element under <manifest>: queries at /data/user_de/0/com.google.android.gms/app_chimera/m/00000004/DynamiteModulesC.apk Binary XML file line #15
+12-04 15:58:16.765  1454  5599 I Icing   : Indexing com.google.android.gms-apps from com.google.android.gms
+12-04 15:58:16.770  1454  5599 I Icing   : Indexing done com.google.android.gms-apps
+12-04 15:58:16.876  1454  3896 I GmsDebugLogger: [46] container:2318189190800
+12-04 15:58:16.879  1454  3896 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.rcs
+12-04 15:58:16.881  1416  2001 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.rcs
+12-04 15:58:16.894   522  1693 I ActivityManager: Process com.google.android.gms (pid 1454) has died: fg  BTOP
+12-04 15:58:16.903   522  1693 W ActivityManager: Exception when unbinding service com.google.android.gms/.chimera.PersistentApiService
+12-04 15:58:16.905   522  1693 W ActivityManager: Exception when unbinding service com.google.android.gms/.lockbox.service.LockboxBrokerService
+12-04 15:58:16.906   522  1693 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 1000ms for start-requested
+12-04 15:58:16.906   522  1693 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 11000ms for start-requested
+12-04 15:58:16.906   522  1693 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 21000ms for connection
+12-04 15:58:16.907   522  1693 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 31000ms for connection
+12-04 15:58:16.907   522  1693 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 41000ms for connection
+12-04 15:58:16.907   522  1693 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 51000ms for connection
+12-04 15:58:16.907   522  1693 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.wallet.service.PaymentService in 61000ms for connection
+12-04 15:58:16.907   522  1693 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.WakeUpService in 70999ms for connection
+12-04 15:58:16.922   522  1690 I ActivityManager: Process com.google.android.gms.persistent (pid 1416) has died: fg  BTOP
+12-04 15:58:16.923   522   541 I ServiceWatcher: [network] disconnected from 10132/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
+12-04 15:58:16.924   522   541 I ServiceWatcher: [HardwareActivityRecognitionProxy] disconnected from 10132/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
+12-04 15:58:16.924   522   541 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] disconnected from 10132/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
+12-04 15:58:16.929   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 70978ms for start-requested
+12-04 15:58:16.929   522   541 I ServiceWatcher: [GeocoderProxy] disconnected from 10132/com.google.android.gms/.location.geocode.GeocodeService@2
+12-04 15:58:16.929   522   541 I ServiceWatcher: [fused] disconnected from 10132/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
+12-04 15:58:16.929   522   541 I ServiceWatcher: [GeofenceProxy] disconnected from 10132/com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService@1
+12-04 15:58:16.929   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 80977ms for start-requested
+12-04 15:58:16.929   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.reporting.service.ReportingAndroidService in 90977ms for connection
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 100977ms for start-requested
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 110977ms for start-requested
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 120977ms for connection
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 130977ms for connection
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 140976ms for start-requested
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 150976ms for start-requested
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 160976ms for connection
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 170976ms for start-requested
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 180976ms for connection
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 190976ms for connection
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 200976ms for start-requested
+12-04 15:58:16.930   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 210976ms for start-requested
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.instantapps.service.InstantAppsService in 220976ms for connection
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 230976ms for start-requested
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 240976ms for start-requested
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 250976ms for start-requested
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 260975ms for start-requested
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 270975ms for connection
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 280975ms for start-requested
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.auth.account.authenticator.GoogleAccountAuthenticatorService in 290975ms for connection
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.nearby.messages.service.NearbyMessagesService in 300975ms for start-requested
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 310975ms for connection
+12-04 15:58:16.931   522  1690 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 320975ms for start-requested
+12-04 15:58:16.947   522   552 I ActivityManager: Start proc 5806:com.google.android.gms.persistent/u0a132 for service {com.google.android.gms/com.google.android.gms.chimera.PersistentBoundBrokerService}
+12-04 15:58:16.952   522   765 D ConnectivityService: releasing NetworkRequest [ REQUEST id=116, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED Uid: 10132 RequestorUid: 10132 RequestorPkg: com.google.android.gms UnderlyingNetworks: Null] ] (release request)
+12-04 15:58:16.967  5806  5806 I .gms.persistent: Using CollectorTypeCC GC.
+12-04 15:58:16.968  5806  5806 W .gms.persistent: Unexpected CPU variant for x86: x86_64.
+12-04 15:58:16.968  5806  5806 W .gms.persistent: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-04 15:58:16.969  5806  5806 E .gms.persistent: Not starting debugger since process cannot load the jdwp agent.
+12-04 15:58:16.981   522   551 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 925ms for other
+12-04 15:58:16.981   522   551 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 10925ms for other
+12-04 15:58:16.981   522   551 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 20925ms for other
+12-04 15:58:16.981   522   551 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.icing.service.IndexService in 30925ms for other
+12-04 15:58:16.981   522   551 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 40925ms for other
+12-04 15:58:16.981   522   551 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 50925ms for other
+12-04 15:58:16.982   522   551 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.wallet.service.PaymentService in 60925ms for other
+12-04 15:58:16.998  5806  5806 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-04 15:58:16.999  5806  5806 D nativeloader: Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-04 15:58:16.999  5806  5806 D nativeloader: Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-04 15:58:17.019  5806  5806 D nativeloader: Configuring product-clns-9 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+12-04 15:58:17.024  5806  5806 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.gms: false
+12-04 15:58:17.024  5806  5806 V GraphicsEnvironment: com.google.android.gms is not listed in per-application setting
+12-04 15:58:17.044  5806  5806 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-04 15:58:17.044  5806  5806 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-04 15:58:17.049  5806  5820 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:7 and remote module com.google.android.gms.googlecertificates:7
+12-04 15:58:17.049  5806  5820 I DynamiteModule: Selected local version of com.google.android.gms.googlecertificates
+12-04 15:58:17.058  5806  5806 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 295 native methods...
+12-04 15:58:17.064  5806  5806 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-04 15:58:17.068  5806  5828 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.phenotype, using defaults.
+12-04 15:58:17.071  5806  5820 W ConfigurationChimeraPro: Caller is not authorized to access Uri: content://com.google.android.gms.phenotype/com.google.android.gms.gmscompliance [CONTEXT service_id=51 ]
+12-04 15:58:17.072   522   541 I ServiceWatcher: [network] chose new implementation 10132/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
+12-04 15:58:17.077   840  1017 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms.supervision, role: android.app.role.SYSTEM_SUPERVISION
+12-04 15:58:17.078   840  1017 I Role    : com.google.android.gms not qualified for android.app.role.SYSTEM_CALL_STREAMING due to missing RequiredComponent{mIntentFilterData=IntentFilterData{mAction='android.telecom.CallStreamingService', mCategories='[]', mDataScheme='null', mDataType='null'}, mMinTargetSdkVersion=1, mFlags='0', mPermission='android.permission.BIND_CALL_STREAMING_SERVICE', mQueryFlags=0, mMetaData=[]}
+12-04 15:58:17.078   840  1017 E RoleControllerServiceImpl: Default/fallback role holder package doesn't qualify for the role, package: com.google.android.gms, role: android.app.role.SYSTEM_CALL_STREAMING
+12-04 15:58:17.091  5806  5837 I GmsApplication: Registering the BackgroundBroadcastReceiverSupport receiver.
+12-04 15:58:17.094  5806  5838 I SnapshotHandler: Unable to retrieve flag snapshot for com.google.android.gms.test_process_stable, using defaults.
+12-04 15:58:17.133  1047  1047 D CarrierSvcBindHelper: onPackageModified: com.google.android.gms
+12-04 15:58:17.141  5806  5806 I GmsApplication: [gms_startup_benchmark] Static start time (ms): 101085, Startup latency (ms): 114, Is system user: true
+12-04 15:58:17.142   522   541 I ServiceWatcher: [fused] chose new implementation 10132/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
+12-04 15:58:17.142   522   541 I ServiceWatcher: [GeocoderProxy] chose new implementation 10132/com.google.android.gms/.location.geocode.GeocodeService@2
+12-04 15:58:17.142   522   541 I ServiceWatcher: [HardwareActivityRecognitionProxy] chose new implementation 10132/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
+12-04 15:58:17.142   522   541 I ServiceWatcher: [GeofenceProxy] chose new implementation 10132/com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService@1
+12-04 15:58:17.143   522   541 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] chose new implementation 10132/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
+12-04 15:58:17.151  1047  1368 D ImsResolver: maybeAddedImsService, packageName: com.google.android.gms
+12-04 15:58:17.153  5806  5837 I GmsReceiverSupport: Registered Receiver for 15+1 IntentFilters
+12-04 15:58:17.156  5806  5837 I GMS_MM_Logger: Start time: 165599
+12-04 15:58:17.156  5806  5837 I GMS_MM_Logger: Started.
+12-04 15:58:17.164  5806  5806 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.auth.account.data.service.START pkg=com.google.android.gms }
+12-04 15:58:17.164  5806  5806 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.auth.account.data.service.START pkg=com.google.android.gms }
+12-04 15:58:17.169  5806  5806 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-04 15:58:17.169  5806  5806 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.gmscompliance.service.START dat=chimera-action:/... cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-04 15:58:17.173  5806  5806 D BoundBrokerSvc: onBind: Intent { act=android.intent.action.RESOLVE_INSTANT_APP_PACKAGE cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-04 15:58:17.173  5806  5806 D BoundBrokerSvc: Loading bound service for intent: Intent { act=android.intent.action.RESOLVE_INSTANT_APP_PACKAGE cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-04 15:58:17.181  5806  5806 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.semanticlocation.service.START_ODLH pkg=com.google.android.gms }
+12-04 15:58:17.181  5806  5806 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.semanticlocation.service.START_ODLH pkg=com.google.android.gms }
+12-04 15:58:17.182  5806  5806 D BoundBrokerSvc: onBind: Intent { act=com.google.android.gms.clearcut.bootcount.service.START pkg=com.google.android.gms }
+12-04 15:58:17.183  5806  5806 D BoundBrokerSvc: Loading bound service for intent: Intent { act=com.google.android.gms.clearcut.bootcount.service.START pkg=com.google.android.gms }
+12-04 15:58:17.190  5806  5806 D BoundBrokerSvc: onBind: Intent { act=android.net.action.RECOMMEND_NETWORKS cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-04 15:58:17.191  5806  5806 D BoundBrokerSvc: Loading bound service for intent: Intent { act=android.net.action.RECOMMEND_NETWORKS cmp=com.google.android.gms/.chimera.PersistentBoundBrokerService }
+12-04 15:58:17.191  5806  5806 I ChimeraSrvcProxy: com.google.android.gms.chimera.PersistentBoundBrokerService returning NullBinder for action android.net.action.RECOMMEND_NETWORKS
+12-04 15:58:17.198   522   541 I ServiceWatcher: [network] chose new implementation 10132/com.google.android.gms/com.google.android.location.network.NetworkLocationService@2
+12-04 15:58:17.199   522   541 I ServiceWatcher: [fused] chose new implementation 10132/com.google.android.gms/com.google.android.location.fused.FusedLocationService@1
+12-04 15:58:17.199   522   541 I ServiceWatcher: [GeocoderProxy] chose new implementation 10132/com.google.android.gms/.location.geocode.GeocodeService@2
+12-04 15:58:17.199   522   541 I ServiceWatcher: [HardwareActivityRecognitionProxy] chose new implementation 10132/com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService@1
+12-04 15:58:17.199   522   541 I ServiceWatcher: [GeofenceProxy] chose new implementation 10132/com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService@1
+12-04 15:58:17.200   522   541 I ServiceWatcher: [RealLocationTimeZoneProviderProxy] chose new implementation 10132/com.google.android.gms/.geotimezone.GeoTimeZoneService@1
+12-04 15:58:17.211   522   550 I CredManSysServiceImpl: CredentialManagerServiceImpl constructed for: com.google.android.gms/.auth.api.credentials.credman.service.PasswordAndPasskeyService
+12-04 15:58:17.211   522   550 I CredManSysServiceImpl: newServiceInfoLocked, mInfo null, com.google.android.gms/com.google.android.gms.auth.api.credentials.credman.service.PasswordAndPasskeyService
+12-04 15:58:17.216  1601  1601 I AiAiEcho: AppFetcherImpl onPackageChanged com.google.android.gms.
+12-04 15:58:17.216  1601  2169 I AiAiEcho: AppIndexer Package:[com.google.android.gms] UserProfile:[0] Enabled:[true].
+12-04 15:58:17.217  1601  2169 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.google.android.gms], userId:[0], reason:[package is updated.].
+12-04 15:58:17.379  5325  5325 I ChimeraModuleLdr: Module config changed, forcing restart due to module com.google.android.gms.core_download
+12-04 15:58:17.385   522   551 W BroadcastQueue: Failed to schedule BroadcastRecord{e9f8786 com.google.android.chimera.MODULE_CONFIGURATION_CHANGED/u0} to BroadcastFilter{8f8966 10132/u0 ReceiverList{6ef7dc1 5325 com.google.android.gms.ui/10132/u0 remote:fdd6ea8}} via ProcessRecord{354d2d1 5325:com.google.android.gms.ui/u0a132}: android.os.DeadObjectException
+12-04 15:58:17.385   522   551 I ActivityManager: Killing 5325:com.google.android.gms.ui/u0a132 (adj 250): Can't deliver broadcast
+12-04 15:58:17.393   522  2604 W ActivityManager: Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 70513ms for start-requested
+12-04 15:58:17.448   522   541 I ServiceWatcher: [GeofenceProxy] connected to {com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService}
+12-04 15:58:17.582   522   552 I ActivityManager: Start proc 5875:com.google.android.gms/u0a132 for content provider {com.google.android.gms/com.google.android.gms.people.service.galprovider.PeopleGalProvider}
+12-04 15:58:17.595  5806  5840 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-04 15:58:17.603  5875  5875 I gle.android.gms: Using CollectorTypeCC GC.
+12-04 15:58:17.604  5875  5875 W gle.android.gms: Unexpected CPU variant for x86: x86_64.
+12-04 15:58:17.604  5875  5875 W gle.android.gms: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-04 15:58:17.605  5875  5875 E gle.android.gms: Not starting debugger since process cannot load the jdwp agent.
+12-04 15:58:17.649  5806  5840 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-04 15:58:17.655  5875  5875 D nativeloader: Configuring clns-6 for other apk /system/framework/org.apache.http.legacy.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-04 15:58:17.656  5875  5875 D nativeloader: Configuring clns-7 for other apk /system/framework/com.android.media.remotedisplay.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-04 15:58:17.658  5875  5875 D nativeloader: Configuring clns-8 for other apk /system/framework/com.android.location.provider.jar. target_sdk_version=33, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms
+12-04 15:58:17.663  5875  5875 D nativeloader: Configuring product-clns-9 for unbundled product apk /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk. target_sdk_version=33, uses_libraries=, library_path=/product/priv-app/PrebuiltGmsCore/lib/x86_64:/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.gms:/product/lib64:/system/product/lib64
+12-04 15:58:17.670  5806  5840 W ChimeraUtils: Module com.google.android.gms.nearby_en missing resource null(0)
+12-04 15:58:17.681   522   551 W ActivityManager: Rescheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 712ms for other
+12-04 15:58:17.682  5875  5875 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.gms: false
+12-04 15:58:17.682  5875  5875 V GraphicsEnvironment: com.google.android.gms is not listed in per-application setting
+12-04 15:58:17.709  5806  5806 W .gms.persistent: Accessing hidden method Landroid/net/ConnectivityManager;->isNetworkTypeMobile(I)Z (max-target-p, reflection, denied)
+12-04 15:58:17.709  5806  5806 W .gms.persistent: Accessing hidden method Landroid/os/PowerManager;->isLightDeviceIdleMode()Z (max-target-s, reflection, denied)
+12-04 15:58:17.804  5875  5875 I DynamiteModule: Considering local module com.google.android.gms.providerinstaller.dynamite:1 and remote module com.google.android.gms.providerinstaller.dynamite:0
+12-04 15:58:17.804  5875  5875 I DynamiteModule: Selected local version of com.google.android.gms.providerinstaller.dynamite
+12-04 15:58:17.812  5875  5875 V NativeCrypto: Registering com/google/android/gms/org/conscrypt/NativeCrypto's 295 native methods...
+12-04 15:58:17.840  5875  5875 I ProviderInstaller: Installed default security provider GmsCore_OpenSSL
+12-04 15:58:17.846  5875  5894 I DynamiteModule: Considering local module com.google.android.gms.googlecertificates:7 and remote module com.google.android.gms.googlecertificates:7
+12-04 15:58:17.846  5875  5894 I DynamiteModule: Selected local version of com.google.android.gms.googlecertificates
