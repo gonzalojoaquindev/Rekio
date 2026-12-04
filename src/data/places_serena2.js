@@ -432,6 +432,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_ps_faro',
+    art: require('../../assets/art/laserena-plan-4.jpg'),
     photo: ['es:Faro Monumental de La Serena'],
     name: 'Capítulo 4: El faro que no alumbraba',
     jp: 'Faro Monumental',
