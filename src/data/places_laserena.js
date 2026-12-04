@@ -98,6 +98,7 @@ export const LASERENA = [
   },
   {
     id: 'ls_sanfrancisco',
+    art: require('../../assets/art/laserena-5.jpg'),
     city: 'laserena',
     photo: ['es:Iglesia de San Francisco (La Serena)', 'file:Frontis Iglesia de San Francisco de la Serena.jpg'],
     name: 'Capítulo 5 · La ciudad que volvió a levantarse',
