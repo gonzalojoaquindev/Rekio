@@ -1,1 +1,1 @@
-laserena-centro,laserena-avmar,coquimbo-puerto,laserena-elqui,laserena-1549,laserena-1851,laserena-plan,coquimbo-cobre
+laserena-centro,laserena-1549,laserena-1851

@@ -42,7 +42,7 @@ export const SERENA2 = [
     photo: ['es:Museo Histórico Gabriel González Videla'],
     name: 'Museo Histórico Gabriel González Videla',
     jp: 'Casa Gabriel González Videla',
-    lat: -29.90235, lng: -71.25270, radius: 40,
+    lat: -29.90300, lng: -71.25286, radius: 40,
     cat: 'museos', tags: ['lluvia', 'corto'],
     mins: 45,
     best: 'De martes a sábado',
@@ -72,7 +72,7 @@ export const SERENA2 = [
     photo: ['es:La Recova (La Serena)'],
     name: 'La Recova',
     jp: 'Mercado La Recova',
-    lat: -29.90050, lng: -71.25330, radius: 60,
+    lat: -29.90165, lng: -71.24715, radius: 60,
     cat: 'comida', tags: ['lluvia', 'foto'],
     mins: 45,
     best: 'A media mañana; prueba los dulces de papaya',
@@ -87,7 +87,7 @@ export const SERENA2 = [
     photo: ['es:Museo Arqueológico de La Serena'],
     name: 'Museo Arqueológico de La Serena',
     jp: 'Museo Arqueológico',
-    lat: -29.90345, lng: -71.25435, radius: 45,
+    lat: -29.90325, lng: -71.24705, radius: 45,
     cat: 'museos', tags: ['gratis', 'lluvia'],
     mins: 60,
     best: 'De martes a domingo',
@@ -261,7 +261,7 @@ export const SERENA2 = [
     photo: ['es:Museo Arqueológico de La Serena'],
     name: 'Capítulo 1: El valle de los diaguitas',
     jp: 'Museo Arqueológico',
-    lat: -29.90345, lng: -71.25435, radius: 45,
+    lat: -29.90325, lng: -71.24705, radius: 45,
     story:
       'Estás frente al Museo Arqueológico de La Serena, que guarda la cerámica de los pueblos que vivían en este valle antes de los españoles. ' +
       'Imagina este lugar hacia el año 1540. No hay ciudad. Hay un valle verde junto al río Elqui, rodeado de cerros secos, y el mar a pocos kilómetros. ' +
@@ -277,7 +277,7 @@ export const SERENA2 = [
     photo: ['es:La Recova (La Serena)'],
     name: 'Capítulo 2: Villanueva de La Serena',
     jp: 'La Recova',
-    lat: -29.90050, lng: -71.25330, radius: 60,
+    lat: -29.90165, lng: -71.24715, radius: 60,
     story:
       'Estás junto a La Recova, en el borde norte del centro de La Serena. Mira hacia el norte: allá abajo corre el río Elqui. Cerca de su desembocadura nació esta ciudad. ' +
       'Año 1544. Pedro de Valdivia, desde Santiago, necesita un punto de apoyo en el camino hacia el Perú. Un lugar donde puedan descansar los viajeros y los mensajeros, y un puerto para los barcos. ' +
@@ -292,9 +292,9 @@ export const SERENA2 = [
     photo: ['es:Iglesia de Santo Domingo (La Serena)'],
     name: 'Capítulo 3: La noche de enero',
     jp: 'Iglesia de Santo Domingo',
-    lat: -29.90310, lng: -71.25350, radius: 45,
+    lat: -29.90320, lng: -71.25375, radius: 45,
     story:
-      'Estás junto a la iglesia de Santo Domingo, en el centro de La Serena. Enero de 1549. ' +
+      'Estás junto a la iglesia de Santo Domingo, en la calle Cordovez, cerca de la plaza. Enero de 1549. ' +
       'En el norte de Chile, la rebelión se extiende. En Copiapó, los indígenas han atacado a los españoles. Y los diaguitas del valle del Elqui, cansados del trabajo forzado y de los abusos, se preparan en secreto. ' +
       'En la noche del 11 de enero de 1549, los diaguitas atacan Villanueva de La Serena. ' +
       'Prenden fuego a los techos de paja. Las llamas saltan de casa en casa. Los españoles, sorprendidos en la oscuridad, intentan defenderse, pero son muy pocos. ' +
@@ -339,12 +339,12 @@ export const SERENA2 = [
   SR({
     id: 'sr_si_trinchera',
     art: require('../../assets/art/laserena-1851-2.jpg'),
-    photo: ['es:Museo Arqueológico de La Serena'],
+    photo: ['es:Iglesia de Santo Domingo (La Serena)'],
     name: 'Capítulo 2: Las trincheras',
-    jp: 'Esquina de Cordovez y Cienfuegos',
+    jp: 'Esquina de Cordovez y Pedro Pablo Muñoz',
     lat: -29.90340, lng: -71.25420, radius: 45,
     story:
-      'Estás en la esquina de Cordovez y Cienfuegos, a una cuadra y media de la plaza. En 1851, por estas calles pasaba la línea de trincheras. ' +
+      'Estás en la esquina de Cordovez y Pedro Pablo Muñoz, a una cuadra y media de la plaza. En 1851, por estas calles pasaba la línea de trincheras. ' +
       'Octubre de 1851. El gobierno envía tropas para aplastar la revolución. Llegan por el norte y por el mar, y toman el puerto de Coquimbo. ' +
       'Los revolucionarios se encierran en el centro de La Serena. Rodean la Plaza de Armas con nueve trincheras, levantadas con adobes, sacos y muebles, en las esquinas de las calles. Tienen tres pequeños fuertes y diez cañones. ' +
       'El 5 de noviembre comienza el bombardeo. Los obuses caen sobre las casas y las iglesias. Pero en lugar de asustarse, los serenenses se enfurecen. Cuando les ofrecen una tregua, la rechazan. ' +
@@ -391,7 +391,7 @@ export const SERENA2 = [
     photo: ['es:Museo Histórico Gabriel González Videla'],
     name: 'Capítulo 1: El presidente de La Serena',
     jp: 'Casa Gabriel González Videla',
-    lat: -29.90235, lng: -71.25270, radius: 40,
+    lat: -29.90300, lng: -71.25286, radius: 40,
     story:
       'Estás frente a la casa de Gabriel González Videla, hoy museo. Año 1946. ' +
       'Un serenense acaba de ser elegido presidente de Chile. Gabriel González Videla, abogado radical, nacido en esta ciudad en 1898. Llegó al poder con el apoyo de una amplia alianza, que incluía a los comunistas. ' +
