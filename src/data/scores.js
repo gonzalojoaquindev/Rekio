@@ -148,17 +148,17 @@ export const SCORES = {
   // ── Madrid, la defensa de Madrid (1936–1939) ──
   // ── Cusco y Machu Picchu ──
   'cusco-pachacutec:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'epico' }],
-  'cusco-pachacutec:outro': [{ at: 0, mood: 'victoria' }, { at: 2, mood: 'calma' }],
+  'cusco-pachacutec:outro': [{ at: 0, mood: 'victoria' }, { at: 2, mood: 'misterio' }, { at: 6, mood: 'calma' }],
   'cusco-1533:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'misterio' }],
-  'cusco-1533:outro': [{ at: 0, mood: 'melancolia' }, { at: 2, mood: 'calma' }],
+  'cusco-1533:outro': [{ at: 0, mood: 'melancolia' }, { at: 2, mood: 'misterio' }, { at: 5, mood: 'calma' }],
   'cusco-1536:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'tension' }],
-  'cusco-1536:outro': [{ at: 0, mood: 'melancolia' }, { at: 2, mood: 'calma' }],
+  'cusco-1536:outro': [{ at: 0, mood: 'melancolia' }, { at: 2, mood: 'misterio' }, { at: 5, mood: 'calma' }],
   'cusco-1781:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'tension' }],
-  'cusco-1781:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'calma' }],
+  'cusco-1781:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'misterio' }, { at: 3, mood: 'calma' }],
   'machupicchu-bingham:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'misterio' }],
-  'machupicchu-bingham:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'calma' }],
+  'machupicchu-bingham:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'misterio' }, { at: 3, mood: 'calma' }],
   'machupicchu-1450:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'misterio' }],
-  'machupicchu-1450:outro': [{ at: 0, mood: 'calma' }, { at: 2, mood: 'calma' }],
+  'machupicchu-1450:outro': [{ at: 0, mood: 'calma' }, { at: 2, mood: 'misterio' }, { at: 6, mood: 'calma' }],
   cu_pa_plaza: [
     { at: 0, mood: 'calma', amb: 'viento' },
     { at: 2, mood: 'misterio' },
@@ -375,7 +375,7 @@ export const SCORES = {
   'floripa-1777:intro': [{ at: 0, mood: 'calma', amb: 'mar' }, { at: 2, mood: 'misterio' }],
   'floripa-1777:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'calma' }],
   'floripa-1894:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'tension' }],
-  'floripa-1894:outro': [{ at: 0, mood: 'melancolia' }, { at: 2, mood: 'calma' }],
+  'floripa-1894:outro': [{ at: 0, mood: 'melancolia' }, { at: 2, mood: 'misterio' }, { at: 3, mood: 'calma' }],
   'floripa-bruxas:intro': [{ at: 0, mood: 'calma', amb: 'grillos' }, { at: 2, mood: 'misterio' }],
   'floripa-bruxas:outro': [{ at: 0, mood: 'misterio' }, { at: 2, mood: 'calma' }],
   fl_es_canasvieiras: [
@@ -643,7 +643,7 @@ export const SCORES = {
   ],
   // ── Río de Janeiro ──
   'rio-corte:intro': [{ at: 0, mood: 'calma', amb: 'mar' }, { at: 2, mood: 'misterio' }],
-  'rio-corte:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'calma' }],
+  'rio-corte:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'misterio' }, { at: 5, mood: 'calma' }],
   'rio-africa-1888:intro': [{ at: 0, mood: 'calma', amb: 'mar' }, { at: 2, mood: 'melancolia' }],
   'rio-africa-1888:outro': [{ at: 0, mood: 'melancolia' }, { at: 2, mood: 'esperanza' }],
   'rio-baile:intro': [{ at: 0, mood: 'calma', amb: 'mar' }, { at: 2, mood: 'misterio' }],

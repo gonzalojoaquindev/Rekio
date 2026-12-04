@@ -97,7 +97,8 @@ export const TOURS_CUSCO = [
     stamp: { shape: 'circle', color: '#B8860B', icon: 'crown' },
     name: 'Cusco: Pachacútec y los chancas',
     intro: intro('el Cusco', 'el año 1438', 'los cronistas españoles y mestizos que escucharon a los propios incas, y los historiadores andinos'),
-    outro: outro('Pachacútec y los chancas', 'Recorriste la ciudad que un joven príncipe salvó y transformó, y que se convirtió en el centro del imperio más grande de América.'),
+    outro: outro('Pachacútec y los chancas', 'Recorriste la ciudad que un joven príncipe salvó y transformó, y que se convirtió en el centro del imperio más grande de América. Pachacútec no solo rehízo el Cusco: en lo alto de una montaña, sobre el río Urubamba, mandó construir una residencia que hoy el mundo entero conoce, Machu Picchu. Y menos de un siglo después, unos extranjeros con caballos y armaduras llegarían a esta misma ciudad. Cuando vayas a Machu Picchu, escucha Un día en 1450. Y aquí mismo, en el Cusco, la historia continúa en Llegan los españoles.'),
+    continua: [{ tour: 'cusco-1533', label: 'La historia continúa: Cusco, 1533' }, { tour: 'machupicchu-1450', label: 'Su obra en la montaña: Machu Picchu, 1450' }],
     stops: [
       { id: 'cu_pa_plaza', optional: false, guide: 'Capítulo uno: el centro de la Plaza de Armas. Si no estás ahí, toca Cómo llegar.' },
       { id: 'cu_pa_piedras', optional: false, guide: 'Capítulo dos. La batalla. Sube por la calle Triunfo hasta la piedra de los doce ángulos, en la calle Hatun Rumiyoc.' },
@@ -116,7 +117,8 @@ export const TOURS_CUSCO = [
     stamp: { shape: 'circle', color: '#8B0000', icon: 'helmet' },
     name: 'Cusco: llegan los españoles, 1533',
     intro: intro('el Cusco', 'noviembre de 1533', 'las crónicas de los conquistadores, los testimonios indígenas y los historiadores de la conquista'),
-    outro: outro('Llegan los españoles', 'Caminaste por la ciudad inca que los conquistadores saquearon y sobre la que construyeron otra, sin lograr borrar la primera.'),
+    outro: outro('Llegan los españoles', 'Caminaste por la ciudad inca que los conquistadores saquearon y sobre la que construyeron otra, sin lograr borrar la primera. Pero los incas no se rindieron. Tres años después, el mismo Inca que los españoles habían coronado, Manco Inca, escaparía del Cusco para levantar un ejército. La historia continúa en El cerco de 1536.'),
+    continua: [{ tour: 'cusco-1536', label: 'La historia continúa: el cerco de 1536' }],
     stops: [
       { id: 'cu_es_plaza', optional: false, guide: 'Capítulo uno: la Plaza de Armas. Si no estás ahí, toca Cómo llegar.' },
       { id: 'cu_es_loreto', optional: false, guide: 'Capítulo dos. Los palacios. Entra al callejón de la calle Loreto, junto a la iglesia de la Compañía.' },
@@ -135,7 +137,8 @@ export const TOURS_CUSCO = [
     stamp: { shape: 'circle', color: '#C0392B', icon: 'flame' },
     name: 'Cusco: el cerco de 1536',
     intro: intro('el Cusco', 'mayo de 1536', 'las crónicas españolas, el relato de Titu Cusi Yupanqui, hijo de Manco Inca, y los historiadores de la conquista'),
-    outro: outro('El cerco del Cusco', 'Del palacio en llamas a la torre de Sacsayhuamán, viste el último gran intento de los incas por recuperar su capital.'),
+    outro: outro('El cerco del Cusco', 'Del palacio en llamas a la torre de Sacsayhuamán, viste el último gran intento de los incas por recuperar su capital. Manco Inca se retiró a Vilcabamba, y durante casi cuarenta años los incas resistieron en la selva. Casi dos siglos y medio después, un descendiente de los incas volvería a levantar su nombre contra el imperio español. La historia continúa en Túpac Amaru Segundo.'),
+    continua: [{ tour: 'cusco-1781', label: 'La historia continúa: Túpac Amaru II, 1781' }],
     stops: [
       { id: 'cu_ce_plaza', optional: false, guide: 'Capítulo uno: la Plaza de Armas. Si no estás ahí, toca Cómo llegar.' },
       { id: 'cu_ce_triunfo', optional: false, guide: 'Capítulo dos. El fuego. Acércate a la iglesia pequeña junto a la catedral: el Triunfo.' },
@@ -154,7 +157,8 @@ export const TOURS_CUSCO = [
     stamp: { shape: 'circle', color: '#4B0082', icon: 'cannon' },
     name: 'Cusco: Túpac Amaru II, 1781',
     intro: intro('el Cusco', '1780', 'los documentos del proceso judicial, las cartas de los rebeldes y los historiadores de la gran rebelión'),
-    outro: outro('Túpac Amaru Segundo', 'Recorriste la ciudad que Túpac Amaru y Micaela Bastidas quisieron liberar, y la plaza donde quisieron borrarlos para siempre.'),
+    outro: outro('Túpac Amaru Segundo', 'Recorriste la ciudad que Túpac Amaru y Micaela Bastidas quisieron liberar, y la plaza donde quisieron borrarlos para siempre. Si quieres conocer el comienzo de esta larga historia, el príncipe que hizo del Cusco la capital de un imperio, escucha Pachacútec y los chancas.'),
+    continua: [{ tour: 'cusco-pachacutec', label: 'Desde el comienzo: Pachacútec' }],
     stops: [
       { id: 'cu_ta_regocijo', optional: false, guide: 'Capítulo uno: la Plaza Regocijo, junto a la Plaza de Armas. Si no estás ahí, toca Cómo llegar.' },
       { id: 'cu_ta_rebelion', optional: false, guide: 'Capítulo dos. La rebelión. Camina hacia el oeste, unos cinco minutos, hasta la Plaza San Francisco.' },
@@ -218,7 +222,8 @@ export const TOURS_CUSCO = [
     stamp: { shape: 'circle', color: '#795548', icon: 'frame' },
     name: 'Machu Picchu: Bingham, 1911',
     intro: intro('Machu Picchu', 'julio de 1911', 'los diarios y libros de Hiram Bingham, los registros de la época y los historiadores peruanos'),
-    outro: outro('Bingham, 1911', 'Del río a la vista más famosa del mundo, conociste a los que mostraron el camino y al hombre que lo contó.'),
+    outro: outro('Bingham, 1911', 'Del río a la vista más famosa del mundo, conociste a los que mostraron el camino y al hombre que lo contó. Si quieres saber cómo era esta ciudad cuando estaba viva, escucha Un día en 1450.'),
+    continua: [{ tour: 'machupicchu-1450', label: 'Cómo era viva: un día en 1450' }],
     stops: [
       { id: 'mp_bi_rio', optional: false, guide: 'Capítulo uno: el río, en Aguas Calientes. Si no estás ahí, toca Cómo llegar.' },
       { id: 'mp_bi_terrazas', optional: false, guide: 'Capítulo dos. La subida. Sube a la ciudadela y busca las terrazas, junto a la entrada.' },
@@ -237,7 +242,8 @@ export const TOURS_CUSCO = [
     stamp: { shape: 'circle', color: '#F9A825', icon: 'sun' },
     name: 'Machu Picchu: un día en 1450',
     intro: intro('Machu Picchu', 'mediados del siglo quince', 'los estudios arqueológicos de la ciudadela y los cronistas que describieron la vida de los incas'),
-    outro: outro('Un día en 1450', 'Viviste un día en la ciudad de Pachacútec, desde la llegada del Inca hasta el silencio que la guardó durante siglos.'),
+    outro: outro('Un día en 1450', 'Viviste un día en la ciudad de Pachacútec, desde la llegada del Inca hasta el silencio que la guardó durante siglos. Olvidada por el mundo, solo la conocían los campesinos del valle. Hasta que en julio de 1911 un profesor estadounidense subió por esta montaña. Esa historia continúa en Bingham, 1911. Y si quieres saber cómo un príncipe llegó a ser Pachacútec, escúchalo en el Cusco, en Pachacútec y los chancas.'),
+    continua: [{ tour: 'machupicchu-bingham', label: 'La historia continúa: Bingham, 1911' }, { tour: 'cusco-pachacutec', label: 'Quién fue Pachacútec: Cusco' }],
     stops: [
       { id: 'mp_di_llegada', optional: false, guide: 'Capítulo uno: la Casa del Guardián, en lo alto de la ciudadela. Si no estás ahí, toca Cómo llegar.' },
       { id: 'mp_di_vida', optional: false, guide: 'Capítulo dos. La gente. Mira las terrazas, a tus pies.' },

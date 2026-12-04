@@ -184,7 +184,7 @@ export const TOURS_TOKYO_NARA = [
       'Bienvenido a Copiapó. Esta es una historia real contada en cinco capítulos, y cada uno empieza cuando llegas a su lugar. Los nombres, fechas y cifras vienen de documentos e historiadores; las escenas que te pediré imaginar, los sonidos y el ambiente, son recreaciones. Donde las fuentes no saben algo, te lo diré. Ponte los audífonos y viajemos a 1858.',
     outro:
       'Así termina La rebelión del desierto. Caminaste por la ciudad que, con la plata de sus minas, hizo su propio ejército, su bandera y su moneda para desafiar a todo Chile. Pero Copiapó no fue la primera. Ocho años antes, en 1851, La Serena ya se había levantado contra el mismo presidente, Manuel Montt, y resistió casi dos meses de sitio. Cuando pases por La Serena, escucha El sitio de 1851: es el comienzo de esta historia. Cada lugar tiene una historia. El pasado te habla. Gracias por caminar conmigo.',
-    continua: { tour: 'laserena-1851', label: 'Cómo empezó: La Serena, 1851' },
+    continua: [{ tour: 'laserena-1851', label: 'Cómo empezó: La Serena, 1851' }],
     stops: [
       { id: 'cp_plaza', optional: false, guide: 'Capítulo uno: la Plaza Prat, la plaza principal de Copiapó. Si no estás ahí, toca Cómo llegar.' },
       { id: 'cp_noche', optional: false, guide: 'Capítulo dos: camina al lado norte de la plaza, sobre la calle Atacama.' },

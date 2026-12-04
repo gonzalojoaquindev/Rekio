@@ -213,19 +213,19 @@ export default function TourDetailScreen({ tourId, onBack, openPlace, openTour, 
 
           <LinkedText style={st.desc} city={tour.city}>{tour.description}</LinkedText>
 
-          {!!tour.continua && !!tourById(tour.continua.tour) && !!openTour && (() => {
-            const nx = tourById(tour.continua.tour);
+          {!!openTour && [].concat(tour.continua || []).filter((c) => tourById(c.tour)).map((c) => {
+            const nx = tourById(c.tour);
             return (
-              <TouchableOpacity style={st.linkBox} activeOpacity={0.85} onPress={() => openTour(nx.id)}>
+              <TouchableOpacity key={c.tour} style={st.linkBox} activeOpacity={0.85} onPress={() => openTour(nx.id)}>
                 <View style={{ flex: 1 }}>
                   <Text style={st.whenTitle}>Historia conectada</Text>
-                  <Text style={st.linkLabel}>{tour.continua.label}</Text>
+                  <Text style={st.linkLabel}>{c.label}</Text>
                   <Text style={st.cashText}>{nx.name} · {(cityById(nx.city) || {}).name}</Text>
                 </View>
                 <Text style={st.linkArrow}>›</Text>
               </TouchableOpacity>
             );
-          })()}
+          })}
 
           <View style={st.stampBox}>
             <Stamp stamp={tour.stamp} title={city.name} cc={city.cc} size={86} locked={!earned} />

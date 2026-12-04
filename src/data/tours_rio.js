@@ -103,7 +103,8 @@ export const TOURS_RIO = [
     stamp: { shape: 'circle', color: '#1F6B4A', icon: 'crown' },
     name: 'Río: la corte en el trópico, 1808',
     intro: intro('el invierno de 1807', 'las crónicas y cartas de la época y los historiadores brasileños y portugueses'),
-    outro: outro('La corte en el trópico', 'En doscientos metros caminaste de la llegada de un rey a la coronación de un emperador, y viste nacer un país.'),
+    outro: outro('La corte en el trópico', 'En doscientos metros caminaste de la llegada de un rey a la coronación de un emperador, y viste nacer un país. El imperio que viste nacer duró hasta 1889, cuando un golpe militar proclamó la república y el emperador Pedro Segundo partió al exilio. La nueva república nació entre rebeliones, y una de ellas tuvo su capital en una isla del sur: Desterro, la ciudad que hoy se llama Florianópolis. Cuando pases por Florianópolis, escucha De Desterro a Florianópolis.'),
+    continua: [{ tour: 'floripa-1894', label: 'La historia continúa en Florianópolis, 1894' }],
     stops: [
       { id: 'rj_ct_cais', optional: false, guide: 'Capítulo uno: la fuente de piedra de la Praça XV, que entonces estaba junto al mar. Si no estás ahí, toca Cómo llegar.' },
       { id: 'rj_ct_teles', optional: false, guide: 'Capítulo dos. Quince mil personas necesitan casa. Cruza la plaza y pasa bajo el Arco do Teles.' },

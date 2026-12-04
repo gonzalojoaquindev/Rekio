@@ -117,7 +117,8 @@ export const TOURS_FLORIPA = [
     stamp: { shape: 'circle', color: '#5E3023', icon: 'cannon' },
     name: 'Florianópolis: de Desterro a Florianópolis, 1894',
     intro: intro('1893', 'los diarios y documentos de la época y los historiadores de la Revolución Federalista'),
-    outro: outro('De Desterro a Florianópolis', 'Caminaste de la plaza de la ciudad rebelde al puente que lleva el nombre del gobernador que la rebautizó.'),
+    outro: outro('De Desterro a Florianópolis', 'Caminaste de la plaza de la ciudad rebelde al puente que lleva el nombre del gobernador que la rebautizó. Si quieres saber cómo nació el imperio que esta república reemplazó, escucha en Río de Janeiro La corte en el trópico.'),
+    continua: [{ tour: 'rio-corte', label: 'Cómo empezó: Río de Janeiro, 1808' }],
     stops: [
       { id: 'fl_fd_praca', optional: false, guide: 'Capítulo uno: la higuera de la Praça XV. Si no estás ahí, toca Cómo llegar.' },
       { id: 'fl_fd_palacio', optional: false, guide: 'Capítulo dos. La rebelión cae. Ve hasta el palacio rosado, en el costado de la plaza.' },
