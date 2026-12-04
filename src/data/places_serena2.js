@@ -387,6 +387,7 @@ export const SERENA2 = [
   // ── Experiencia: El Plan Serena, 1948 ──
   SR({
     id: 'sr_ps_casa',
+    art: require('../../assets/art/laserena-plan-1.jpg'),
     photo: ['es:Museo Histórico Gabriel González Videla'],
     name: 'Capítulo 1: El presidente de La Serena',
     jp: 'Casa Gabriel González Videla',
@@ -402,6 +403,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_ps_plaza',
+    art: require('../../assets/art/laserena-plan-2.jpg'),
     photo: ['es:Plaza de Armas de La Serena'],
     name: 'Capítulo 2: Una ciudad colonial nueva',
     jp: 'Plaza de Armas',
@@ -416,6 +418,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_ps_avenida',
+    art: require('../../assets/art/laserena-plan-3.jpg'),
     photo: ['es:Avenida Francisco de Aguirre'],
     name: 'Capítulo 3: Una avenida hacia el mar',
     jp: 'Avenida Francisco de Aguirre',
