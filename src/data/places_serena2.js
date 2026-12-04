@@ -257,6 +257,7 @@ export const SERENA2 = [
   // ── Experiencia: Fundación y destrucción, 1544-1549 ──
   SR({
     id: 'sr_fu_diaguitas',
+    art: require('../../assets/art/laserena-1549-1.jpg'),
     photo: ['es:Museo Arqueológico de La Serena'],
     name: 'Capítulo 1: El valle de los diaguitas',
     jp: 'Museo Arqueológico',
@@ -272,6 +273,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_fu_villanueva',
+    art: require('../../assets/art/laserena-1549-2.jpg'),
     photo: ['es:La Recova (La Serena)'],
     name: 'Capítulo 2: Villanueva de La Serena',
     jp: 'La Recova',
@@ -286,6 +288,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_fu_incendio',
+    art: require('../../assets/art/laserena-1549-3.jpg'),
     photo: ['es:Iglesia de Santo Domingo (La Serena)'],
     name: 'Capítulo 3: La noche de enero',
     jp: 'Iglesia de Santo Domingo',
@@ -301,6 +304,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_fu_aguirre',
+    art: require('../../assets/art/laserena-1549-4.jpg'),
     photo: ['es:Plaza de Armas de La Serena'],
     name: 'Capítulo 4: San Bartolomé de La Serena',
     jp: 'Plaza de Armas',
