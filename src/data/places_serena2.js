@@ -380,8 +380,7 @@ export const SERENA2 = [
       'El 28 de diciembre, los jefes de la revolución deciden que ya no tiene sentido seguir. Abandonan la ciudad. Algunos huyen a Argentina, otros al Perú. ' +
       'Según algunos relatos, La Serena nunca se rindió formalmente. Simplemente, el sitio se acabó. ' +
       'Murieron unos cien defensores y unos doscientos soldados del gobierno. ' +
-      'Ocho años después, en 1859, La Serena se levantaría de nuevo, esta vez junto a Copiapó y Pedro León Gallo. Esa historia la puedes escuchar en Copiapó. ' +
-      'Las revoluciones de 1851 y 1859 fueron derrotadas. Pero muchas de sus ideas, como más poder para las provincias y más libertades, terminaron entrando en la política chilena años después.',
+      'La revolución de 1851 fue derrotada. Pero muchas de sus ideas, como más poder para las provincias y más libertades, terminaron entrando en la política chilena años después.',
   }),
 
   // ── Experiencia: El Plan Serena, 1948 ──

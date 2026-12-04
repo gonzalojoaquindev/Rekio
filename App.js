@@ -67,6 +67,7 @@ function Main() {
         tourId={detailId}
         onBack={() => setDetailId(null)}
         openPlace={nav.openPlace}
+        openTour={(id) => setDetailId(id)}
         onStart={() => {
           setDetailId(null);
           setTab('tour');

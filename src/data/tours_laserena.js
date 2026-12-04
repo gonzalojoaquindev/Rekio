@@ -122,7 +122,13 @@ export const TOURS_LASERENA = [
     stamp: { shape: 'circle', color: '#4E5B31', icon: 'cannon' },
     name: 'La Serena: el sitio de 1851',
     intro: intro('La Serena', 'mil ochocientos cincuenta y uno', 'los documentos de la época, el relato de Benjamín Vicuña Mackenna y los historiadores de la revolución'),
-    outro: outro('El sitio de La Serena', 'Caminaste por las esquinas donde se levantaron las trincheras de la última ciudad rebelde de Chile.'),
+    outro: outro(
+      'El sitio de La Serena',
+      'Caminaste por las esquinas donde se levantaron las trincheras de la última ciudad rebelde de Chile. ' +
+        'Pero esta historia no termina aquí. Ocho años después, el espíritu revolucionario volvería a despertar en el norte de Chile. Esta vez, desde Copiapó, un empresario minero llamado Pedro León Gallo desafiaría de nuevo al poder de Santiago, y La Serena volvería a ser escenario de una guerra civil. Cuando pases por Copiapó, escucha La rebelión del desierto: es la continuación de esta historia.'
+    ),
+    // Historia conectada: se muestra al terminar y en la ficha
+    continua: { tour: 'copiapo-1859', label: 'La historia continúa en Copiapó, 1859' },
     stops: [
       { id: 'sr_si_cuartel', optional: false, guide: 'Capítulo uno: la Plaza de Armas de La Serena. Si no estás ahí, toca Cómo llegar.' },
       { id: 'sr_si_trinchera', optional: false, guide: 'Capítulo dos. Las trincheras. Camina por Cordovez una cuadra y media hacia el oeste, pasando la iglesia de Santo Domingo, hasta la esquina con Pedro Pablo Muñoz.' },

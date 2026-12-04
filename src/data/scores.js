@@ -1048,7 +1048,7 @@ export const SCORES = {
 
   // ── Copiapó, 1859 ──
   'copiapo-1859:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 4, mood: 'misterio', sfx: ['subida:2.5'] }],
-  'copiapo-1859:outro': [{ at: 0, mood: 'esperanza', amb: 'viento' }, { at: 2, mood: 'calma', sfx: ['campana'] }],
+  'copiapo-1859:outro': [{ at: 0, mood: 'esperanza', amb: 'viento' }, { at: 2, mood: 'misterio' }, { at: 5, mood: 'calma', sfx: ['campana'] }],
   cp_plaza: [
     { at: 0, mood: 'calma', amb: 'viento' },
     { at: 2, mood: 'misterio', sfx: ['subida:2.5'] },
@@ -1184,7 +1184,7 @@ export const SCORES = {
   'laserena-1549:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'misterio' }],
   'laserena-1549:outro': [{ at: 0, mood: 'melancolia' }, { at: 2, mood: 'calma' }],
   'laserena-1851:intro': [{ at: 0, mood: 'calma', amb: 'viento' }, { at: 2, mood: 'tension' }],
-  'laserena-1851:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'calma' }],
+  'laserena-1851:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'misterio' }, { at: 6, mood: 'calma' }],
   'laserena-plan:intro': [{ at: 0, mood: 'calma', amb: 'mar' }, { at: 2, mood: 'esperanza' }],
   'laserena-plan:outro': [{ at: 0, mood: 'esperanza' }, { at: 2, mood: 'calma' }],
   'coquimbo-cobre:intro': [{ at: 0, mood: 'calma', amb: 'mar' }, { at: 2, mood: 'misterio' }],
@@ -1246,7 +1246,7 @@ export const SCORES = {
     { at: 4, mood: 'tension', sfx: ['galope'] },
     { at: 6, mood: 'melancolia' },
     { at: 9, mood: 'silencio' },
-    { at: 14, mood: 'esperanza' },
+    { at: 12, mood: 'esperanza' },
   ],
   sr_ps_casa: [
     { at: 0, mood: 'calma', amb: 'viento' },

@@ -226,6 +226,9 @@ export default function TourScreen({ openPlace, openTour, goPassport }) {
                   />
                 );
               })()}
+              {!!def.continua && tourById(def.continua.tour) && (
+                <Btn title={def.continua.label} small onPress={() => (t.endTour(), openTour(def.continua.tour))} />
+              )}
               <Btn title="Ver pasaporte" onPress={goPassport} small />
               <Btn title="Cerrar recorrido" kind="ghost" onPress={t.endTour} small />
             </View>

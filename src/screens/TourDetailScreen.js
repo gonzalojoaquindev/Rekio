@@ -18,7 +18,7 @@ import { useStore, earnedStamps } from '../store';
 
 const routeCache = {};
 
-export default function TourDetailScreen({ tourId, onBack, openPlace, onStart }) {
+export default function TourDetailScreen({ tourId, onBack, openPlace, openTour, onStart }) {
   const insets = useSafeAreaInsets();
   const t = useTour();
   const store = useStore();
@@ -213,6 +213,20 @@ export default function TourDetailScreen({ tourId, onBack, openPlace, onStart })
 
           <LinkedText style={st.desc} city={tour.city}>{tour.description}</LinkedText>
 
+          {!!tour.continua && !!tourById(tour.continua.tour) && !!openTour && (() => {
+            const nx = tourById(tour.continua.tour);
+            return (
+              <TouchableOpacity style={st.linkBox} activeOpacity={0.85} onPress={() => openTour(nx.id)}>
+                <View style={{ flex: 1 }}>
+                  <Text style={st.whenTitle}>Historia conectada</Text>
+                  <Text style={st.linkLabel}>{tour.continua.label}</Text>
+                  <Text style={st.cashText}>{nx.name} · {(cityById(nx.city) || {}).name}</Text>
+                </View>
+                <Text style={st.linkArrow}>›</Text>
+              </TouchableOpacity>
+            );
+          })()}
+
           <View style={st.stampBox}>
             <Stamp stamp={tour.stamp} title={city.name} cc={city.cc} size={86} locked={!earned} />
             <View style={{ flex: 1, marginLeft: 18 }}>
@@ -325,6 +339,9 @@ const Stat = ({ icon, value, label }) => (
 );
 
 const st = StyleSheet.create({
+  linkBox: { flexDirection: 'row', alignItems: 'center', gap: 10, marginTop: 14, padding: 14, borderRadius: R.md, borderWidth: 1, borderColor: C.line, backgroundColor: '#fff' },
+  linkLabel: { fontSize: 15, fontWeight: '800', color: C.text, marginTop: 4 },
+  linkArrow: { fontSize: 26, color: C.muted },
   back: {
     position: 'absolute',
     left: 16,
