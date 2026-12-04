@@ -322,6 +322,7 @@ export const SERENA2 = [
   // ── Experiencia: El sitio de La Serena, 1851 ──
   SR({
     id: 'sr_si_cuartel',
+    art: require('../../assets/art/laserena-1851-1.jpg'),
     photo: ['es:Plaza de Armas de La Serena'],
     name: 'Capítulo 1: El 7 de septiembre',
     jp: 'Plaza de Armas',
@@ -337,6 +338,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_si_trinchera',
+    art: require('../../assets/art/laserena-1851-2.jpg'),
     photo: ['es:Museo Arqueológico de La Serena'],
     name: 'Capítulo 2: Las trincheras',
     jp: 'Esquina de Cordovez y Cienfuegos',
@@ -351,6 +353,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_si_torre',
+    art: require('../../assets/art/laserena-1851-3.jpg'),
     photo: ['es:Iglesia de San Francisco (La Serena)'],
     name: 'Capítulo 3: La torre de San Francisco',
     jp: 'Iglesia de San Francisco',
@@ -365,6 +368,7 @@ export const SERENA2 = [
   }),
   SR({
     id: 'sr_si_final',
+    art: require('../../assets/art/laserena-1851-4.jpg'),
     photo: ['es:Catedral de La Serena'],
     name: 'Capítulo 4: La ciudad que no se rindió',
     jp: 'Catedral de La Serena',
